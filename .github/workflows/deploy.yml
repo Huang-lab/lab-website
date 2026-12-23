@@ -1,0 +1,94 @@
+# Builds the site, checks it, and publishes it to GitHub Pages.
+#
+#   push to main      check, build, deploy
+#   pull request      check and build only (nothing is published)
+#   every Monday      refresh the publication list from OpenAlex, commit it if it changed, deploy
+#   "Run workflow"    same as Monday, on demand (Actions tab)
+
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '17 9 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # lets the Monday run commit the refreshed publication list
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+
+      - name: Refresh publications from OpenAlex
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        # A failed fetch must not block the deploy: the site builds from the committed list.
+        continue-on-error: true
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: npm run pubs
+
+      # Asks GitHub Pages where the site is served from (github.io sub-path or the custom domain).
+      - id: pages
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/configure-pages@v6
+
+      - name: Test
+        run: npm test
+      - name: Type-check
+        run: npm run check
+      - name: Build
+        run: npm run build
+        env:
+          SITE_URL: ${{ steps.pages.outputs.origin }}
+          SITE_BASE: ${{ steps.pages.outputs.base_path }}
+      - name: Check internal links
+        run: npm run links
+        env:
+          SITE_BASE: ${{ steps.pages.outputs.base_path }}
+
+      # Only after every check has passed, so a bad refresh never lands on main.
+      - name: Commit the refreshed publication list
+        if: (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'
+        run: |
+          if ! git diff --quiet -- src/data/publications.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add src/data/publications.json
+            git commit -m "Refresh publication list from OpenAlex"
+            git push
+          fi
+
+      - uses: actions/upload-pages-artifact@v5
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
