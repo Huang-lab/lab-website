@@ -1,0 +1,106 @@
+# Current lab members, in the order they appear on the Team page.
+#
+# To add someone: copy a block, give it a unique `id`, and put a square photo
+# (any size from 600 px up) in src/assets/team/. `photo` is the path from this file.
+# Without a photo the page shows the person's initials.
+# To move someone to alumni: delete the block here and add a row to alumni.yaml.
+#
+#   bio     one or two sentences, always shown
+#   more    the rest of the bio, shown when a visitor clicks "More" (optional)
+#   aka     the self-chosen title shown above the official role (optional)
+#   pubName other spellings used on papers, so the name is highlighted in the
+#           publication list (optional; `name` is always matched)
+
+- id: kuan-lin-huang
+  name: Kuan-lin Huang, Ph.D.
+  role: Principal Investigator
+  aka: Fundraiser and Cheerleader
+  photo: ../assets/team/kuan-lin-huang.jpg
+  pi: true
+  bio: >-
+    Dr. Kuan-lin Huang is an Associate Professor of Genetics and Genomic Sciences & AI in Human
+    Health at Mount Sinai, where he leads the Precision Omics Lab.
+  more: >-
+    Originally from Taiwan, he is the
+    only graduate of Wesleyan University to earn dual Honors in Molecular Biology and Studio Art. He
+    went on to complete his Ph.D. in Statistical Genomics and postdoc for Algorithm Development at
+    Washington University in St. Louis. Dr. Huang has authored over 100 peer-reviewed publications
+    with more than 20,000 citations, and is the author of the best-selling book “Solve It Yourself.”
+    Kuan was a co-founder/CEO of the startup DeepGene in grad school and currently serves as the
+    Co-founder of OpenBoxScience.Org and Kaimen Inc. Most recently, he led the team that won the
+    $1 Million AlzInsights AI Prize for building an AI co-scientist, and also received the NIH Data
+    Sharing I Award and NIH Replication Prize. When he’s not at work, you can probably find him
+    playing tennis, surfing, hiking, or enjoying dark chocolate and bubble tea with people he loves.
+  links:
+    - { label: KuanlinHuang.com, url: 'https://kuanlinhuang.com/' }
+    - { label: Google Scholar, url: 'https://scholar.google.com/citations?user=jLvQLMcAAAAJ' }
+    - { label: GitHub, url: 'https://github.com/kuanlinhuang' }
+    - { label: X, url: 'https://x.com/kuanhuangtw' }
+    - { label: JRNLClub, url: 'https://www.jrnlclub.com/u/kuan-lin-huang' }
+    - { label: Solve It Yourself, url: 'https://www.amazon.com/Solve-Yourself-Worlds-Problem-Science-ebook/dp/B0921RJPMC' }
+
+- id: yi-wen-hsiao
+  name: Yi-Wen Hsiao, Ph.D.
+  role: Instructor
+  photo: ../assets/team/yi-wen-hsiao.jpg
+  bio: >-
+    Dr. Hsiao is an Instructor in the Precision Omics Lab at the Icahn School of Medicine at Mount
+    Sinai.
+  more: >-
+    His research focuses on computational genomics and AI-driven precision medicine,
+    integrating large-scale genomic and clinical data to improve disease risk prediction, clinical
+    outcome modeling, and personalized decision-making. He earned his Ph.D. in Biostatistics from
+    National Taiwan University and completed his postdoctoral training at Cedars-Sinai Medical
+    Center. Outside the lab, he enjoys playing tennis, traveling, playing sports, and exploring new
+    things.
+
+- id: vivek-kanpa
+  name: Vivek Kanpa
+  role: PhD Student
+  photo: ../assets/team/vivek-kanpa.jpg
+  pubName: [Vivek Nandhan Kanpa]
+  bio: >-
+    Vivek is a PhD student in the Precision Omics Lab motivated by global health, machine learning,
+    and medical genomics.
+  more: >-
+    Originally from Livingston, NJ, he is a graduate of Northeastern
+    University (BS, Data Science & Biology) and was a Mitchell Scholar at University College Dublin
+    (MSc, Artificial Intelligence in Medicine & Medical Research). Vivek is an avid runner and a
+    long time fan of the New York Knicks; he often unwinds on the weekends by watching Ted Lasso.
+
+- id: rita-lu
+  name: Rita Jui-Hsien Lu
+  role: Bioinformatician II
+  photo: ../assets/team/rita-lu.jpg
+  pubName: [Rita Jui-Hsien Lu, Jui-Hsien Lu, Rita Lu]
+  bio: >-
+    Rita earned both a B.S. and M.S. in Forestry and Resource Conservation from National Taiwan
+    University, specializing in wood chemistry.
+  more: >-
+    She then joined the Chen Lab at Academia Sinica,
+    utilizing bioinformatics techniques for epigenetic research, and contributed to computational
+    pipeline development for DNA methylation and chromatin accessibility analysis. Later, as a
+    bioinformatics research analyst in the Ding Lab at Washington University in St. Louis, she
+    delved into multi-omic cancer genomics, with a primary focus on kidney and endometrial cancer.
+    Currently, Rita is an active member of the Huang Lab at Mount Sinai, where she investigates
+    rare genetic variants through biobank research. Her future aspirations include applying
+    advanced machine learning methods to contribute to personalized medicine and treatment
+    strategies. Beyond her scientific pursuits, Rita finds joy in hiking, exploring new
+    destinations, watching suspenseful episodes, and engaging in board games, infusing adventure
+    and creativity into her life’s journey.
+
+- id: raj-vaza
+  name: Raj Vaza
+  role: MD Student
+  aka: Designated Lab Gamer
+  photo: ../assets/team/raj-vaza.jpg
+  bio: >-
+    I was born in India but grew up in a small town in Northern Canada.
+  more: >-
+    I finished my undergraduate
+    degree at UC San Diego in 2021, where I majored in Human Biology and minored in Computer
+    Science. I worked at the Bondi Granholm Lab at UC San Diego where my research focused on
+    collecting pupillometry data that we hoped could serve as a biomarker for early-onset
+    Alzheimer’s. The mix of both Biology and Computer Science in my undergraduate degree brought me
+    to Mount Sinai where I finished my Master’s in Biomedical Data Science in the Huang lab, and now
+    I am an MD student at UCF.

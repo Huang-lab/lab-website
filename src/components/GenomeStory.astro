@@ -1,0 +1,368 @@
+---
+// The hero figure, read left to right (top to bottom on a phone): DNA is read into data, the
+// genome is scanned for the positions that matter, and the findings reach the people who
+// carry them. The shapes are in src/lib/story.mjs and src/lib/iris.mjs. Everything is drawn at
+// build time and animated with CSS alone.
+import GenomeIris from './GenomeIris.astro';
+import { IRIS, TIMING, hitAt, iris } from '../lib/iris.mjs';
+import { CROWD, HELIX, PERSON, crowd, helix } from '../lib/story.mjs';
+
+const strip = helix();
+const { findings } = iris();
+const crowds = [
+  { name: 'wide', fit: 'xMinYMid meet', ...crowd(findings) },
+  { name: 'tall', fit: 'xMidYMin meet', ...crowd(findings, { vertical: true }) },
+];
+
+const seconds = (value: number) => `${value.toFixed(2)}s`;
+const share = (value: number) => Number(value.toFixed(5));
+
+// Sizes as a share of the ring's width, so the three parts keep one scale at any size.
+const ringEdge = share((IRIS.size / 2 - IRIS.ring - IRIS.ringStroke / 2) / IRIS.size); // from the ring to the edge of its square
+const band = share(HELIX.height / IRIS.size);
+const [wide, tall] = crowds;
+---
+
+<div class="stage">
+  <div
+    class="story"
+    role="img"
+    aria-label={`A strand of DNA is read into a ring of the 24 human chromosomes, where a scan of the whole genome picks out the few genes that stand out. Lines lead from the ring to a crowd of 100 people, ${CROWD.genes.length} of them highlighted: the share of cancer patients found to carry an inherited risk variant.`}
+    style={`--period:${TIMING.period}s; --edge:${ringEdge}; --band:${band}; --crowd-wide:${share(wide.width / wide.height)}; --crowd-tall:${share(tall.height / tall.width)}; --slide:${share(strip.slide * 100)}%`}
+  >
+    <div class="helix" aria-hidden="true">
+      <div class="flow">
+        <div class="lane strands">
+          <svg viewBox={`0 0 ${strip.width} ${strip.height}`}>
+            <path class="back" d={strip.back} />
+            <path class="gap" d={strip.front} />
+            <path class="rung" d={strip.rungs} />
+            <path class="rung variant" d={strip.variantRungs} />
+            <path class="front" d={strip.front} />
+          </svg>
+        </div>
+        <div class="lane reads">
+          <svg viewBox={`0 0 ${strip.width} ${strip.height}`}>
+            {strip.lanes.map((lane) => <path class="dots" d={lane} stroke-dasharray={`0 ${strip.pitch}`} />)}
+            {strip.variantDots.map(([x, y]) => <circle class="variant" cx={x} cy={y} r="2.3" />)}
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="ring"><GenomeIris decorative /></div>
+
+    <div class="people" aria-hidden="true">
+      {
+        crowds.map((layout) => (
+          <svg class={layout.name} viewBox={`0 0 ${layout.width} ${layout.height}`} preserveAspectRatio={layout.fit}>
+            <defs>
+              <g id={`person-${layout.name}`} transform={layout.scale === 1 ? undefined : `scale(${layout.scale})`}>
+                <circle cy={PERSON.head.cy} r={PERSON.head.r} />
+                <path d={PERSON.body} />
+              </g>
+            </defs>
+            {layout.everyone.map((group, index) => (
+              <g class="rank" style={`--i:${index}`}>
+                {group.map((place) => <use href={`#person-${layout.name}`} transform={`translate(${place})`} />)}
+              </g>
+            ))}
+            {layout.carriers.map((carrier) => (
+              <g class="carrier" style={`--hit:${seconds(hitAt(carrier.angle))}`}>
+                <path class="wire" d={carrier.wire} pathLength="1" />
+                <path class="spark" d={carrier.wire} pathLength="1" />
+                <g transform={`translate(${carrier.at})`}>
+                  <circle class="halo" r={15 * layout.scale} />
+                  <use class="who" href={`#person-${layout.name}`} />
+                </g>
+              </g>
+            ))}
+          </svg>
+        ))
+      }
+    </div>
+  </div>
+</div>
+
+<style>
+  .stage {
+    container-type: inline-size;
+  }
+
+  .story {
+    --iris: min(27rem, 42cqw); /* the ring's width; everything else is sized from it */
+    --lap: calc(var(--iris) * var(--edge)); /* how far the two ends reach in, to touch the ring */
+    --reach: 0.09; /* share of the scan's period a spark takes to reach its person */
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--iris) calc(var(--iris) * var(--crowd-wide));
+  }
+
+  /* --- DNA in --- */
+
+  .helix {
+    position: relative;
+    overflow: hidden;
+    margin-right: calc(var(--lap) * -1);
+  }
+
+  /* A band along the middle. On a phone it is turned to run downwards (see below). */
+  .flow {
+    position: absolute;
+    inset: 50% 0 auto;
+    height: calc(var(--iris) * var(--band));
+    transform: translateY(-50%);
+    animation: story-fade 1s both;
+  }
+
+  .lane {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  /* The helix fades in from nothing, then gives way to the dots it is read into. */
+  .strands {
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 18%, #000 64%, transparent 84%);
+    mask-image: linear-gradient(to right, transparent, #000 18%, #000 64%, transparent 84%);
+  }
+
+  .reads {
+    -webkit-mask-image: linear-gradient(to right, transparent 64%, #000 84%);
+    mask-image: linear-gradient(to right, transparent 64%, #000 84%);
+  }
+
+  /* The strip is longer than its window and slides by one repeat, so the loop has no seam. */
+  .lane svg {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: auto;
+    max-width: none;
+    height: 100%;
+    will-change: transform;
+    animation: story-slide 20s linear infinite;
+  }
+
+  .helix path {
+    fill: none;
+  }
+
+  .front {
+    stroke: var(--ink);
+    stroke-width: 6;
+  }
+
+  .back {
+    stroke: var(--ink-3);
+    stroke-width: 4.4;
+    opacity: 0.75;
+  }
+
+  .gap {
+    stroke: var(--bg);
+    stroke-width: 16;
+  }
+
+  .rung {
+    stroke: var(--ink-3);
+    stroke-width: 2.4;
+    stroke-linecap: round;
+    opacity: 0.55;
+  }
+
+  .rung.variant {
+    stroke: var(--accent);
+    stroke-width: 4;
+    opacity: 1;
+  }
+
+  .dots {
+    stroke: var(--ink-3);
+    stroke-width: 3.4;
+    stroke-linecap: round;
+    opacity: 0.85;
+  }
+
+  .reads .variant {
+    fill: var(--accent);
+  }
+
+  /* --- people out --- */
+
+  .people {
+    position: relative;
+    margin-left: calc(var(--lap) * -1);
+  }
+
+  .people svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  /* Both layouts are drawn and one is hidden. Hiding with `visibility` keeps its animation
+     running, so the crowd stays in step with the scan when a window is resized or a tablet turned. */
+  .people .tall {
+    visibility: hidden;
+  }
+
+  .rank {
+    fill: var(--ink-3);
+    opacity: 0.42;
+    animation: story-fade 0.7s calc(1.1s + var(--i) * 70ms) backwards;
+  }
+
+  .wire,
+  .spark {
+    fill: none;
+    stroke: var(--accent);
+  }
+
+  .wire {
+    opacity: 0.45;
+    stroke-dasharray: 1;
+    animation: story-draw 1.1s ease-in-out 1.5s backwards;
+  }
+
+  .carrier {
+    --arrive: calc(var(--hit) + var(--period) * var(--reach));
+  }
+
+  .spark {
+    stroke-width: 2.4;
+    stroke-linecap: round;
+    stroke-dasharray: 0.06 2;
+    opacity: 0;
+    animation: story-travel var(--period) var(--hit) infinite;
+  }
+
+  .who,
+  .halo {
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+
+  /* One of the crowd until the first spark arrives, then picked out for good. */
+  .who {
+    fill: var(--accent);
+    animation:
+      story-found 0.6s var(--arrive) backwards,
+      story-beat var(--period) var(--arrive) infinite;
+  }
+
+  .halo {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 1.5;
+    vector-effect: non-scaling-stroke;
+    opacity: 0;
+    animation: story-ping var(--period) var(--arrive) infinite;
+  }
+
+  @keyframes story-slide {
+    to {
+      transform: translateX(var(--slide));
+    }
+  }
+
+  @keyframes story-fade {
+    from {
+      opacity: 0;
+    }
+  }
+
+  @keyframes story-draw {
+    from {
+      stroke-dashoffset: 1;
+    }
+  }
+
+  /* 9% here is --reach above. */
+  @keyframes story-travel {
+    0% {
+      opacity: 1;
+      stroke-dashoffset: 0.06;
+    }
+    9% {
+      opacity: 1;
+      stroke-dashoffset: -1;
+    }
+    9.5%,
+    100% {
+      opacity: 0;
+      stroke-dashoffset: -1;
+    }
+  }
+
+  @keyframes story-found {
+    from {
+      fill: var(--ink-3);
+      opacity: 0.42;
+    }
+  }
+
+  @keyframes story-beat {
+    0% {
+      transform: scale(1.4);
+    }
+    7%,
+    100% {
+      transform: scale(1);
+    }
+  }
+
+  @keyframes story-ping {
+    0% {
+      opacity: 0.8;
+      transform: scale(0.7);
+    }
+    12%,
+    100% {
+      opacity: 0;
+      transform: scale(1.9);
+    }
+  }
+
+  /* On a narrow screen the three parts stack, and the DNA runs downwards into the ring. */
+  @media (max-width: 56rem) {
+    .story {
+      --iris: min(26rem, 100cqw);
+      --drop: calc(var(--iris) * 0.56); /* how much helix shows above the ring */
+      grid-template-columns: var(--iris);
+      justify-content: center;
+    }
+
+    .helix {
+      height: var(--drop);
+      margin: 0 0 calc(var(--lap) * -1);
+    }
+
+    .flow {
+      inset: 0 auto auto 50%;
+      width: var(--drop);
+      transform-origin: 0 0;
+      transform: rotate(90deg) translateY(-50%);
+    }
+
+    .people {
+      height: calc(var(--iris) * var(--crowd-tall) + var(--lap));
+      margin: calc(var(--lap) * -1) 0 0;
+    }
+
+    .people .wide {
+      visibility: hidden;
+    }
+
+    .people .tall {
+      visibility: visible;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .story *,
+    .flow {
+      animation: none !important;
+    }
+  }
+</style>

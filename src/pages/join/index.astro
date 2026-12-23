@@ -1,0 +1,158 @@
+---
+import Base from '../../layouts/Base.astro';
+import { site } from '../../site.config';
+
+const mail = (subject: string) => `mailto:${site.email}?subject=${encodeURIComponent(subject)}`;
+
+const fellowships = [
+  { label: 'Postdoctoral funding schemes, compiled by asntech', url: 'https://asntech.github.io/postdoc-funding-schemes/' },
+  { label: 'NIH postdoctoral fellowships', url: 'https://researchtraining.nih.gov/programs/fellowships' },
+  { label: 'Damon Runyon Fellowship (cancer research)', url: 'https://www.damonrunyon.org/for-scientists/application-guidelines/fellowship' },
+  { label: 'HHMI Hanna H. Gray Fellows Program', url: 'https://www.hhmi.org/programs/hanna-h-gray-fellows-program' },
+  { label: 'HFSP Postdoctoral Fellowship for international scholars', url: 'https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships' },
+];
+---
+
+<Base
+  title="Join"
+  description="Open positions for instructors, postdoctoral scholars, scientists, students, and volunteers in the Huang Lab at Mount Sinai, plus how to collaborate with us."
+>
+  <header class="page-head wrap">
+    <span class="eyebrow">Join</span>
+    <h1>Come work with us</h1>
+    <p class="lede">We welcome scientists at every level, from any geographical or institutional background.</p>
+  </header>
+
+  <section class="section">
+    <div class="wrap columns">
+      <div class="prose">
+        <span class="eyebrow"><b>Open position</b></span>
+        <h2 class="first">Instructor, postdoctoral scholar, or scientist</h2>
+        <p>
+          We are recruiting people with expertise in statistical genomics, multi-omics, and machine
+          learning. You will:
+        </p>
+        <ol>
+          <li>Lead at least two high-impact projects.</li>
+          <li>
+            Become an expert in one high-dimensional data type, one computational approach, and one
+            biological or medical domain.
+          </li>
+          <li>Present results through manuscripts, grant proposals, and talks.</li>
+          <li>
+            Uphold our core values (integrity, curiosity, persistence, teamwork, and innovation) and
+            have fun doing it.
+          </li>
+        </ol>
+        <p>
+          You can build on our networks in national consortia and at Mount Sinai, including
+          sequencing data from the
+          <a href="https://www.mountsinaimillion.org/">Mount Sinai Million</a> program.
+        </p>
+        <p>
+          <strong>To apply,</strong> send your CV, your GitHub (or code), and a demo of the one
+          project you are proudest of, from any field, to
+          <a href={mail('[Postdoc inquiry] Your name, your institution')}>{site.email}</a>.
+        </p>
+
+        <h2>Ph.D. and master’s students</h2>
+        <p>
+          We welcome inquiries from students of the
+          <a href="https://icahn.mssm.edu/education/phd">Graduate School of Biomedical Sciences</a>
+          at the Icahn School of Medicine at Mount Sinai.
+        </p>
+
+        <h2>Volunteers and collaborators</h2>
+        <p>
+          We are committed to open science. Students at any stage are welcome. Our work is
+          computational, so the path in looks like this:
+        </p>
+        <ol>
+          <li>
+            Read the
+            <a href="https://docs.google.com/document/d/1-7du6TS-X_0jXgalEr7gzw0CIXmpJ3D9dXcNOxmQmVI/edit?usp=drive_link">README for collaborators and volunteers</a>.
+          </li>
+          <li>
+            Work through the <a href="https://docs.google.com/document/d/1tCuDujW8eId-8Q5SbnzHzDRc0g0nn0AsXCbUn3Pyq38/edit?usp=sharing">training materials</a>, or the training
+            suggested by the <a href="https://www.bioresnet.org/">Bioinformatics Research Network</a>.
+          </li>
+          <li>
+            Send Dr. Huang your GitHub and a paragraph on what interests you, at
+            <a href={mail('[Volunteer inquiry] Your name, your institution')}>{site.email}</a>.
+          </li>
+        </ol>
+      </div>
+
+      <aside>
+        <div class="card">
+          <h3>What we offer</h3>
+          <ul class="offer">
+            <li>Hybrid work since 2020.</li>
+            <li>Salaries $15K above NIH guidelines.</li>
+            <li>Discounted postdoc housing in New York City.</li>
+            <li>Support to apply for prestigious fellowships.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Postdoctoral fellowships</h3>
+          <ul class="fellowships">
+            {fellowships.map((item) => <li><a href={item.url}>{item.label}</a></li>)}
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Where we are</h3>
+          <p>
+            {site.department}<br />
+            {site.institution}<br />
+            {site.city}
+          </p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .columns {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    gap: clamp(2rem, 6vw, 5rem);
+    align-items: start;
+  }
+
+  .prose h2.first {
+    margin-top: 0;
+  }
+
+  aside {
+    display: grid;
+    gap: 1.25rem;
+    position: sticky;
+    top: 5.5rem;
+  }
+
+  aside ul {
+    margin: 0;
+    padding-left: 1.1em;
+    color: var(--ink-2);
+    font-size: 0.96rem;
+  }
+
+  aside li {
+    margin-bottom: 0.5em;
+  }
+
+  aside li::marker {
+    color: var(--accent-text);
+  }
+
+  @media (max-width: 56rem) {
+    .columns {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    aside {
+      position: static;
+    }
+  }
+</style>

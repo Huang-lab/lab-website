@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import { href, site } from '../site.config';
+---
+
+<Base title="Page not found">
+  <header class="page-head wrap">
+    <span class="eyebrow">404</span>
+    <h1>That page is not here</h1>
+    <p class="lede">It may have moved when we rebuilt the site. These will get you back on track:</p>
+    <p class="links">
+      <a class="button" href={href('/')}>Home</a>
+      {site.nav.map((item) => <a class="button ghost" href={href(item.path)}>{item.label}</a>)}
+    </p>
+  </header>
+</Base>
+
+<style>
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 2rem;
+  }
+</style>

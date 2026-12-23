@@ -1,0 +1,142 @@
+# Hand edits to the publication list. Run `npm run pubs` after changing this file.
+#
+# The list itself comes from OpenAlex (see scripts/update-publications.mjs).
+# A work is shown when OpenAlex attributes it to `self.openAlexId`, its type is a paper
+# (not an erratum, abstract, dataset or thesis), and the PI's affiliation on it matches
+# one of `self.affiliations`. Everything else is listed under "held" in publications.json.
+
+self:
+  openAlexId: A5032718790
+  orcid: 0000-0002-5537-5817
+  names:
+    - Kuan-lin Huang
+    - Kuan-Lin Huang
+  # A work passes when the PI's affiliation contains any of these.
+  affiliations:
+    - Mount Sinai
+    - Washington University
+    - Wesleyan University
+
+# Show these even though a rule above would drop them.
+# Use `as:` to relabel the type and `venue:` to fix the venue.
+include:
+  # Posted to Zenodo, which OpenAlex files as a dataset.
+  - doi: 10.5281/zenodo.24972887
+    as: preprint
+    venue: Zenodo
+  # OpenAlex has no affiliation for the PI on these, so the gate holds them.
+  - doi: 10.1016/j.xpro.2022.101586
+  - doi: 10.1016/j.xpro.2021.100766
+  - doi: 10.1053/j.gastro.2020.08.015
+  - doi: 10.1038/s41586-020-1969-6 # PCAWG flagship (consortium authorship)
+  # OpenAlex has not attached these to the PI's author profile.
+  - doi: 10.64898/2026.04.29.721634 # Agent-driven validation of oncology targets
+  - doi: 10.64898/2026.03.31.715630 # RastQC
+  - doi: 10.1093/gigascience/giag011 # Expression-driven genetic dependency (BEACON)
+  - doi: 10.1016/j.ebiom.2026.106181 # Rate-limiting genetic variation in breast and ovarian tumourigenesis
+  - doi: 10.1016/j.xgen.2026.101300 # Are different populations fairly represented in single-cell omic atlases?
+
+# Never show these. Give a reason so the next person knows why.
+exclude:
+  - doi: 10.7936/k7wm1cvn
+    reason: PhD dissertation
+  - doi: 10.1016/j.jalz.2017.07.096
+    reason: conference abstract
+  - doi: 10.1016/j.jalz.2016.06.453
+    reason: conference abstract
+
+# Extra details per paper, keyed by DOI.
+#   code:             repository URL
+#   links:            [{ label, url }]
+#   coFirst: true     the PI is a co-first author
+#   coCorresponding:  the PI is a co-corresponding author
+#   authorsText:      replaces the author list (for consortium authorship)
+#   authors:          full list of names, for when OpenAlex has the authors wrong
+#   title:            corrected title
+extras:
+  10.1038/s41586-020-1969-6:
+    authorsText: ICGC/TCGA Pan-Cancer Analysis of Whole Genomes Consortium
+  10.1158/2159-8290.cd-25-0470:
+    title: LIF-Induced Tumor Plasticity Establishes an Immunosuppressive Myeloid Niche in LKB1-Mutant Lung Cancer
+  10.1016/j.cell.2018.03.039:
+    code: https://github.com/ding-lab/PanCanAtlasGermline
+    links:
+      - { label: Data (GDC), url: 'https://gdc.cancer.gov/about-data/publications/PanCanAtlas-Germline-AWG' }
+      - { label: Talk, url: 'https://www.youtube.com/watch?v=-jDVm8_x-zM' }
+  10.5281/zenodo.24972887:
+    code: https://github.com/Huang-lab/PanCanAtlasGermline2026
+  10.64898/2026.04.14.718452:
+    code: https://github.com/Huang-lab/fastVEP
+    links:
+      - { label: fastVEP.org, url: 'https://fastvep.org/' }
+  10.64898/2026.11.16.26368228:
+    code: https://github.com/Huang-lab/fastVEP
+  10.64898/2026.03.31.715630:
+    code: https://github.com/Huang-lab/RastQC
+  10.64898/2026.04.29.721634:
+    code: https://github.com/Huang-lab/AgentReplication
+  10.1093/gigascience/giag011:
+    code: https://github.com/Huang-lab/BEACON
+  10.1093/gigascience/giae113:
+    code: https://github.com/Huang-lab/pQTL
+  10.46471/gigabyte.126:
+    links:
+      - { label: GetFreeCopy.com, url: 'https://getfreecopy.com/' }
+  10.1038/s43856-024-00437-7:
+    code: https://github.com/Huang-lab/dementia-survival-prediction
+  10.1038/s41593-025-02063-5:
+    coFirst: true
+    coCorresponding: true
+  10.3390/cancers13184572:
+    coCorresponding: true
+  10.1186/s13073-021-00964-1:
+    coCorresponding: true
+    code: https://github.com/WangZishan/TCGASecondaryPredisposition
+  10.1038/s41598-021-93126-7:
+    code: https://github.com/Huang-lab/covid19-diagnosis-prediction
+  10.2147/cmar.s311548:
+    coCorresponding: true
+  10.1016/j.xcrm.2021.100276:
+    coCorresponding: true
+    code: https://github.com/tao-qing/DDRImmune
+  10.1038/s41467-021-22481-w:
+    coCorresponding: true
+    code: https://github.com/ding-lab/hotspot3d
+  10.1142/9789811232701_0017:
+    code: https://github.com/Huang-lab/AeQTL
+  10.1186/s13073-020-00744-3:
+    code: https://github.com/Huang-lab/AncestralCancerPredisposition
+    # OpenAlex drops the first author and lists the second twice.
+    authors:
+      - Ninad Oak
+      - Andrew D. Cherniack
+      - R. Jay Mashl
+      - TCGA Analysis Network
+      - Fred R. Hirsch
+      - Li Ding
+      - Rameen Beroukhim
+      - Zeynep H. Gümüş
+      - Sharon E. Plon
+      - Kuan-lin Huang
+  10.1016/j.ccell.2020.04.012:
+    coFirst: true
+  10.1371/journal.pcbi.1007723:
+    links:
+      - { label: Talk, url: 'https://www.youtube.com/watch?v=O6HZJgqhxA4' }
+  10.1074/mcp.ra118.001243:
+    coCorresponding: true
+    code: https://github.com/ding-lab/phosphoproteomics
+  10.1093/bioinformatics/bty649:
+    code: https://github.com/ding-lab/CharGer
+  10.1002/humu.23668:
+    code: https://github.com/nroak/ADmiRE
+  10.1038/nn.4587:
+    coFirst: true
+    code: https://github.com/kuanlinhuang/AD_SPI1_project
+    links:
+      - { label: Talk, url: 'https://www.youtube.com/watch?v=3XiOkwo0X_4' }
+  10.1038/ncomms14864:
+    coFirst: true
+    code: https://github.com/kuanlinhuang/PDXNatComm2017
+    links:
+      - { label: Talk, url: 'https://www.youtube.com/watch?v=c3QaJ19sjS4' }

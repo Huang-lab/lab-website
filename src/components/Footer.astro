@@ -1,0 +1,122 @@
+---
+import Mark from './Mark.astro';
+import { href, site } from '../site.config';
+
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="wrap cols">
+    <div class="about">
+      <p class="brand"><Mark size={28} /> {site.name} <span>{site.subtitle}</span></p>
+      <p>
+        {site.department}<br />
+        <a href={site.links.institution}>{site.institution}</a><br />
+        {site.city}
+      </p>
+      <p><a href={`mailto:${site.email}`}>{site.email}</a></p>
+    </div>
+    <nav aria-label="Footer">
+      <h2>Lab</h2>
+      <ul>
+        {site.nav.map((item) => <li><a href={href(item.path)}>{item.label}</a></li>)}
+      </ul>
+    </nav>
+    <nav aria-label="Elsewhere">
+      <h2>Elsewhere</h2>
+      <ul>
+        <li><a href={site.links.github}>GitHub</a></li>
+        <li><a href={site.links.scholar}>Google Scholar</a></li>
+        <li><a href={site.links.jrnlclub}>JRNLClub</a></li>
+        <li><a href={site.links.x}>X</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap legal">
+    <p>
+      We dedicate our work to study participants, patients, and their families.
+    </p>
+    <p>
+      © {year} {site.name}. This site is maintained by the lab and is not an official publication of
+      the Mount Sinai Health System.
+    </p>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    margin-top: clamp(3rem, 8vw, 6rem);
+    padding-block: 3.5rem 2.5rem;
+    background: var(--bg-sunken);
+    border-top: 1px solid var(--line);
+    font-size: 0.94rem;
+    color: var(--ink-2);
+  }
+
+  .cols {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr));
+    gap: 2.5rem;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    font-family: var(--font-serif);
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .brand span {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    font-weight: 400;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+  }
+
+  h2 {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    margin-bottom: 0.9rem;
+  }
+
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  li {
+    margin-bottom: 0.45rem;
+  }
+
+  .legal {
+    margin-top: 2.75rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--line);
+    font-size: 0.85rem;
+    color: var(--ink-3);
+  }
+
+  .legal p {
+    margin-bottom: 0.4rem;
+  }
+
+  @media (max-width: 40rem) {
+    .cols {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .about {
+      grid-column: 1 / -1;
+    }
+  }
+</style>

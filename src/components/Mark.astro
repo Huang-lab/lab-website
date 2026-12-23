@@ -1,0 +1,56 @@
+---
+// The lab mark: one turn of the double helix, with the base pair at its centre picked out.
+// The shape comes from src/lib/iris.mjs, which the favicon and the social image also use
+// (run `node scripts/make-brand.mjs` after changing it).
+import { mark } from '../lib/iris.mjs';
+
+interface Props {
+  /** Height in pixels; the mark is half as wide as it is tall. */
+  size?: number;
+}
+const { size = 34 } = Astro.props;
+const { width, height, stroke, rungStroke, front, back, rungs } = mark();
+---
+
+<svg class="mark" width={(size * width) / height} height={size} viewBox={`0 0 ${width} ${height}`} aria-hidden="true">
+  {rungs.map((rung) => <path class:list={['rung', { variant: rung.variant }]} d={rung.d} stroke-width={rungStroke} />)}
+  <path class="strand" d={back} stroke-width={stroke} />
+  <path class="strand" d={front} stroke-width={stroke} />
+</svg>
+
+<style>
+  .mark {
+    flex: none;
+    transition: transform 0.9s cubic-bezier(0.3, 0.7, 0.2, 1);
+  }
+
+  path {
+    fill: none;
+  }
+
+  .strand {
+    stroke: var(--ink);
+    stroke-linecap: round;
+  }
+
+  .rung {
+    stroke: var(--ink-3);
+    opacity: 0.75;
+  }
+
+  .rung.variant {
+    stroke: var(--accent);
+    opacity: 1;
+  }
+
+  /* The helix turns once about its own axis when the lab name is hovered. */
+  :global(a:hover) > .mark {
+    transform: rotateY(360deg);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .mark {
+      transition: none;
+    }
+  }
+</style>

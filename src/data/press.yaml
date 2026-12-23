@@ -1,0 +1,114 @@
+# Press coverage of the lab. The site sorts it by date. The home page shows the three newest,
+# one per paper or topic.
+#
+# To add a story: copy a block, paste it anywhere in this file, and fill it in.
+#
+#   date    the date printed on the story, as YYYY-MM-DD; if it prints no day, just the year
+#   outlet  who published it
+#   title   the headline, as published (keep the quotes around it)
+#   url     link to the story
+#   paper   optional: the DOI of the paper the story is about
+#   topic   optional: what the story is about when it is not a paper, such as a prize.
+#           Give every story on the same news the same topic.
+
+- date: 2026-07-21
+  outlet: GenomeWeb
+  title: "European Ancestry Overrepresentation, Other Biases Found in Single-Cell Omic Atlas Analysis"
+  url: https://www.genomeweb.com/genetic-research/european-ancestry-overrepresentation-other-biases-found-single-cell-omic-atlas
+  paper: 10.1016/j.xgen.2026.101300
+
+- date: 2026-07-20
+  outlet: Mount Sinai
+  title: "Single-Cell Atlases of the Human Body May Not Fairly Represent Global Populations, Mount Sinai Study Finds"
+  url: https://www.mountsinai.org/about/newsroom/2026/single-cell-atlases-of-the-human-body-may-not-fairly-represent-global-populations-mount-sinai-study-finds
+  paper: 10.1016/j.xgen.2026.101300
+
+- date: 2026-04-02
+  outlet: Drug Discovery World
+  title: "AI-powered ‘co-scientist’ wins prestigious Alzheimer’s prize"
+  url: https://www.ddw-online.com/ai-powered-co-scientist-wins-prestigious-alzheimers-prize-41147-202604/
+  topic: Alzheimer’s Insights AI Prize
+
+- date: 2026-03-27
+  outlet: Alzforum
+  title: "AI for AD: Developers Throw Their Hats into the Ring"
+  url: https://www.alzforum.org/news/conference-coverage/ai-ad-developers-throw-their-hats-ring
+  topic: Alzheimer’s Insights AI Prize
+
+- date: 2026-03-27
+  outlet: Mount Sinai
+  title: "Mount Sinai Scientists Recognized With Global AI Prize for Novel Alzheimer’s Disease Research Platform"
+  url: https://www.mountsinai.org/about/newsroom/2026/mount-sinai-scientists-recognized-with-global-ai-prize-for-novel-alzheimers-disease-research-platform
+  topic: Alzheimer’s Insights AI Prize
+
+- date: 2026-03-20
+  outlet: AD Data Initiative
+  title: "Alzheimer’s Disease Data Initiative Doubles $1M Prize Competition for Agentic AI Solutions to Accelerate Alzheimer’s Research"
+  url: https://www.alzheimersdata.org/news/alzheimer-s-disease-data-initiative-doubles-1m-prize-competition-for-agentic-ai-solutions-to-accelerate-alzheimer-s-research
+  topic: Alzheimer’s Insights AI Prize
+
+# The NIH page lists the winners and prints no date; they were announced in April 2026.
+- date: 2026
+  outlet: National Institutes of Health
+  title: "Replication Prize"
+  url: https://www.nih.gov/challenges/replication-prize
+
+# From the Genetics and Genomic Sciences 2025 report, which prints no date.
+- date: 2025
+  outlet: Mount Sinai
+  title: "Powering Precision Medicine with AI - For Everyone"
+  url: https://reports.mountsinai.org/article/genetics2025-ai-and-precision-medicine
+
+- date: 2024-03-14
+  outlet: Mount Sinai Today
+  title: "AI Spotlight: Predicting Risk of Death in Dementia Patients"
+  url: https://health.mountsinai.org/blog/ai-spotlight-predicting-risk-of-death-in-dementia-patients/
+  paper: 10.1038/s43856-024-00437-7
+
+- date: 2024-02-29
+  outlet: Healthcare Dive
+  title: "Machine Learning Models Predict Mortality Among Dementia Patients"
+  url: https://www.healthcaredive.com/news/Machine-Learning-Models-Predict-Mortality-Among-Dementia-Patients/881663/
+  paper: 10.1038/s43856-024-00437-7
+
+- date: 2024-02-28
+  outlet: Mount Sinai
+  title: "AI Finds Key Signs That Predict Patient Survival Across Dementia Types"
+  url: https://www.mountsinai.org/about/newsroom/2024/ai-finds-key-signs-that-predict-patient-survival-across-dementia-types
+  paper: 10.1038/s43856-024-00437-7
+
+- date: 2021-12-27
+  outlet: CURE
+  title: "Genomic Features in Young Adults With Cancer May Differ Than in Older Patients, Which May Help Steer Treatment Decisions"
+  url: https://www.curetoday.com/view/genomic-features-in-young-adults-with-cancer-may-differ-than-in-older-patients-which-may-help-steer-treatment-decisions
+  paper: 10.1016/j.celrep.2021.110005
+
+- date: 2021-11-16
+  outlet: The ASCO Post
+  title: "Study Reveals Genomic Differences Between 14 Tumor Types in Younger vs Older Adults"
+  url: https://ascopost.com/news/november-2021/study-reveals-genomic-differences-between-14-tumor-types-in-younger-vs-older-adults/
+  paper: 10.1016/j.celrep.2021.110005
+
+- date: 2021-11-16
+  outlet: Mount Sinai
+  title: "Young Adult Cancer Patients May Need Different Treatment Options"
+  url: https://www.mountsinai.org/about/newsroom/2021/young-adult-cancer-patients-may-need-different-treatment-options
+  paper: 10.1016/j.celrep.2021.110005
+
+- date: 2020-08-20
+  outlet: Mount Sinai Today
+  title: "Men Hospitalized for COVID-19 Were Younger and Healthier Than Women Who Were Hospitalized"
+  url: https://health.mountsinai.org/blog/men-hospitalized-for-covid-19-were-younger-and-healthier-than-women-who-were-hospitalized/
+  paper: 10.1038/s43856-021-00006-2
+
+- date: 2018-04-05
+  outlet: WashU Medicine
+  title: "Major milestone reached in effort to ID cancers’ genetic roots"
+  url: https://medicine.washu.edu/news/major-milestone-reached-in-effort-to-id-cancers-genetic-roots/
+  paper: 10.1016/j.cell.2018.03.039
+
+- date: 2017-06-26
+  outlet: Mount Sinai
+  title: "Risk of Developing Alzheimer’s Disease Linked to a Network of Genes Associated With Myeloid Cells"
+  url: https://www.mountsinai.org/about/newsroom/2017/risk-of-developing-alzheimers-disease-linked-to-a-network-of-genes-associated-with-myeloid-cells
+  paper: 10.1038/nn.4587

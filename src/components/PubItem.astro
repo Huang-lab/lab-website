@@ -1,0 +1,42 @@
+---
+import { authorParts, selfMarks, type LabYears, type Publication } from '../lib/publications';
+
+interface Props {
+  publication: Publication;
+  labNames: LabYears;
+  /** Show how often the paper has been cited. */
+  citations?: boolean;
+}
+
+const { publication: p, labNames, citations = false } = Astro.props;
+const parts = authorParts(p, labNames);
+const marks = selfMarks(p);
+
+// The author line is assembled as one string, so its commas and spaces never depend on how
+// the template below happens to be indented.
+const escape = (text: string) => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const authorsHtml = parts
+  .map((part, index) => {
+    const separator = index === 0 ? '' : part.kind !== 'gap' && parts[index - 1].kind !== 'gap' ? ', ' : ' ';
+    const text = escape(part.text);
+    if (part.kind === 'self') return `${separator}<span class="self">${text}${escape(marks)}</span>`;
+    if (part.kind === 'lab') return `${separator}<span class="lab">${text}</span>`;
+    return separator + text;
+  })
+  .join('');
+---
+
+<li class="pub">
+  <h3 class="pub-title">
+    {p.url ? <a href={p.url}>{p.title}</a> : p.title}
+  </h3>
+  <p class="pub-authors" set:html={authorsHtml} />
+  <p class="pub-meta">
+    <span><span class="venue">{p.venue ?? 'Preprint'}</span> {p.year}</span>
+    {p.type === 'preprint' && <span class="tag">Preprint</span>}
+    {citations && Boolean(p.citations) && <span class="cited">{p.citations!.toLocaleString('en-US')} citations</span>}
+    {p.freeCopy && <a href={p.freeCopy}>Free copy</a>}
+    {p.code && <a href={p.code}>Code</a>}
+    {p.links?.map((link) => <a href={link.url}>{link.label}</a>)}
+  </p>
+</li>

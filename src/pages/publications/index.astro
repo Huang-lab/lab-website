@@ -1,0 +1,59 @@
+---
+import Base from '../../layouts/Base.astro';
+import PubItem from '../../components/PubItem.astro';
+import { groupByYear, labMemberNames, selected } from '../../lib/publications';
+import { site } from '../../site.config';
+
+const labNames = await labMemberNames();
+const years = groupByYear(selected);
+const { recentMonths, minCitations } = site.selection;
+---
+
+<Base
+  title="Selected publications"
+  description="Selected papers led by the Huang Lab on cancer genomics, Alzheimer's disease, proteogenomics, variant interpretation, and AI agents for science."
+>
+  <header class="page-head wrap">
+    <span class="eyebrow">Publications</span>
+    <h1>Selected publications</h1>
+    <p class="lede">
+      Work the lab led: everything from the past {recentMonths / 12} years, and earlier papers cited
+      at least {minCitations} times. The complete record is on
+      <a href={site.links.scholar}>Google Scholar</a> and <a href={site.links.pubmed}>PubMed</a>.
+    </p>
+  </header>
+
+  <div class="wrap">
+    <p class="legend muted">
+      <strong>Kuan-lin Huang</strong> and lab members are in bold. * co-first author. # co-corresponding
+      author.
+    </p>
+    {
+      years.map(([year, list]) => (
+        <section>
+          <h2 class="year-heading">{year}</h2>
+          <ul class="pubs">
+            {list.map((publication) => <PubItem publication={publication} labNames={labNames} />)}
+          </ul>
+        </section>
+      ))
+    }
+  </div>
+</Base>
+
+<style>
+  .legend {
+    margin: 0;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--line);
+    font-size: 0.88rem;
+  }
+
+  .legend strong {
+    color: var(--ink);
+  }
+
+  .year-heading {
+    margin-top: 1.75rem;
+  }
+</style>

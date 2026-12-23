@@ -1,0 +1,5641 @@
+{
+ "publications": [
+  {
+   "id": "W7248846176",
+   "doi": "10.5281/zenodo.24972887",
+   "title": "Pathogenic germline variants in 10,389 cancers: 2026 update",
+   "year": 2026,
+   "date": "2026-12-08",
+   "type": "preprint",
+   "venue": "Zenodo",
+   "url": "https://doi.org/10.5281/zenodo.24972887",
+   "authors": [
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "first",
+   "corresponding": true,
+   "citations": 0,
+   "code": "https://github.com/Huang-lab/PanCanAtlasGermline2026"
+  },
+  {
+   "id": "W7236207359",
+   "doi": "10.64898/2026.11.16.26368228",
+   "title": "Transparent Implementation and Benchmarking of ACMG/AMP Variant Classification in fastVEP",
+   "year": 2026,
+   "date": "2026-11-18",
+   "type": "preprint",
+   "venue": "medRxiv",
+   "url": "https://doi.org/10.64898/2026.11.16.26368228",
+   "authors": [
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Mythily Ganapathi"
+    },
+    {
+     "name": "Wendy Chung"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "first",
+   "corresponding": true,
+   "citations": 0,
+   "code": "https://github.com/Huang-lab/fastVEP"
+  },
+  {
+   "id": "W4414792977",
+   "doi": "10.1016/j.xgen.2026.101300",
+   "title": "Are different populations fairly represented in single-cell omic atlases?",
+   "year": 2026,
+   "date": "2026-07-20",
+   "type": "review",
+   "venue": "Cell Genomics",
+   "url": "https://doi.org/10.1016/j.xgen.2026.101300",
+   "authors": [
+    {
+     "name": "Catrina Yang"
+    },
+    {
+     "name": "Kavitharini Saravanan"
+    },
+    {
+     "name": "Aryan Saharan"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 2
+  },
+  {
+   "id": "W7164313882",
+   "doi": "10.1002/alz.71558",
+   "title": "Allele specific expression in Alzheimer's disease",
+   "year": 2026,
+   "date": "2026-06-01",
+   "type": "article",
+   "venue": "Alzheimer's & Dementia",
+   "url": "https://doi.org/10.1002/alz.71558",
+   "authors": [
+    {
+     "name": "Zishan Wang"
+    },
+    {
+     "name": "Delowar Hossain"
+    },
+    {
+     "name": "Judy Jiaru Wang"
+    },
+    {
+     "name": "Varun Ramanan Subramaniam"
+    },
+    {
+     "name": "Bin Zhang"
+    },
+    {
+     "name": "Minghui Wang"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 0
+  },
+  {
+   "id": "W7162675507",
+   "doi": "10.1016/j.medj.2026.101150",
+   "title": "Capturing multi-disease states on a spectrum with machine learning and routine clinical data",
+   "year": 2026,
+   "date": "2026-05-28",
+   "type": "article",
+   "venue": "Med",
+   "url": "https://doi.org/10.1016/j.medj.2026.101150",
+   "authors": [
+    {
+     "name": "Iain S. Forrest"
+    },
+    {
+     "name": "Ben Omega Petrazzini"
+    },
+    {
+     "name": "Robert Chen"
+    },
+    {
+     "name": "Ashira Blazer"
+    },
+    {
+     "name": "Sascha N. Goonewardena"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Judy Cho"
+    },
+    {
+     "name": "Girish N. Nadkarni"
+    },
+    {
+     "name": "Alexander W. Charney"
+    },
+    {
+     "name": "Robert S. Rosenson"
+    },
+    {
+     "name": "Ghislain Rocheleau"
+    },
+    {
+     "name": "Daniel M. Jordan"
+    },
+    {
+     "name": "Ron Do"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 1,
+   "freeCopy": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13225617/pdf/nihms-2174364.pdf"
+  },
+  {
+   "id": "W7160107350",
+   "doi": "10.64898/2026.04.29.721634",
+   "title": "Agent-Driven Validation of Oncology Therapeutic Targets",
+   "year": 2026,
+   "date": "2026-05-03",
+   "type": "preprint",
+   "venue": "bioRxiv",
+   "url": "https://doi.org/10.64898/2026.04.29.721634",
+   "authors": [
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "first",
+   "corresponding": true,
+   "citations": 0,
+   "code": "https://github.com/Huang-lab/AgentReplication"
+  },
+  {
+   "id": "W7155204567",
+   "doi": "10.64898/2026.04.19.719462",
+   "title": "An Agentic Platform for Drug Repurposing Unified across Molecular, Phenotypic, and Clinical Scales",
+   "year": 2026,
+   "date": "2026-04-22",
+   "type": "preprint",
+   "venue": "bioRxiv",
+   "url": "https://doi.org/10.64898/2026.04.19.719462",
+   "authors": [
+    {
+     "name": "C Wang"
+    },
+    {
+     "name": "Mohamed El Moussaoui"
+    },
+    {
+     "name": "Dongdong Zhang"
+    },
+    {
+     "name": "Prathiksha Prabhakaraalva"
+    },
+    {
+     "name": "Serge Merzliakov"
+    },
+    {
+     "name": "Rita Jui-Hsien Lu"
+    },
+    {
+     "name": "Nabila Zaman"
+    },
+    {
+     "name": "Goutam Chakraborty"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 0
+  },
+  {
+   "id": "W7155100221",
+   "doi": "10.64898/2026.04.17.718766",
+   "title": "Tissue-Specific Prevalence and Clonal Architecture of BRCA1/2 LOH-Inducing Chromosomal Aneuploidy",
+   "year": 2026,
+   "date": "2026-04-21",
+   "type": "preprint",
+   "venue": "bioRxiv",
+   "url": "https://doi.org/10.64898/2026.04.17.718766",
+   "authors": [
+    {
+     "name": "Xinfeng Wang"
+    },
+    {
+     "name": "Saumya Dushyant Sisoudiya"
+    },
+    {
+     "name": "Mahad Bihie"
+    },
+    {
+     "name": "Yves Greatti"
+    },
+    {
+     "name": "Julián Grandvallet Contreras"
+    },
+    {
+     "name": "Tomi Wei Jun"
+    },
+    {
+     "name": "Smruthy Sivakumar"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 0
+  },
+  {
+   "id": "W7155013855",
+   "doi": "10.1158/2159-8290.cd-25-0470",
+   "title": "LIF-Induced Tumor Plasticity Establishes an Immunosuppressive Myeloid Niche in LKB1-Mutant Lung Cancer",
+   "year": 2026,
+   "date": "2026-04-20",
+   "type": "article",
+   "venue": "Cancer Discovery",
+   "url": "https://doi.org/10.1158/2159-8290.cd-25-0470",
+   "authors": [
+    {
+     "name": "Ray Pillai"
+    },
+    {
+     "name": "Ali Rashidfarrokhi"
+    },
+    {
+     "name": "Yuan Hao"
+    },
+    {
+     "name": "Warren Wu"
+    },
+    {
+     "name": "Mariana Camargo Silva Mancini"
+    },
+    {
+     "name": "Burcu Karadal-Ferrena"
+    },
+    {
+     "name": "Sofia G. Dimitriadoy"
+    },
+    {
+     "name": "Michael Cross"
+    },
+    {
+     "name": "Anna H. Yeaton"
+    },
+    {
+     "name": "Shih Ming Huang"
+    },
+    {
+     "name": "Arjun J. Bhutkar"
+    },
+    {
+     "name": "Alberto M. Herrera"
+    },
+    {
+     "name": "Sahith Rajalingam"
+    },
+    {
+     "name": "Makiko Hayashi"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Eric Bartnicki"
+    },
+    {
+     "name": "Anastasia-Maria Zavitsanou"
+    },
+    {
+     "name": "Ellie N. Ivanova"
+    },
+    {
+     "name": "Corrin A. Wohlhieter"
+    },
+    {
+     "name": "Sarah E. LeBoeuf"
+    },
+    {
+     "name": "Ting Chen"
+    },
+    {
+     "name": "Cynthia A. Loomis"
+    },
+    {
+     "name": "Ruth Kulicke"
+    },
+    {
+     "name": "Fred P. Davis"
+    },
+    {
+     "name": "Nicolas Stransky"
+    },
+    {
+     "name": "Gromoslaw Aleksander Smolen"
+    },
+    {
+     "name": "Jun-Chieh James Tsay"
+    },
+    {
+     "name": "Fernando Moreira Simabuco"
+    },
+    {
+     "name": "Charles M. Rudin"
+    },
+    {
+     "name": "Andre Luis Moreira"
+    },
+    {
+     "name": "Kamal Mohan Khanna"
+    },
+    {
+     "name": "Harvey Ira Pass"
+    },
+    {
+     "name": "Kwok-Kin Wong"
+    },
+    {
+     "name": "Shohei Koide"
+    },
+    {
+     "name": "Aristotelis Tsirigos"
+    },
+    {
+     "name": "Sergei B. Koralov"
+    },
+    {
+     "name": "Thales Y. Papagiannakopoulos"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 8
+  },
+  {
+   "id": "W7154601886",
+   "doi": "10.64898/2026.04.14.718452",
+   "title": "fastVEP: A High-Performance Variant Effect Predictor Implemented in Rust",
+   "year": 2026,
+   "date": "2026-04-16",
+   "type": "preprint",
+   "venue": "bioRxiv",
+   "url": "https://doi.org/10.64898/2026.04.14.718452",
+   "authors": [
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "first",
+   "corresponding": true,
+   "citations": 5,
+   "code": "https://github.com/Huang-lab/fastVEP",
+   "links": [
+    {
+     "label": "fastVEP.org",
+     "url": "https://fastvep.org/"
+    }
+   ]
+  },
+  {
+   "id": "W7148509954",
+   "doi": "10.64898/2026.03.31.715630",
+   "title": "RastQC: High-Performance Sequencing Quality Control Written in Rust",
+   "year": 2026,
+   "date": "2026-04-02",
+   "type": "preprint",
+   "venue": "bioRxiv",
+   "url": "https://doi.org/10.64898/2026.03.31.715630",
+   "authors": [
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "first",
+   "corresponding": true,
+   "citations": 2,
+   "code": "https://github.com/Huang-lab/RastQC"
+  },
+  {
+   "id": "W7130818832",
+   "doi": "10.1016/j.ebiom.2026.106181",
+   "title": "Quantifying rate-limiting genetic variation in breast and ovarian tumourigenesis",
+   "year": 2026,
+   "date": "2026-02-21",
+   "type": "article",
+   "venue": "EBioMedicine",
+   "url": "https://doi.org/10.1016/j.ebiom.2026.106181",
+   "authors": [
+    {
+     "name": "Kathleen E. Houlahan"
+    },
+    {
+     "name": "Mahad Bihie"
+    },
+    {
+     "name": "Yves Greatti"
+    },
+    {
+     "name": "Julián Grandvallet Contreras"
+    },
+    {
+     "name": "Daniel Jeremy Fulop"
+    },
+    {
+     "name": "Gonzalo López"
+    },
+    {
+     "name": "Marc J. Williams"
+    },
+    {
+     "name": "Hsin-Hsiung Huang"
+    },
+    {
+     "name": "Peter Van Loo"
+    },
+    {
+     "name": "Paul C. Boutros"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 0
+  },
+  {
+   "id": "W7126223547",
+   "doi": "10.1093/gigascience/giag011",
+   "title": "Expression-driven genetic dependency reveals targets for precision oncology",
+   "year": 2026,
+   "date": "2026-01-21",
+   "type": "article",
+   "venue": "GigaScience",
+   "url": "https://doi.org/10.1093/gigascience/giag011",
+   "authors": [
+    {
+     "name": "Abdülkadir Elmas"
+    },
+    {
+     "name": "Hillary M. Layden"
+    },
+    {
+     "name": "Jacob D. Ellis"
+    },
+    {
+     "name": "Luke N. Bartlett"
+    },
+    {
+     "name": "Xian Zhao"
+    },
+    {
+     "name": "Reika Kawabata-Iwakawa"
+    },
+    {
+     "name": "Zishan Wang"
+    },
+    {
+     "name": "Hideru Obinata"
+    },
+    {
+     "name": "Scott W. Hiebert"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 1,
+   "code": "https://github.com/Huang-lab/BEACON"
+  },
+  {
+   "id": "W4417309403",
+   "doi": "10.64898/2025.12.11.693698",
+   "title": "Widespread Epistasis between Cancer Driver Mutations and Allele-Specific Copy Number Variations",
+   "year": 2025,
+   "date": "2025-12-14",
+   "type": "preprint",
+   "venue": "bioRxiv",
+   "url": "https://doi.org/10.64898/2025.12.11.693698",
+   "authors": [
+    {
+     "name": "Serge Merzliakov"
+    },
+    {
+     "name": "Guanlan Dong"
+    },
+    {
+     "name": "Andrea Castro"
+    },
+    {
+     "name": "Mahad Bihie"
+    },
+    {
+     "name": "Yve Nichols-Evans"
+    },
+    {
+     "name": "Hannah K. Carter"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 0
+  },
+  {
+   "id": "W4414314397",
+   "doi": "10.1007/978-3-032-05870-6_11",
+   "title": "Predicting Patient Self-reported Race From Skin Histological Images with Deep Learning",
+   "year": 2025,
+   "date": "2025-09-19",
+   "type": "conference-paper",
+   "venue": "Lecture notes in computer science",
+   "url": "https://doi.org/10.1007/978-3-032-05870-6_11",
+   "authors": [
+    {
+     "name": "Shengjia Chen"
+    },
+    {
+     "name": "Ruchika Verma"
+    },
+    {
+     "name": "Kevin Clare"
+    },
+    {
+     "name": "Jannes Jegminat"
+    },
+    {
+     "name": "Eugenia Alleva"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Brandon M. Veremis"
+    },
+    {
+     "name": "Thomas J. Fuchs"
+    },
+    {
+     "name": "Gabriele S. V. Campanella"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 1
+  },
+  {
+   "id": "W4414183269",
+   "doi": "10.1038/s41593-025-02063-5",
+   "title": "Globally accessible platforms for the exchange of research findings and career development",
+   "year": 2025,
+   "date": "2025-09-15",
+   "type": "article",
+   "venue": "Nature Neuroscience",
+   "url": "https://doi.org/10.1038/s41593-025-02063-5",
+   "authors": [
+    {
+     "name": "Anna Salamero-Boix"
+    },
+    {
+     "name": "Eugenio Contreras-Castillo"
+    },
+    {
+     "name": "Chih-Chung Lin"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 0,
+   "coFirst": true,
+   "coCorresponding": true
+  },
+  {
+   "id": "W4413786315",
+   "doi": "10.1126/science.adm7066",
+   "title": "Machine learning–based penetrance of genetic variants",
+   "year": 2025,
+   "date": "2025-08-28",
+   "type": "article",
+   "venue": "Science",
+   "url": "https://doi.org/10.1126/science.adm7066",
+   "authors": [
+    {
+     "name": "Iain S. Forrest"
+    },
+    {
+     "name": "Ha My T. Vy"
+    },
+    {
+     "name": "Ghislain Rocheleau"
+    },
+    {
+     "name": "Daniel M. Jordan"
+    },
+    {
+     "name": "Ben Omega Petrazzini"
+    },
+    {
+     "name": "Girish N. Nadkarni"
+    },
+    {
+     "name": "Judy H. Cho"
+    },
+    {
+     "name": "Mythily Ganapathi"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Wendy K. Chung"
+    },
+    {
+     "name": "Ron Do"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 36,
+   "freeCopy": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12771675/pdf/nihms-2127250.pdf"
+  },
+  {
+   "id": "W4411568542",
+   "doi": "10.1038/s41588-025-02212-3",
+   "title": "Using large-scale population-based data to improve disease risk assessment of clinical variants",
+   "year": 2025,
+   "date": "2025-06-23",
+   "type": "review",
+   "venue": "Nature Genetics",
+   "url": "https://doi.org/10.1038/s41588-025-02212-3",
+   "authors": [
+    {
+     "name": "Iain S. Forrest"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Julie M. Eggington"
+    },
+    {
+     "name": "Wendy K. Chung"
+    },
+    {
+     "name": "Daniel M. Jordan"
+    },
+    {
+     "name": "Ron Do"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 17,
+   "freeCopy": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12321300/pdf/nihms-2098074.pdf"
+  },
+  {
+   "id": "W4409488923",
+   "doi": "10.1038/s41467-025-58796-1",
+   "title": "A clinical benchmark of public self-supervised pathology foundation models",
+   "year": 2025,
+   "date": "2025-04-17",
+   "type": "article",
+   "venue": "Nature Communications",
+   "url": "https://doi.org/10.1038/s41467-025-58796-1",
+   "authors": [
+    {
+     "name": "Gabriele S. V. Campanella"
+    },
+    {
+     "name": "Shengjia Chen"
+    },
+    {
+     "name": "Manbir Singh"
+    },
+    {
+     "name": "Ruchika Verma"
+    },
+    {
+     "name": "Silke Mühlstedt"
+    },
+    {
+     "name": "Jennifer J. Zeng"
+    },
+    {
+     "name": "Aryeh Stock"
+    },
+    {
+     "name": "Matthew McKnight Croken"
+    },
+    {
+     "name": "Brandon M. Veremis"
+    },
+    {
+     "name": "Abdülkadir Elmas"
+    },
+    {
+     "name": "Ivan Shujski"
+    },
+    {
+     "name": "Noora Neittaanmäki"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Ricky Kwan"
+    },
+    {
+     "name": "Jane Houldsworth"
+    },
+    {
+     "name": "Adam Jacob Schoenfeld"
+    },
+    {
+     "name": "Chad Vanderbilt"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 262
+  },
+  {
+   "id": "W4409412615",
+   "doi": "10.1016/j.cell.2025.03.026",
+   "title": "Precision proteogenomics reveals pan-cancer impact of germline variants",
+   "year": 2025,
+   "date": "2025-04-14",
+   "type": "article",
+   "venue": "Cell",
+   "url": "https://doi.org/10.1016/j.cell.2025.03.026",
+   "authors": [
+    {
+     "name": "Fernanda Martins Rodrigues"
+    },
+    {
+     "name": "Nadezhda V. Terekhanova"
+    },
+    {
+     "name": "Kathleen J. Imbach"
+    },
+    {
+     "name": "Karl R. Clauser"
+    },
+    {
+     "name": "Myvizhi Esai Selvan"
+    },
+    {
+     "name": "Isabel Mendizabal"
+    },
+    {
+     "name": "Yifat Geffen"
+    },
+    {
+     "name": "Yo Akiyama"
+    },
+    {
+     "name": "Myranda Maynard"
+    },
+    {
+     "name": "Tomer M. Yaron"
+    },
+    {
+     "name": "Yize Li"
+    },
+    {
+     "name": "Song Cao"
+    },
+    {
+     "name": "Erik P. Storrs"
+    },
+    {
+     "name": "Olivia S Gonda"
+    },
+    {
+     "name": "Adrián Gaite-Reguero"
+    },
+    {
+     "name": "Akshay Govindan"
+    },
+    {
+     "name": "Emily A. Kawaler"
+    },
+    {
+     "name": "Matthew A. Wyczalkowski"
+    },
+    {
+     "name": "Robert J. Klein"
+    },
+    {
+     "name": "Berk Turhan"
+    },
+    {
+     "name": "Karsten Krug"
+    },
+    {
+     "name": "D.R. Mani"
+    },
+    {
+     "name": "Felipe da Veiga Leprevost"
+    },
+    {
+     "name": "Alexey I. Nesvizhskii"
+    },
+    {
+     "name": "Steven A. Carr"
+    },
+    {
+     "name": "David Fenyö"
+    },
+    {
+     "name": "Michael A. Gillette"
+    },
+    {
+     "name": "Antonio Colaprico"
+    },
+    {
+     "name": "Antonio Iavarone"
+    },
+    {
+     "name": "Ana I. Robles"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Chandan Kumar-Sinha"
+    },
+    {
+     "name": "François Aguet"
+    },
+    {
+     "name": "Alexander J. Lazar"
+    },
+    {
+     "name": "Lewis C. Cantley"
+    },
+    {
+     "name": "Urko M. Marigorta"
+    },
+    {
+     "name": "Zeynep Hulya Gumus"
+    },
+    {
+     "name": "Matthew Hawkins Bailey"
+    },
+    {
+     "name": "Gad A. Getz"
+    },
+    {
+     "name": "Eduard Porta-Pardo"
+    },
+    {
+     "name": "Li Ding"
+    },
+    {
+     "name": "Eunkyung An"
+    },
+    {
+     "name": "Meenakshi Anurag"
+    },
+    {
+     "name": "Jasmin Bavarva"
+    },
+    {
+     "name": "Chet Birger"
+    },
+    {
+     "name": "Michael J. Birrer"
+    },
+    {
+     "name": "Anna P. Calinawan"
+    },
+    {
+     "name": "Michele Ceccarelli"
+    },
+    {
+     "name": "Daniel W. Chan"
+    },
+    {
+     "name": "Arul M. Chinnaiyan"
+    },
+    {
+     "name": "Hanbyul Cho"
+    },
+    {
+     "name": "Shrabanti Chowdhury"
+    },
+    {
+     "name": "Marcin P. Cieslik"
+    },
+    {
+     "name": "Daniel Cui Zhou"
+    },
+    {
+     "name": "Corbin Day"
+    },
+    {
+     "name": "Marcin J. Domagalski"
+    },
+    {
+     "name": "Yongchao Dou"
+    },
+    {
+     "name": "Brian J. Druker"
+    },
+    {
+     "name": "Nathan Edwards"
+    },
+    {
+     "name": "Matthew J. Ellis"
+    },
+    {
+     "name": "Steven M. Foltz"
+    },
+    {
+     "name": "Alicia Francis"
+    },
+    {
+     "name": "Tania J González-Robles"
+    },
+    {
+     "name": "Sara J.C. Gosline"
+    },
+    {
+     "name": "Runyu Hong"
+    },
+    {
+     "name": "Galen H. Hostetter"
+    },
+    {
+     "name": "Yingwei Hu"
+    },
+    {
+     "name": "Tara Hiltke"
+    },
+    {
+     "name": "Chen Huang"
+    },
+    {
+     "name": "Emily Huntsman"
+    },
+    {
+     "name": "Eric J. Jaehnig"
+    },
+    {
+     "name": "Scott D. Jewell"
+    },
+    {
+     "name": "Jiayi Ji"
+    },
+    {
+     "name": "Wen Jiang"
+    },
+    {
+     "name": "Lizabeth Katsnelson"
+    },
+    {
+     "name": "Karen A. Ketchum"
+    },
+    {
+     "name": "Iga Kolodziejczak"
+    },
+    {
+     "name": "Jonathan T. Lei"
+    },
+    {
+     "name": "Yuxing Liao"
+    },
+    {
+     "name": "Caleb M. Lindgren"
+    },
+    {
+     "name": "Tao Liu"
+    },
+    {
+     "name": "Weiping Ma"
+    },
+    {
+     "name": "Wilson McKerrow"
+    },
+    {
+     "name": "Chelsea J. Newton"
+    },
+    {
+     "name": "Robert E Oldroyd"
+    },
+    {
+     "name": "Gilbert S. Omenn"
+    },
+    {
+     "name": "Amanda G. Paulovich"
+    },
+    {
+     "name": "Francesca Petralia"
+    },
+    {
+     "name": "Boris Reva"
+    },
+    {
+     "name": "Karin D. Rodland"
+    },
+    {
+     "name": "Henry Rodriguez"
+    },
+    {
+     "name": "Kelly V. Ruggles"
+    },
+    {
+     "name": "Dmitry Rykunov"
+    },
+    {
+     "name": "Sara R. Savage"
+    },
+    {
+     "name": "Eric E. Schadt"
+    },
+    {
+     "name": "Michael Schnaubelt"
+    },
+    {
+     "name": "Tobias Schraink"
+    },
+    {
+     "name": "Zhiao Shi"
+    },
+    {
+     "name": "Richard D. Smith"
+    },
+    {
+     "name": "Xiaoyu Song"
+    }
+   ],
+   "authorsTruncated": true,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 16
+  },
+  {
+   "id": "W4407869777",
+   "doi": "10.1158/1078-0432.ccr-24-2785",
+   "title": "Germline Pathogenic DROSHA Variants Are Linked to Pineoblastoma and Wilms Tumor Predisposition",
+   "year": 2025,
+   "date": "2025-02-24",
+   "type": "article",
+   "venue": "Clinical Cancer Research",
+   "url": "https://doi.org/10.1158/1078-0432.ccr-24-2785",
+   "authors": [
+    {
+     "name": "Peter N. Fiorica"
+    },
+    {
+     "name": "Lisa Golmard"
+    },
+    {
+     "name": "Jung Kim"
+    },
+    {
+     "name": "Riyue Bao"
+    },
+    {
+     "name": "Frank Y. H. Lin"
+    },
+    {
+     "name": "Angshumoy Roy"
+    },
+    {
+     "name": "Allison K. Pribnow"
+    },
+    {
+     "name": "Melissa R. Perrino"
+    },
+    {
+     "name": "Julien Masliah-Planchon"
+    },
+    {
+     "name": "Sophie Michalak-Provost"
+    },
+    {
+     "name": "Jennifer Wong"
+    },
+    {
+     "name": "Mathilde Filser"
+    },
+    {
+     "name": "Dominique Stoppa-Lyonnet"
+    },
+    {
+     "name": "Franck Bourdeaut"
+    },
+    {
+     "name": "Afane Brahimi"
+    },
+    {
+     "name": "Olivier Ingster"
+    },
+    {
+     "name": "Giselle L. Saulnier Sholler"
+    },
+    {
+     "name": "Sarah A. Jackson"
+    },
+    {
+     "name": "Mark M. Sasaki"
+    },
+    {
+     "name": "Trent Fowler"
+    },
+    {
+     "name": "Anita Kar Yun Ng"
+    },
+    {
+     "name": "Ryan J. Corbett"
+    },
+    {
+     "name": "Rebecca S. Kaufman"
+    },
+    {
+     "name": "Jeremy S. Haley"
+    },
+    {
+     "name": "David J. Carey"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Sharon J. Diskin"
+    },
+    {
+     "name": "Jo Lynne Rokita"
+    },
+    {
+     "name": "Hussam Al-Kateb"
+    },
+    {
+     "name": "Rose B. McGee"
+    },
+    {
+     "name": "Joshua David Schiffman"
+    },
+    {
+     "name": "Kenneth Sung-Man Chen"
+    },
+    {
+     "name": "Douglas R. Stewart"
+    },
+    {
+     "name": "Donald Williams Parsons"
+    },
+    {
+     "name": "Sharon E. Plon"
+    },
+    {
+     "name": "Kris Ann P. Schultz"
+    },
+    {
+     "name": "Kenan Onel"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 10
+  },
+  {
+   "id": "W4406098017",
+   "doi": "10.1093/gigascience/giae113",
+   "title": "Mutation impact on mRNA versus protein expression across human cancers",
+   "year": 2025,
+   "date": "2025-01-06",
+   "type": "article",
+   "venue": "GigaScience",
+   "url": "https://doi.org/10.1093/gigascience/giae113",
+   "authors": [
+    {
+     "name": "Yuqi Liu"
+    },
+    {
+     "name": "Abdülkadir Elmas"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 20,
+   "code": "https://github.com/Huang-lab/pQTL"
+  },
+  {
+   "id": "W4400601311",
+   "doi": "10.48550/arxiv.2407.07841",
+   "title": "Benchmarking Embedding Aggregation Methods in Computational Pathology: A Clinical Data Perspective",
+   "year": 2024,
+   "date": "2024-11-17",
+   "type": "conference-paper",
+   "venue": "Proceedings of Machine Learning Research",
+   "url": "https://doi.org/10.48550/arxiv.2407.07841",
+   "authors": [
+    {
+     "name": "Shengjia Chen"
+    },
+    {
+     "name": "Gabriele S. V. Campanella"
+    },
+    {
+     "name": "Abdülkadir Elmas"
+    },
+    {
+     "name": "Aryeh Stock"
+    },
+    {
+     "name": "Jennifer J. Zeng"
+    },
+    {
+     "name": "Alexandros D. Polydorides"
+    },
+    {
+     "name": "Adam Jacob Schoenfeld"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Jane Houldsworth"
+    },
+    {
+     "name": "Chad Vanderbilt"
+    },
+    {
+     "name": "Thomas J. Fuchs"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 32
+  },
+  {
+   "id": "W4404259992",
+   "doi": "10.1101/2024.11.11.619147",
+   "title": "Master regulators governing protein abundance across ten human cancer types",
+   "year": 2024,
+   "date": "2024-11-12",
+   "type": "preprint",
+   "venue": "bioRxiv",
+   "url": "https://doi.org/10.1101/2024.11.11.619147",
+   "authors": [
+    {
+     "name": "Zishan Wang"
+    },
+    {
+     "name": "Megan L. Wojciechowicz"
+    },
+    {
+     "name": "Jordan Rosen"
+    },
+    {
+     "name": "Abdülkadir Elmas"
+    },
+    {
+     "name": "Won-Min Song"
+    },
+    {
+     "name": "Yansheng Liu"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 0
+  },
+  {
+   "id": "W4401386769",
+   "doi": "10.1016/j.isci.2024.110640",
+   "title": "Structural analysis of genomic and proteomic signatures reveal dynamic expression of intrinsically disordered regions in breast cancer",
+   "year": 2024,
+   "date": "2024-08-07",
+   "type": "article",
+   "venue": "iScience",
+   "url": "https://doi.org/10.1016/j.isci.2024.110640",
+   "authors": [
+    {
+     "name": "Nicole Zatorski"
+    },
+    {
+     "name": "Yifei Sun"
+    },
+    {
+     "name": "Abdülkadir Elmas"
+    },
+    {
+     "name": "Christian Dallago"
+    },
+    {
+     "name": "Timothy Karl"
+    },
+    {
+     "name": "David F. Stein"
+    },
+    {
+     "name": "Burkhard Rost"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Martin J. Walsh"
+    },
+    {
+     "name": "Avner Schlessinger"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 2
+  },
+  {
+   "id": "W4400411800",
+   "doi": "10.3390/ijms25137376",
+   "title": "Associations of Circulating Biomarkers with Disease Risks: A Two-Sample Mendelian Randomization Study",
+   "year": 2024,
+   "date": "2024-07-05",
+   "type": "article",
+   "venue": "International Journal of Molecular Sciences",
+   "url": "https://doi.org/10.3390/ijms25137376",
+   "authors": [
+    {
+     "name": "Abdülkadir Elmas"
+    },
+    {
+     "name": "Kevin Spehar"
+    },
+    {
+     "name": "Ron Do"
+    },
+    {
+     "name": "Joseph M. Castellano"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 4
+  },
+  {
+   "id": "W4399129439",
+   "doi": "10.46471/gigabyte.126",
+   "title": "Get Free Copy: a multi-repository search platform for biomedical publications",
+   "year": 2024,
+   "date": "2024-05-29",
+   "type": "article",
+   "venue": "Gigabyte",
+   "url": "https://doi.org/10.46471/gigabyte.126",
+   "authors": [
+    {
+     "name": "Nodir Kosimkhujaev"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 2,
+   "links": [
+    {
+     "label": "GetFreeCopy.com",
+     "url": "https://getfreecopy.com/"
+    }
+   ]
+  },
+  {
+   "id": "W4392233569",
+   "doi": "10.1038/s43856-024-00437-7",
+   "title": "Machine learning models identify predictive features of patient mortality across dementia types",
+   "year": 2024,
+   "date": "2024-02-28",
+   "type": "article",
+   "venue": "Communications Medicine",
+   "url": "https://doi.org/10.1038/s43856-024-00437-7",
+   "authors": [
+    {
+     "name": "Jimmy Zhang"
+    },
+    {
+     "name": "Luo Song"
+    },
+    {
+     "name": "Zachary Miller"
+    },
+    {
+     "name": "Kwun Chuen Gary Chan"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 28,
+   "code": "https://github.com/Huang-lab/dementia-survival-prediction"
+  },
+  {
+   "id": "W4389782953",
+   "doi": "10.1186/s13045-023-01517-2",
+   "title": "Multiscale protein networks systematically identify aberrant protein interactions and oncogenic regulators in seven cancer types",
+   "year": 2023,
+   "date": "2023-12-15",
+   "type": "article",
+   "venue": "Journal of Hematology & Oncology",
+   "url": "https://doi.org/10.1186/s13045-023-01517-2",
+   "authors": [
+    {
+     "name": "Won-Min Song"
+    },
+    {
+     "name": "Abdülkadir Elmas"
+    },
+    {
+     "name": "Richard Farias"
+    },
+    {
+     "name": "Peng Xu"
+    },
+    {
+     "name": "Xianxiao Zhou"
+    },
+    {
+     "name": "Benjamin David Hopkins"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Bin Zhang"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": true,
+   "citations": 15
+  },
+  {
+   "id": "W4318323829",
+   "doi": "10.1007/s00262-023-03381-y",
+   "title": "Using EGFR amplification to stratify recurrent glioblastoma treated with immune checkpoint inhibitors",
+   "year": 2023,
+   "date": "2023-01-28",
+   "type": "article",
+   "venue": "Cancer Immunology, Immunotherapy",
+   "url": "https://doi.org/10.1007/s00262-023-03381-y",
+   "authors": [
+    {
+     "name": "Joshua S. Friedman"
+    },
+    {
+     "name": "Tomi Wei Jun"
+    },
+    {
+     "name": "Omid Rashidipour"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Ethan Ellis"
+    },
+    {
+     "name": "Priyanka Kadaba"
+    },
+    {
+     "name": "Puneet B. Belani"
+    },
+    {
+     "name": "Kambiz Nael"
+    },
+    {
+     "name": "Nadejda M. Tsankova"
+    },
+    {
+     "name": "Robert P. Sebra"
+    },
+    {
+     "name": "Adília Hormigo"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 12,
+   "freeCopy": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10992363/pdf/262_2023_Article_3381.pdf"
+  },
+  {
+   "id": "W4289011929",
+   "doi": "10.1016/j.xpro.2022.101586",
+   "title": "Analysis of germline-driven ancestry-associated gene expression in cancers",
+   "year": 2022,
+   "date": "2022-07-31",
+   "type": "article",
+   "venue": "STAR Protocols",
+   "url": "https://doi.org/10.1016/j.xpro.2022.101586",
+   "authors": [
+    {
+     "name": "Nyasha Chambwe"
+    },
+    {
+     "name": "Rosalyn W. Sayaman"
+    },
+    {
+     "name": "Donglei Hu"
+    },
+    {
+     "name": "Scott Huntsman"
+    },
+    {
+     "name": "Jian Carrot-Zhang"
+    },
+    {
+     "name": "Ashton C. Berger"
+    },
+    {
+     "name": "Seunghun Han"
+    },
+    {
+     "name": "Matthew M. Meyerson"
+    },
+    {
+     "name": "Jeffrey S. Damrauer"
+    },
+    {
+     "name": "Katherine A. Hoadley"
+    },
+    {
+     "name": "Ina Felau"
+    },
+    {
+     "name": "John A. Demchok"
+    },
+    {
+     "name": "Michael K. A. Mensah"
+    },
+    {
+     "name": "Roy W Tarnuzzer"
+    },
+    {
+     "name": "Zhining Wang"
+    },
+    {
+     "name": "Liming Yang"
+    },
+    {
+     "name": "Theo A. Knijnenburg"
+    },
+    {
+     "name": "A. Gordon Robertson"
+    },
+    {
+     "name": "Christina S. F. Yau"
+    },
+    {
+     "name": "Christopher C. Benz"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Justin Y. Newberg"
+    },
+    {
+     "name": "Garrett Michael Frampton"
+    },
+    {
+     "name": "R. Jay Mashl"
+    },
+    {
+     "name": "Li Ding"
+    },
+    {
+     "name": "Alessandro Romanel"
+    },
+    {
+     "name": "Francesca Demichelis"
+    },
+    {
+     "name": "Wanding Zhou"
+    },
+    {
+     "name": "Peter W. Laird"
+    },
+    {
+     "name": "Hui Shen"
+    },
+    {
+     "name": "Christopher K. Wong"
+    },
+    {
+     "name": "Joshua M. Stuart"
+    },
+    {
+     "name": "Alexander J. Lazar"
+    },
+    {
+     "name": "Xiuning Le"
+    },
+    {
+     "name": "Ninad Oak"
+    },
+    {
+     "name": "Anab Kemal"
+    },
+    {
+     "name": "Rory Johnson"
+    },
+    {
+     "name": "Jean Claude Zenklusen"
+    },
+    {
+     "name": "Elad Ziv"
+    },
+    {
+     "name": "Rameen Beroukhim"
+    },
+    {
+     "name": "Andrew D. Cherniack"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 3
+  },
+  {
+   "id": "W4286698648",
+   "doi": "10.3389/fcimb.2022.933190",
+   "title": "Multiethnic Investigation of Risk and Immune Determinants of COVID-19 Outcomes",
+   "year": 2022,
+   "date": "2022-07-22",
+   "type": "article",
+   "venue": "Frontiers in Cellular and Infection Microbiology",
+   "url": "https://doi.org/10.3389/fcimb.2022.933190",
+   "authors": [
+    {
+     "name": "Tomi Wei Jun"
+    },
+    {
+     "name": "Divij Mathew"
+    },
+    {
+     "name": "Navya Sharma"
+    },
+    {
+     "name": "Sharon Nirenberg"
+    },
+    {
+     "name": "Hsin-Hui Huang"
+    },
+    {
+     "name": "Patricia Kovatch"
+    },
+    {
+     "name": "E. John Wherry"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 2
+  },
+  {
+   "id": "W4220918242",
+   "doi": "10.3389/fonc.2022.814120",
+   "title": "Proteomic Analyses Identify Therapeutic Targets in Hepatocellular Carcinoma",
+   "year": 2022,
+   "date": "2022-03-30",
+   "type": "article",
+   "venue": "Frontiers in Oncology",
+   "url": "https://doi.org/10.3389/fonc.2022.814120",
+   "authors": [
+    {
+     "name": "Abdülkadir Elmas"
+    },
+    {
+     "name": "Amaia Lujambio"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 15
+  },
+  {
+   "id": "W4212798919",
+   "doi": "10.1016/j.chaos.2022.111927",
+   "title": "Modeling COVID-19 dynamic using a two-strain model with vaccination",
+   "year": 2022,
+   "date": "2022-02-16",
+   "type": "article",
+   "venue": "Chaos, Solitons & Fractals",
+   "url": "https://doi.org/10.1016/j.chaos.2022.111927",
+   "authors": [
+    {
+     "name": "Ugo Avila-Ponce de León"
+    },
+    {
+     "name": "Eric José Avila-Vales"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 63
+  },
+  {
+   "id": "W4220671830",
+   "doi": "10.3390/v14010158",
+   "title": "Modeling the Transmission of the SARS-CoV-2 Delta Variant in a Partially Vaccinated Population",
+   "year": 2022,
+   "date": "2022-01-16",
+   "type": "article",
+   "venue": "Viruses",
+   "url": "https://doi.org/10.3390/v14010158",
+   "authors": [
+    {
+     "name": "Ugo Avila-Ponce de León"
+    },
+    {
+     "name": "Eric José Avila-Vales"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 13
+  },
+  {
+   "id": "W3212817206",
+   "doi": "10.1016/j.celrep.2021.110005",
+   "title": "Genomic and molecular features distinguish young adult cancer from later-onset cancer",
+   "year": 2021,
+   "date": "2021-11-01",
+   "type": "article",
+   "venue": "Cell Reports",
+   "url": "https://doi.org/10.1016/j.celrep.2021.110005",
+   "authors": [
+    {
+     "name": "William Lee"
+    },
+    {
+     "name": "Zishan Wang"
+    },
+    {
+     "name": "Miriam Saffern"
+    },
+    {
+     "name": "Tomi Wei Jun"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 46
+  },
+  {
+   "id": "W3200355542",
+   "doi": "10.1038/s42003-021-02636-7",
+   "title": "Pan-cancer proteogenomic investigations identify post-transcriptional kinase targets",
+   "year": 2021,
+   "date": "2021-09-22",
+   "type": "article",
+   "venue": "Communications Biology",
+   "url": "https://doi.org/10.1038/s42003-021-02636-7",
+   "authors": [
+    {
+     "name": "Abdülkadir Elmas"
+    },
+    {
+     "name": "Serena Tharakan"
+    },
+    {
+     "name": "Suraj K. Jaladanki"
+    },
+    {
+     "name": "Matthew D. Galsky"
+    },
+    {
+     "name": "Tao Liu"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 18
+  },
+  {
+   "id": "W3200082820",
+   "doi": "10.1016/j.xpro.2021.100766",
+   "title": "Analytical protocol to identify local ancestry-associated molecular features in cancer",
+   "year": 2021,
+   "date": "2021-09-20",
+   "type": "article",
+   "venue": "STAR Protocols",
+   "url": "https://doi.org/10.1016/j.xpro.2021.100766",
+   "authors": [
+    {
+     "name": "Jian Carrot-Zhang"
+    },
+    {
+     "name": "Seunghun Han"
+    },
+    {
+     "name": "Wanding Zhou"
+    },
+    {
+     "name": "Jeffrey S. Damrauer"
+    },
+    {
+     "name": "Anab Kemal"
+    },
+    {
+     "name": "Ashton C. Berger"
+    },
+    {
+     "name": "Matthew M. Meyerson"
+    },
+    {
+     "name": "Katherine A. Hoadley"
+    },
+    {
+     "name": "Ina Felau"
+    },
+    {
+     "name": "Rory Johnson"
+    },
+    {
+     "name": "John A. Demchok"
+    },
+    {
+     "name": "Michael K. A. Mensah"
+    },
+    {
+     "name": "Roy W Tarnuzzer"
+    },
+    {
+     "name": "Zhining Wang"
+    },
+    {
+     "name": "Liming Yang"
+    },
+    {
+     "name": "Jean Claude Zenklusen"
+    },
+    {
+     "name": "Nyasha Chambwe"
+    },
+    {
+     "name": "Theo A. Knijnenburg"
+    },
+    {
+     "name": "A. Gordon Robertson"
+    },
+    {
+     "name": "Christina S. F. Yau"
+    },
+    {
+     "name": "Christopher C. Benz"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Justin Y. Newberg"
+    },
+    {
+     "name": "Garrett Michael Frampton"
+    },
+    {
+     "name": "R. Jay Mashl"
+    },
+    {
+     "name": "Li Ding"
+    },
+    {
+     "name": "Alessandro Romanel"
+    },
+    {
+     "name": "Francesca Demichelis"
+    },
+    {
+     "name": "Rosalyn W. Sayaman"
+    },
+    {
+     "name": "Elad Ziv"
+    },
+    {
+     "name": "Peter W. Laird"
+    },
+    {
+     "name": "Hui Shen"
+    },
+    {
+     "name": "Christopher K. Wong"
+    },
+    {
+     "name": "Joshua M. Stuart"
+    },
+    {
+     "name": "Alexander J. Lazar"
+    },
+    {
+     "name": "Xiuning Le"
+    },
+    {
+     "name": "Ninad Oak"
+    },
+    {
+     "name": "Andrew D. Cherniack"
+    },
+    {
+     "name": "Rameen Beroukhim"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 7
+  },
+  {
+   "id": "W3199941080",
+   "doi": "10.3390/cancers13184572",
+   "title": "Genomic Determinants of Homologous Recombination Deficiency across Human Cancers",
+   "year": 2021,
+   "date": "2021-09-12",
+   "type": "article",
+   "venue": "Cancers",
+   "url": "https://doi.org/10.3390/cancers13184572",
+   "authors": [
+    {
+     "name": "Tao Qing"
+    },
+    {
+     "name": "Xin-Feng Wang"
+    },
+    {
+     "name": "Tomi Wei Jun"
+    },
+    {
+     "name": "Li Ding"
+    },
+    {
+     "name": "Lajos Pusztai"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 17,
+   "coCorresponding": true
+  },
+  {
+   "id": "W3198075240",
+   "doi": "10.1186/s13073-021-00964-1",
+   "title": "Non-cancer-related pathogenic germline variants and expression consequences in ten-thousand cancer genomes",
+   "year": 2021,
+   "date": "2021-09-09",
+   "type": "article",
+   "venue": "Genome Medicine",
+   "url": "https://doi.org/10.1186/s13073-021-00964-1",
+   "authors": [
+    {
+     "name": "Zishan Wang"
+    },
+    {
+     "name": "Xiao Fan"
+    },
+    {
+     "name": "Yufeng Shen"
+    },
+    {
+     "name": "Meghana S. Pagadala"
+    },
+    {
+     "name": "Rebecca H. Signer"
+    },
+    {
+     "name": "Kamil J. Cygan"
+    },
+    {
+     "name": "William Guy Fairbrother"
+    },
+    {
+     "name": "Hannah K. Carter"
+    },
+    {
+     "name": "Wendy K. Chung"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 7,
+   "code": "https://github.com/WangZishan/TCGASecondaryPredisposition",
+   "coCorresponding": true
+  },
+  {
+   "id": "W3182248802",
+   "doi": "10.1038/s41598-021-93126-7",
+   "title": "Prediction of individual COVID-19 diagnosis using baseline demographics and lab data",
+   "year": 2021,
+   "date": "2021-07-06",
+   "type": "article",
+   "venue": "Scientific Reports",
+   "url": "https://doi.org/10.1038/s41598-021-93126-7",
+   "authors": [
+    {
+     "name": "Jimmy Zhang"
+    },
+    {
+     "name": "Tomi Wei Jun"
+    },
+    {
+     "name": "Jordi Frank"
+    },
+    {
+     "name": "Sharon Nirenberg"
+    },
+    {
+     "name": "Patricia Kovatch"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 15,
+   "code": "https://github.com/Huang-lab/covid19-diagnosis-prediction"
+  },
+  {
+   "id": "W3175047617",
+   "doi": "10.1038/s43856-021-00006-2",
+   "title": "Analysis of sex-specific risk factors and clinical outcomes in COVID-19",
+   "year": 2021,
+   "date": "2021-06-30",
+   "type": "article",
+   "venue": "Communications Medicine",
+   "url": "https://doi.org/10.1038/s43856-021-00006-2",
+   "authors": [
+    {
+     "name": "Tomi Wei Jun"
+    },
+    {
+     "name": "Sharon Nirenberg"
+    },
+    {
+     "name": "Tziopora Weinberger"
+    },
+    {
+     "name": "Navya Sharma"
+    },
+    {
+     "name": "Elisabet Pujadas"
+    },
+    {
+     "name": "Carlos Cordon-Cardo"
+    },
+    {
+     "name": "Patricia Kovatch"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 54
+  },
+  {
+   "id": "W3127327573",
+   "doi": "10.1038/s41598-021-91713-2",
+   "title": "Genetic dependency of Alzheimer’s disease-associated genes across cells and tissue types",
+   "year": 2021,
+   "date": "2021-06-08",
+   "type": "article",
+   "venue": "Scientific Reports",
+   "url": "https://doi.org/10.1038/s41598-021-91713-2",
+   "authors": [
+    {
+     "name": "Suraj K. Jaladanki"
+    },
+    {
+     "name": "Abdülkadir Elmas"
+    },
+    {
+     "name": "Gabriel Santos Malavé"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 14
+  },
+  {
+   "id": "W3167209166",
+   "doi": "10.2147/cmar.s311548",
+   "title": "The Functional Hallmarks of Cancer Predisposition Genes",
+   "year": 2021,
+   "date": "2021-06-01",
+   "type": "review",
+   "venue": "Cancer Management and Research",
+   "url": "https://doi.org/10.2147/cmar.s311548",
+   "authors": [
+    {
+     "name": "Alexandra Capellini"
+    },
+    {
+     "name": "Matthew Williams"
+    },
+    {
+     "name": "Kenan Onel"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": false,
+   "citations": 17,
+   "coCorresponding": true
+  },
+  {
+   "id": "W3162259345",
+   "doi": "10.1016/j.isci.2021.102550",
+   "title": "Phenome-wide and expression quantitative trait locus associations of coronavirus disease 2019 genetic risk loci",
+   "year": 2021,
+   "date": "2021-05-18",
+   "type": "article",
+   "venue": "iScience",
+   "url": "https://doi.org/10.1016/j.isci.2021.102550",
+   "authors": [
+    {
+     "name": "Chang Yoon Moon"
+    },
+    {
+     "name": "Brian M. Schilder"
+    },
+    {
+     "name": "Towfique Raj"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 15
+  },
+  {
+   "id": "W3162328823",
+   "doi": "10.1016/j.xcrm.2021.100276",
+   "title": "Diverse immune response of DNA damage repair-deficient tumors",
+   "year": 2021,
+   "date": "2021-05-01",
+   "type": "article",
+   "venue": "Cell Reports Medicine",
+   "url": "https://doi.org/10.1016/j.xcrm.2021.100276",
+   "authors": [
+    {
+     "name": "Tao Qing"
+    },
+    {
+     "name": "Tomi Wei Jun"
+    },
+    {
+     "name": "Katherine E. Lindblad"
+    },
+    {
+     "name": "Amaia Lujambio"
+    },
+    {
+     "name": "Michał Marczyk"
+    },
+    {
+     "name": "Lajos Pusztai"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 39,
+   "code": "https://github.com/tao-qing/DDRImmune",
+   "coCorresponding": true
+  },
+  {
+   "id": "W3131527464",
+   "doi": "10.1038/s41467-021-22481-w",
+   "title": "Spatially interacting phosphorylation sites and mutations in cancer",
+   "year": 2021,
+   "date": "2021-04-19",
+   "type": "article",
+   "venue": "Nature Communications",
+   "url": "https://doi.org/10.1038/s41467-021-22481-w",
+   "authors": [
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Adam David Scott"
+    },
+    {
+     "name": "Daniel Cui Zhou"
+    },
+    {
+     "name": "Liang-Bo Wang"
+    },
+    {
+     "name": "Amila Weerasinghe"
+    },
+    {
+     "name": "Abdülkadir Elmas"
+    },
+    {
+     "name": "Ruiyang Liu"
+    },
+    {
+     "name": "Yige Wu"
+    },
+    {
+     "name": "Michael C. Wendl"
+    },
+    {
+     "name": "Matthew A. Wyczalkowski"
+    },
+    {
+     "name": "Jessika Baral"
+    },
+    {
+     "name": "Sohini Sengupta"
+    },
+    {
+     "name": "Chin-Wen Lai"
+    },
+    {
+     "name": "Kelly V. Ruggles"
+    },
+    {
+     "name": "Samuel H. Payne"
+    },
+    {
+     "name": "Benjamin J. Raphael"
+    },
+    {
+     "name": "David Fenyö"
+    },
+    {
+     "name": "Ken Chen"
+    },
+    {
+     "name": "Gordon Brent Mills"
+    },
+    {
+     "name": "Li Ding"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "first",
+   "corresponding": true,
+   "citations": 23,
+   "code": "https://github.com/ding-lab/hotspot3d",
+   "coCorresponding": true
+  },
+  {
+   "id": "W3107548995",
+   "doi": "10.1016/j.cell.2020.11.004",
+   "title": "Shared Immunogenic Poly-Epitope Frameshift Mutations in Microsatellite Unstable Tumors",
+   "year": 2020,
+   "date": "2020-11-30",
+   "type": "article",
+   "venue": "Cell",
+   "url": "https://doi.org/10.1016/j.cell.2020.11.004",
+   "authors": [
+    {
+     "name": "Vladimir V. Roudko"
+    },
+    {
+     "name": "Cansu Cimen Bozkus"
+    },
+    {
+     "name": "Theofano Orfanelli"
+    },
+    {
+     "name": "Christopher B. McClain"
+    },
+    {
+     "name": "Caitlin E. Carr"
+    },
+    {
+     "name": "Timothy J. O’Donnell"
+    },
+    {
+     "name": "Lauren Chakraborty"
+    },
+    {
+     "name": "Robert M. Samstein"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Stephanie V. Blank"
+    },
+    {
+     "name": "Benjamin D. Greenbaum"
+    },
+    {
+     "name": "Nina Bhardwaj"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 231
+  },
+  {
+   "id": "W3107370608",
+   "doi": "10.1142/9789811232701_0017",
+   "title": "AeQTL: eQTL analysis using region-based aggregation of rare genomic variants",
+   "year": 2020,
+   "date": "2020-11-01",
+   "type": "conference-paper",
+   "venue": "Pacific Symposium on Biocomputing (PSB)",
+   "url": "https://doi.org/10.1142/9789811232701_0017",
+   "authors": [
+    {
+     "name": "Guanlan Dong"
+    },
+    {
+     "name": "Michael C. Wendl"
+    },
+    {
+     "name": "Bin Zhang"
+    },
+    {
+     "name": "Li Ding"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 4,
+   "code": "https://github.com/Huang-lab/AeQTL"
+  },
+  {
+   "id": "W3088472215",
+   "doi": "10.1038/s41467-020-18534-1",
+   "title": "Risk prediction of late-onset Alzheimer’s disease implies an oligogenic architecture",
+   "year": 2020,
+   "date": "2020-09-23",
+   "type": "article",
+   "venue": "Nature Communications",
+   "url": "https://doi.org/10.1038/s41467-020-18534-1",
+   "authors": [
+    {
+     "name": "Qian Zhang"
+    },
+    {
+     "name": "Julia Sidorenko"
+    },
+    {
+     "name": "Baptiste Couvy-Duchesne"
+    },
+    {
+     "name": "Riccardo Emilio Marioni"
+    },
+    {
+     "name": "Margaret J. Wright"
+    },
+    {
+     "name": "Alison Goate"
+    },
+    {
+     "name": "Edoardo M. Marcora"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Tenielle Porter"
+    },
+    {
+     "name": "Simon Matthew Laws"
+    },
+    {
+     "name": "Australian Imaging Biomarkers and Lifestyle (AIBL) Study"
+    },
+    {
+     "name": "Colin Louis Masters"
+    },
+    {
+     "name": "Ashley Ian Bush"
+    },
+    {
+     "name": "Christopher James Fowler"
+    },
+    {
+     "name": "David Darby"
+    },
+    {
+     "name": "Kelly Kathleen Pertile"
+    },
+    {
+     "name": "Carolina Restrepo"
+    },
+    {
+     "name": "Blaine Russell Roberts"
+    },
+    {
+     "name": "Jo Robertson"
+    },
+    {
+     "name": "Rebecca L. Rumble"
+    },
+    {
+     "name": "Tim M. Ryan"
+    },
+    {
+     "name": "Steven John Collins"
+    },
+    {
+     "name": "Christine Thai"
+    },
+    {
+     "name": "Brett O. Trounson"
+    },
+    {
+     "name": "Kate Lennon"
+    },
+    {
+     "name": "Qiao-Xin Li"
+    },
+    {
+     "name": "Fernanda Yevenes Ugarte"
+    },
+    {
+     "name": "Irene Volitakis"
+    },
+    {
+     "name": "Michael Vovos"
+    },
+    {
+     "name": "Rob Williams"
+    },
+    {
+     "name": "Jenalle E. Baker"
+    },
+    {
+     "name": "Alyce C. Russell"
+    },
+    {
+     "name": "Madeline Peretti"
+    },
+    {
+     "name": "Lidija Milicic"
+    },
+    {
+     "name": "Lucy Lim"
+    },
+    {
+     "name": "Mark A. Rodrigues"
+    },
+    {
+     "name": "Kevin Taddei"
+    },
+    {
+     "name": "Tania Taddei"
+    },
+    {
+     "name": "Eugene Hone"
+    },
+    {
+     "name": "Florence Lim"
+    },
+    {
+     "name": "Shane Fernandez"
+    },
+    {
+     "name": "Stephanie Ruth Rainey-Smith"
+    },
+    {
+     "name": "Steve Pedrini"
+    },
+    {
+     "name": "Ralph Nigel Martins"
+    },
+    {
+     "name": "James David Doecke"
+    },
+    {
+     "name": "Pierrick T. Bourgeat"
+    },
+    {
+     "name": "Jürgen Fripp"
+    },
+    {
+     "name": "Simon Gibson"
+    },
+    {
+     "name": "Hugo Leroux"
+    },
+    {
+     "name": "David Hanson"
+    },
+    {
+     "name": "Vincent Doré"
+    },
+    {
+     "name": "Ping Zhang"
+    },
+    {
+     "name": "Samantha C. Burnham"
+    },
+    {
+     "name": "Christopher Cleon Rowe"
+    },
+    {
+     "name": "Victor L. Villemagne"
+    },
+    {
+     "name": "Paul Andrew Yates"
+    },
+    {
+     "name": "Sveltana Bozin Pejoska"
+    },
+    {
+     "name": "Gareth R. Jones"
+    },
+    {
+     "name": "David J. Ames"
+    },
+    {
+     "name": "Elizabeth Cyarto"
+    },
+    {
+     "name": "Nicola T. Lautenschlager"
+    },
+    {
+     "name": "Kevin Jeffrey Barnham"
+    },
+    {
+     "name": "Lesley Cheng"
+    },
+    {
+     "name": "Andy Hill"
+    },
+    {
+     "name": "Neil E. B. Killeen"
+    },
+    {
+     "name": "Paul T. Maruff"
+    },
+    {
+     "name": "Brendan S. Silbert"
+    },
+    {
+     "name": "Belinda M. Brown"
+    },
+    {
+     "name": "Hamid Reza Sohrabi"
+    },
+    {
+     "name": "Greg R. Savage"
+    },
+    {
+     "name": "Michael A. Vacher"
+    },
+    {
+     "name": "Perminder Singh Sachdev"
+    },
+    {
+     "name": "Karen Anne Mather"
+    },
+    {
+     "name": "Nicola J. Armstrong"
+    },
+    {
+     "name": "Anbupalam Thalamuthu"
+    },
+    {
+     "name": "Henry Brodaty"
+    },
+    {
+     "name": "Loïc Yengo"
+    },
+    {
+     "name": "Jian Yang"
+    },
+    {
+     "name": "Naomi R. Wray"
+    },
+    {
+     "name": "Allan F. McRae"
+    },
+    {
+     "name": "Peter M. Visscher"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 183
+  },
+  {
+   "id": "W3086155349",
+   "doi": "10.1101/2020.09.08.20190686",
+   "title": "Mortality and risk factors among US Black, Hispanic, and White patients with COVID-19",
+   "year": 2020,
+   "date": "2020-09-11",
+   "type": "preprint",
+   "venue": "medRxiv",
+   "url": "https://doi.org/10.1101/2020.09.08.20190686",
+   "authors": [
+    {
+     "name": "Tomi Wei Jun"
+    },
+    {
+     "name": "Sharon Nirenberg"
+    },
+    {
+     "name": "Patricia Kovatch"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 1
+  },
+  {
+   "id": "W3049585391",
+   "doi": "10.1053/j.gastro.2020.08.015",
+   "title": "Cooperation Between Distinct Cancer Driver Genes Underlies Intertumor Heterogeneity in Hepatocellular Carcinoma",
+   "year": 2020,
+   "date": "2020-08-16",
+   "type": "article",
+   "venue": "Gastroenterology",
+   "url": "https://doi.org/10.1053/j.gastro.2020.08.015",
+   "authors": [
+    {
+     "name": "Pedro Molina-Sánchez"
+    },
+    {
+     "name": "Marina Ruiz de Galarreta"
+    },
+    {
+     "name": "Melissa A. Yao"
+    },
+    {
+     "name": "Katherine E. Lindblad"
+    },
+    {
+     "name": "Erin R. Bresnahan"
+    },
+    {
+     "name": "Elizabeth Bitterman"
+    },
+    {
+     "name": "Tiphaine C. Martin"
+    },
+    {
+     "name": "Troy Rubenstein"
+    },
+    {
+     "name": "Kai Nie"
+    },
+    {
+     "name": "Jonathan Golas"
+    },
+    {
+     "name": "Shambhunath Choudhary"
+    },
+    {
+     "name": "Marina Bárcena-Varela"
+    },
+    {
+     "name": "Abdülkadir Elmas"
+    },
+    {
+     "name": "Verónica Miguela"
+    },
+    {
+     "name": "Ying Ding"
+    },
+    {
+     "name": "Zhengyan Kan"
+    },
+    {
+     "name": "Lauren Tal Grinspan"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Ramon E. Parsons"
+    },
+    {
+     "name": "David J. Shields"
+    },
+    {
+     "name": "Robert A. Rollins"
+    },
+    {
+     "name": "Amaia Lujambio"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 125
+  },
+  {
+   "id": "W3047043830",
+   "doi": "10.1101/2020.07.29.20164640",
+   "title": "Sex-specificity of mortality risk factors among hospitalized COVID-19 patients in New York City: prospective cohort study",
+   "year": 2020,
+   "date": "2020-08-01",
+   "type": "preprint",
+   "venue": "medRxiv",
+   "url": "https://doi.org/10.1101/2020.07.29.20164640",
+   "authors": [
+    {
+     "name": "Tomi Wei Jun"
+    },
+    {
+     "name": "Sharon Nirenberg"
+    },
+    {
+     "name": "Patricia Kovatch"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 12
+  },
+  {
+   "id": "W3035128360",
+   "doi": "10.1101/2020.06.16.155895",
+   "title": "Cancer-specific associations of driver genes with immunotherapy outcome",
+   "year": 2020,
+   "date": "2020-06-17",
+   "type": "preprint",
+   "venue": "bioRxiv",
+   "url": "https://doi.org/10.1101/2020.06.16.155895",
+   "authors": [
+    {
+     "name": "Tomi Wei Jun"
+    },
+    {
+     "name": "Tao Qing"
+    },
+    {
+     "name": "Guanlan Dong"
+    },
+    {
+     "name": "Maxim Signaevsky"
+    },
+    {
+     "name": "Julia F. Hopkins"
+    },
+    {
+     "name": "Garrett Michael Frampton"
+    },
+    {
+     "name": "Lee A. Albacker"
+    },
+    {
+     "name": "Carlos Cordon-Cardo"
+    },
+    {
+     "name": "Robert M. Samstein"
+    },
+    {
+     "name": "Lajos Pusztai"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 3
+  },
+  {
+   "id": "W3030293517",
+   "doi": "10.1186/s13073-020-00744-3",
+   "title": "Ancestry-specific predisposing germline variants in cancer",
+   "year": 2020,
+   "date": "2020-05-29",
+   "type": "article",
+   "venue": "Genome Medicine",
+   "url": "https://doi.org/10.1186/s13073-020-00744-3",
+   "authors": [
+    {
+     "name": "Ninad Oak"
+    },
+    {
+     "name": "Andrew D. Cherniack"
+    },
+    {
+     "name": "R. Jay Mashl"
+    },
+    {
+     "name": "Fred R. Hirsch"
+    },
+    {
+     "name": "Li Ding"
+    },
+    {
+     "name": "Rameen Beroukhim"
+    },
+    {
+     "name": "Zeynep H. Gümüş"
+    },
+    {
+     "name": "Sharon E. Plon"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 66,
+   "groups": [
+    "TCGA Analysis Network"
+   ],
+   "code": "https://github.com/Huang-lab/AncestralCancerPredisposition"
+  },
+  {
+   "id": "W3026888469",
+   "doi": "10.1111/ahg.12389",
+   "title": "Genotype concordance and polygenic risk score estimation across consumer genetic testing data",
+   "year": 2020,
+   "date": "2020-05-21",
+   "type": "article",
+   "venue": "Annals of Human Genetics",
+   "url": "https://doi.org/10.1111/ahg.12389",
+   "authors": [
+    {
+     "name": "Prag Batra"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "last",
+   "corresponding": true,
+   "citations": 2
+  },
+  {
+   "id": "W3022369650",
+   "doi": "10.1016/j.ccell.2020.04.012",
+   "title": "Comprehensive Analysis of Genetic Ancestry and Its Molecular Correlates in Cancer",
+   "year": 2020,
+   "date": "2020-05-01",
+   "type": "article",
+   "venue": "Cancer Cell",
+   "url": "https://doi.org/10.1016/j.ccell.2020.04.012",
+   "authors": [
+    {
+     "name": "Jian Carrot-Zhang"
+    },
+    {
+     "name": "Nyasha Chambwe"
+    },
+    {
+     "name": "Jeffrey S. Damrauer"
+    },
+    {
+     "name": "Theo A. Knijnenburg"
+    },
+    {
+     "name": "A. Gordon Robertson"
+    },
+    {
+     "name": "Christina S. F. Yau"
+    },
+    {
+     "name": "Wanding Zhou"
+    },
+    {
+     "name": "Ashton C. Berger"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Justin Y. Newberg"
+    },
+    {
+     "name": "R. Jay Mashl"
+    },
+    {
+     "name": "Alessandro Romanel"
+    },
+    {
+     "name": "Rosalyn W. Sayaman"
+    },
+    {
+     "name": "Francesca Demichelis"
+    },
+    {
+     "name": "Ina Felau"
+    },
+    {
+     "name": "Garrett Michael Frampton"
+    },
+    {
+     "name": "Seunghun Han"
+    },
+    {
+     "name": "Katherine A. Hoadley"
+    },
+    {
+     "name": "Anab Kemal"
+    },
+    {
+     "name": "Peter W. Laird"
+    },
+    {
+     "name": "Alexander J. Lazar"
+    },
+    {
+     "name": "Xiuning Le"
+    },
+    {
+     "name": "Ninad Oak"
+    },
+    {
+     "name": "Hui Shen"
+    },
+    {
+     "name": "Christopher K. Wong"
+    },
+    {
+     "name": "Jean Claude Zenklusen"
+    },
+    {
+     "name": "Elad Ziv"
+    },
+    {
+     "name": "François Aguet"
+    },
+    {
+     "name": "Li Ding"
+    },
+    {
+     "name": "John A. Demchok"
+    },
+    {
+     "name": "Michael K. A. Mensah"
+    },
+    {
+     "name": "Rory Johnson"
+    },
+    {
+     "name": "Roy W Tarnuzzer"
+    },
+    {
+     "name": "Zhining Wang"
+    },
+    {
+     "name": "Liming Yang"
+    },
+    {
+     "name": "Jessica Alföldi"
+    },
+    {
+     "name": "Konrad J. Karczewski"
+    },
+    {
+     "name": "Daniel G. MacArthur"
+    },
+    {
+     "name": "Matthew M. Meyerson"
+    },
+    {
+     "name": "Christopher C. Benz"
+    },
+    {
+     "name": "Joshua M. Stuart"
+    },
+    {
+     "name": "Andrew D. Cherniack"
+    },
+    {
+     "name": "Rameen Beroukhim"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 330,
+   "coFirst": true
+  },
+  {
+   "id": "W3014895457",
+   "doi": "10.1371/journal.pcbi.1007723",
+   "title": "Ten Simple Rules for landing on the right job after your PhD or postdoc",
+   "year": 2020,
+   "date": "2020-04-02",
+   "type": "editorial",
+   "venue": "PLoS Computational Biology",
+   "url": "https://doi.org/10.1371/journal.pcbi.1007723",
+   "authors": [
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "first",
+   "corresponding": true,
+   "citations": 7,
+   "links": [
+    {
+     "label": "Talk",
+     "url": "https://www.youtube.com/watch?v=O6HZJgqhxA4"
+    }
+   ]
+  },
+  {
+   "id": "W3006500278",
+   "doi": "10.1038/s41586-020-1969-6",
+   "title": "Pan-cancer analysis of whole genomes",
+   "year": 2020,
+   "date": "2020-02-05",
+   "type": "article",
+   "venue": "Nature",
+   "url": "https://doi.org/10.1038/s41586-020-1969-6",
+   "authors": [],
+   "authorsTruncated": true,
+   "position": null,
+   "corresponding": false,
+   "citations": 3339,
+   "authorsText": "ICGC/TCGA Pan-Cancer Analysis of Whole Genomes Consortium"
+  },
+  {
+   "id": "W2950171351",
+   "doi": "10.1074/mcp.ra118.001243",
+   "title": "Regulated Phosphosignaling Associated with Breast Cancer Subtypes and Druggability",
+   "year": 2019,
+   "date": "2019-06-13",
+   "type": "article",
+   "venue": "Molecular & Cellular Proteomics",
+   "url": "https://doi.org/10.1074/mcp.ra118.001243",
+   "authors": [
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Yige Wu"
+    },
+    {
+     "name": "Tina M. Primeau"
+    },
+    {
+     "name": "Yi-Ting Wang"
+    },
+    {
+     "name": "Yuqian Gao"
+    },
+    {
+     "name": "Joshua F. McMichael"
+    },
+    {
+     "name": "Adam David Scott"
+    },
+    {
+     "name": "Song Cao"
+    },
+    {
+     "name": "Michael C. Wendl"
+    },
+    {
+     "name": "Kimberly J. Johnson"
+    },
+    {
+     "name": "Kelly V. Ruggles"
+    },
+    {
+     "name": "Jason M. Held"
+    },
+    {
+     "name": "Samuel H. Payne"
+    },
+    {
+     "name": "Sherri R. Davies"
+    },
+    {
+     "name": "Arvin C. Dar"
+    },
+    {
+     "name": "Christopher R. Kinsinger"
+    },
+    {
+     "name": "Mehdi Mesri"
+    },
+    {
+     "name": "Henry Rodriguez"
+    },
+    {
+     "name": "Matthew J.C. Ellis"
+    },
+    {
+     "name": "R. Reid Townsend"
+    },
+    {
+     "name": "Feng Chen"
+    },
+    {
+     "name": "David Fenyö"
+    },
+    {
+     "name": "Shunqiang Li"
+    },
+    {
+     "name": "Tao Liu"
+    },
+    {
+     "name": "Steven A. Carr"
+    },
+    {
+     "name": "Li Ding"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "first",
+   "corresponding": true,
+   "citations": 20,
+   "code": "https://github.com/ding-lab/phosphoproteomics",
+   "coCorresponding": true
+  },
+  {
+   "id": "W2940803917",
+   "doi": "10.1002/hep.30677",
+   "title": "Mannose Phosphate Isomerase and Mannose Regulate Hepatic Stellate Cell Activation and Fibrosis in Zebrafish and Humans",
+   "year": 2019,
+   "date": "2019-05-24",
+   "type": "article",
+   "venue": "Hepatology",
+   "url": "https://doi.org/10.1002/hep.30677",
+   "authors": [
+    {
+     "name": "Charles DeRossi"
+    },
+    {
+     "name": "Kathryn Bambino"
+    },
+    {
+     "name": "Joshua K. Morrison"
+    },
+    {
+     "name": "Isabel Sakarin"
+    },
+    {
+     "name": "Carlos Villacorta-Martín"
+    },
+    {
+     "name": "Changwen Zhang"
+    },
+    {
+     "name": "Jillian L. Ellis"
+    },
+    {
+     "name": "Maria Isabel Fiel"
+    },
+    {
+     "name": "Maria D. Ybanez"
+    },
+    {
+     "name": "Youngmin A. Lee"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Chunyue Yin"
+    },
+    {
+     "name": "Takuya F. Sakaguchi"
+    },
+    {
+     "name": "Scott L. Friedman"
+    },
+    {
+     "name": "Augusto Villanueva"
+    },
+    {
+     "name": "Jaime Chu"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 34,
+   "freeCopy": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812593/pdf/nihms-1034056.pdf"
+  },
+  {
+   "id": "W2929009329",
+   "doi": "10.1371/journal.pgen.1008049",
+   "title": "Functional analysis of BARD1 missense variants in homology-directed repair and damage sensitivity",
+   "year": 2019,
+   "date": "2019-03-29",
+   "type": "article",
+   "venue": "PLoS Genetics",
+   "url": "https://doi.org/10.1371/journal.pgen.1008049",
+   "authors": [
+    {
+     "name": "Aleksandra I. Adamovich"
+    },
+    {
+     "name": "Tapahsama Banerjee"
+    },
+    {
+     "name": "Margaret Wingo"
+    },
+    {
+     "name": "Kathryn Duncan"
+    },
+    {
+     "name": "Jie Ning"
+    },
+    {
+     "name": "Fernanda Martins Rodrigues"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Cindy Lee"
+    },
+    {
+     "name": "Feng Chen"
+    },
+    {
+     "name": "Li Ding"
+    },
+    {
+     "name": "Jeffrey D. Parvin"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 41
+  },
+  {
+   "id": "W2897770572",
+   "doi": "10.1002/humu.23668",
+   "title": "Framework for microRNA variant annotation and prioritization using human population and disease datasets",
+   "year": 2018,
+   "date": "2018-11-08",
+   "type": "article",
+   "venue": "Human Mutation",
+   "url": "https://doi.org/10.1002/humu.23668",
+   "authors": [
+    {
+     "name": "Ninad Oak"
+    },
+    {
+     "name": "Rajarshi Ghosh"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "David A. Wheeler"
+    },
+    {
+     "name": "Li Ding"
+    },
+    {
+     "name": "Sharon E. Plon"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 23,
+   "freeCopy": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6400659/pdf/nihms-992485.pdf",
+   "code": "https://github.com/nroak/ADmiRE"
+  },
+  {
+   "id": "W2887949697",
+   "doi": "10.1093/bioinformatics/bty649",
+   "title": "CharGer: clinical Characterization of Germline variants",
+   "year": 2018,
+   "date": "2018-08-09",
+   "type": "article",
+   "venue": "Bioinformatics",
+   "url": "https://doi.org/10.1093/bioinformatics/bty649",
+   "authors": [
+    {
+     "name": "Adam David Scott"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Amila Weerasinghe"
+    },
+    {
+     "name": "R. Jay Mashl"
+    },
+    {
+     "name": "Qingsong Gao"
+    },
+    {
+     "name": "Fernanda Martins Rodrigues"
+    },
+    {
+     "name": "Matthew A. Wyczalkowski"
+    },
+    {
+     "name": "Li Ding"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 60,
+   "code": "https://github.com/ding-lab/CharGer"
+  },
+  {
+   "id": "W2883325162",
+   "doi": "10.1186/s13073-018-0564-z",
+   "title": "Integrative omics analyses broaden treatment targets in human cancer",
+   "year": 2018,
+   "date": "2018-07-27",
+   "type": "article",
+   "venue": "Genome Medicine",
+   "url": "https://doi.org/10.1186/s13073-018-0564-z",
+   "authors": [
+    {
+     "name": "Sohini Sengupta"
+    },
+    {
+     "name": "Sam Qiancheng Sun"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Clara Oh"
+    },
+    {
+     "name": "Matthew Hawkins Bailey"
+    },
+    {
+     "name": "Rajees Varghese"
+    },
+    {
+     "name": "Matthew A. Wyczalkowski"
+    },
+    {
+     "name": "Jie Ning"
+    },
+    {
+     "name": "Piyush Tripathi"
+    },
+    {
+     "name": "Joshua F. McMichael"
+    },
+    {
+     "name": "Kimberly J. Johnson"
+    },
+    {
+     "name": "Cyriac Kandoth"
+    },
+    {
+     "name": "John Sutton Welch"
+    },
+    {
+     "name": "Cynthia X. Ma"
+    },
+    {
+     "name": "Michael C. Wendl"
+    },
+    {
+     "name": "Samuel H. Payne"
+    },
+    {
+     "name": "David Fenyö"
+    },
+    {
+     "name": "R. Reid Townsend"
+    },
+    {
+     "name": "John F. DiPersio"
+    },
+    {
+     "name": "Feng Chen"
+    },
+    {
+     "name": "Li Ding"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 26
+  },
+  {
+   "id": "W2789273393",
+   "doi": "10.1158/0008-5472.can-17-1990",
+   "title": "Mass Spectrometry–Based Proteomics Reveals Potential Roles of NEK9 and MAP2K4 in Resistance to PI3K Inhibition in Triple-Negative Breast Cancers",
+   "year": 2018,
+   "date": "2018-05-14",
+   "type": "article",
+   "venue": "Cancer Research",
+   "url": "https://doi.org/10.1158/0008-5472.can-17-1990",
+   "authors": [
+    {
+     "name": "Filip Mundt"
+    },
+    {
+     "name": "Sandeep Rajput"
+    },
+    {
+     "name": "Shunqiang Li"
+    },
+    {
+     "name": "Kelly V. Ruggles"
+    },
+    {
+     "name": "Arshag D. Mooradian"
+    },
+    {
+     "name": "Philipp Mertins"
+    },
+    {
+     "name": "Michael A. Gillette"
+    },
+    {
+     "name": "Karsten Krug"
+    },
+    {
+     "name": "Zhanfang Guo"
+    },
+    {
+     "name": "Jeremy Hoog"
+    },
+    {
+     "name": "Petra Erdmann-Gilmore"
+    },
+    {
+     "name": "Tina M. Primeau"
+    },
+    {
+     "name": "Shixia Huang"
+    },
+    {
+     "name": "Dean P. Edwards"
+    },
+    {
+     "name": "Xiaowei Wang"
+    },
+    {
+     "name": "Xuya Wang"
+    },
+    {
+     "name": "Emily A. Kawaler"
+    },
+    {
+     "name": "D.R. Mani"
+    },
+    {
+     "name": "Karl R. Clauser"
+    },
+    {
+     "name": "Feng Gao"
+    },
+    {
+     "name": "Jingqin Rosy Luo"
+    },
+    {
+     "name": "Sherri R. Davies"
+    },
+    {
+     "name": "Gary L. Johnson"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Christopher J. Yoon"
+    },
+    {
+     "name": "Li Ding"
+    },
+    {
+     "name": "David Fenyö"
+    },
+    {
+     "name": "Matthew J.C. Ellis"
+    },
+    {
+     "name": "R. Reid Townsend"
+    },
+    {
+     "name": "Jason M. Held"
+    },
+    {
+     "name": "Steven A. Carr"
+    },
+    {
+     "name": "Cynthia X. Ma"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 60,
+   "freeCopy": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5955814/pdf/nihms946489.pdf"
+  },
+  {
+   "id": "W2796208126",
+   "doi": "10.1016/j.cell.2018.03.039",
+   "title": "Pathogenic Germline Variants in 10,389 Adult Cancers",
+   "year": 2018,
+   "date": "2018-04-01",
+   "type": "article",
+   "venue": "Cell",
+   "url": "https://doi.org/10.1016/j.cell.2018.03.039",
+   "authors": [
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "R. Jay Mashl"
+    },
+    {
+     "name": "Yige Wu"
+    },
+    {
+     "name": "Deborah I. Ritter"
+    },
+    {
+     "name": "Jiayin Wang"
+    },
+    {
+     "name": "Clara Oh"
+    },
+    {
+     "name": "Marta Paczkowska"
+    },
+    {
+     "name": "Sheila M. Reynolds"
+    },
+    {
+     "name": "Matthew A. Wyczalkowski"
+    },
+    {
+     "name": "Ninad Oak"
+    },
+    {
+     "name": "Adam David Scott"
+    },
+    {
+     "name": "Michał Krassowski"
+    },
+    {
+     "name": "Andrew D. Cherniack"
+    },
+    {
+     "name": "Kathleen E. Houlahan"
+    },
+    {
+     "name": "Reyka G. Jayasinghe"
+    },
+    {
+     "name": "Liang-Bo Wang"
+    },
+    {
+     "name": "Daniel Cui Zhou"
+    },
+    {
+     "name": "Di Liu"
+    },
+    {
+     "name": "Song Cao"
+    },
+    {
+     "name": "Young Won Kim"
+    },
+    {
+     "name": "Amanda M. Koire"
+    },
+    {
+     "name": "Joshua F. McMichael"
+    },
+    {
+     "name": "Vishwanathan Hucthagowder"
+    },
+    {
+     "name": "Tae-Beom Kim"
+    },
+    {
+     "name": "Abigail Hahn"
+    },
+    {
+     "name": "Chen Wang"
+    },
+    {
+     "name": "Michael D. McLellan"
+    },
+    {
+     "name": "Fahd Al-Mulla"
+    },
+    {
+     "name": "Kimberly J. Johnson"
+    },
+    {
+     "name": "Rory Johnson"
+    },
+    {
+     "name": "John A. Demchok"
+    },
+    {
+     "name": "Ina Felau"
+    },
+    {
+     "name": "Melpomeni Kasapi"
+    },
+    {
+     "name": "Martin L. Ferguson"
+    },
+    {
+     "name": "Carolyn M. Hutter"
+    },
+    {
+     "name": "Heidi J. Sofia"
+    },
+    {
+     "name": "Roy W Tarnuzzer"
+    },
+    {
+     "name": "Zhining Wang"
+    },
+    {
+     "name": "Liming Yang"
+    },
+    {
+     "name": "Jean Claude Zenklusen"
+    },
+    {
+     "name": "Jiashan Zhang"
+    },
+    {
+     "name": "Sudha Chudamani"
+    },
+    {
+     "name": "Jia Liu"
+    },
+    {
+     "name": "Laxmi Lolla"
+    },
+    {
+     "name": "Rashi Naresh"
+    },
+    {
+     "name": "Todd D. Pihl"
+    },
+    {
+     "name": "Qiang Sun"
+    },
+    {
+     "name": "Yunhu Wan"
+    },
+    {
+     "name": "Ye Wu"
+    },
+    {
+     "name": "Juok Cho"
+    },
+    {
+     "name": "Timothy Defreitas"
+    },
+    {
+     "name": "Scott Frazer"
+    },
+    {
+     "name": "Nils Gehlenborg"
+    },
+    {
+     "name": "Gad A. Getz"
+    },
+    {
+     "name": "David I. Heiman"
+    },
+    {
+     "name": "Jaegil Kim"
+    },
+    {
+     "name": "Michael S. Lawrence"
+    },
+    {
+     "name": "Pei Lin"
+    },
+    {
+     "name": "Samuel R. Meier"
+    },
+    {
+     "name": "Michael S. Noble"
+    },
+    {
+     "name": "Gordon Saksena"
+    },
+    {
+     "name": "Doug Voet"
+    },
+    {
+     "name": "Hailei Zhang"
+    },
+    {
+     "name": "Brady M. Bernard"
+    },
+    {
+     "name": "Nyasha Chambwe"
+    },
+    {
+     "name": "Varsha Dhankani"
+    },
+    {
+     "name": "Theo A. Knijnenburg"
+    },
+    {
+     "name": "Roger Kramer"
+    },
+    {
+     "name": "Kalle Leinonen"
+    },
+    {
+     "name": "Yuexin Liu"
+    },
+    {
+     "name": "Michael Miller"
+    },
+    {
+     "name": "Sheila M. Reynolds"
+    },
+    {
+     "name": "Ilya Shmulevich"
+    },
+    {
+     "name": "Vésteinn Thórsson"
+    },
+    {
+     "name": "Wei Zhang"
+    },
+    {
+     "name": "Rehan Akbani"
+    },
+    {
+     "name": "Bradley McIntosh Broom"
+    },
+    {
+     "name": "Apurva M. Hegde"
+    },
+    {
+     "name": "Zhenlin Ju"
+    },
+    {
+     "name": "Rupa S. Kanchi"
+    },
+    {
+     "name": "Anil Korkut"
+    },
+    {
+     "name": "Jun Li"
+    },
+    {
+     "name": "Han Liang"
+    },
+    {
+     "name": "Shiyun Ling"
+    },
+    {
+     "name": "Wenbin Liu"
+    },
+    {
+     "name": "Yiling Lu"
+    },
+    {
+     "name": "Gordon Brent Mills"
+    },
+    {
+     "name": "Kwok-Shing Ng"
+    },
+    {
+     "name": "Arvind Rao"
+    },
+    {
+     "name": "Michael Ryan"
+    },
+    {
+     "name": "Jing Wang"
+    },
+    {
+     "name": "John N. Weinstein"
+    },
+    {
+     "name": "Jiexin Zhang"
+    },
+    {
+     "name": "Adam Abeshouse"
+    },
+    {
+     "name": "Joshua Armenia"
+    },
+    {
+     "name": "Debyani Chakravarty"
+    },
+    {
+     "name": "Walid Khaled Chatila"
+    },
+    {
+     "name": "Ino de Bruijn"
+    },
+    {
+     "name": "Jianjiong Gao"
+    },
+    {
+     "name": "Benjamin E. Gross"
+    }
+   ],
+   "authorsTruncated": true,
+   "position": "first",
+   "corresponding": false,
+   "citations": 871,
+   "code": "https://github.com/ding-lab/PanCanAtlasGermline",
+   "links": [
+    {
+     "label": "Data (GDC)",
+     "url": "https://gdc.cancer.gov/about-data/publications/PanCanAtlas-Germline-AWG"
+    },
+    {
+     "label": "Talk",
+     "url": "https://www.youtube.com/watch?v=-jDVm8_x-zM"
+    }
+   ]
+  },
+  {
+   "id": "W2795941120",
+   "doi": "10.1016/j.cell.2018.03.033",
+   "title": "Perspective on Oncogenic Processes at the End of the Beginning of Cancer Genomics",
+   "year": 2018,
+   "date": "2018-04-01",
+   "type": "article",
+   "venue": "Cell",
+   "url": "https://doi.org/10.1016/j.cell.2018.03.033",
+   "authors": [
+    {
+     "name": "Li Ding"
+    },
+    {
+     "name": "Matthew Hawkins Bailey"
+    },
+    {
+     "name": "Eduard Porta-Pardo"
+    },
+    {
+     "name": "Vésteinn Thórsson"
+    },
+    {
+     "name": "Antonio Colaprico"
+    },
+    {
+     "name": "Denis Bertrand"
+    },
+    {
+     "name": "David L. Gibbs"
+    },
+    {
+     "name": "Amila Weerasinghe"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Collin J. Tokheim"
+    },
+    {
+     "name": "Isidro Cortés-Ciriano"
+    },
+    {
+     "name": "Reyka G. Jayasinghe"
+    },
+    {
+     "name": "Feng Chen"
+    },
+    {
+     "name": "Lihua Yu"
+    },
+    {
+     "name": "Sam Qiancheng Sun"
+    },
+    {
+     "name": "Catharina Olsen"
+    },
+    {
+     "name": "Jaegil Kim"
+    },
+    {
+     "name": "Alison Marie Taylor"
+    },
+    {
+     "name": "Andrew D. Cherniack"
+    },
+    {
+     "name": "Rehan Akbani"
+    },
+    {
+     "name": "Chayaporn Suphavilai"
+    },
+    {
+     "name": "Niranjan Nagarajan"
+    },
+    {
+     "name": "Joshua M. Stuart"
+    },
+    {
+     "name": "Gordon Brent Mills"
+    },
+    {
+     "name": "Matthew A. Wyczalkowski"
+    },
+    {
+     "name": "Benjamin Garrett Vincent"
+    },
+    {
+     "name": "Carolyn M. Hutter"
+    },
+    {
+     "name": "Jean Claude Zenklusen"
+    },
+    {
+     "name": "Katherine A. Hoadley"
+    },
+    {
+     "name": "Michael C. Wendl"
+    },
+    {
+     "name": "llya Shmulevich"
+    },
+    {
+     "name": "Alexander J. Lazar"
+    },
+    {
+     "name": "David A. Wheeler"
+    },
+    {
+     "name": "Gad A. Getz"
+    },
+    {
+     "name": "Rory Johnson"
+    },
+    {
+     "name": "John A. Demchok"
+    },
+    {
+     "name": "Ina Felau"
+    },
+    {
+     "name": "Melpomeni Kasapi"
+    },
+    {
+     "name": "Martin L. Ferguson"
+    },
+    {
+     "name": "Carolyn M. Hutter"
+    },
+    {
+     "name": "Heidi J. Sofia"
+    },
+    {
+     "name": "Roy W Tarnuzzer"
+    },
+    {
+     "name": "Zhining Wang"
+    },
+    {
+     "name": "Liming Yang"
+    },
+    {
+     "name": "Jean Claude Zenklusen"
+    },
+    {
+     "name": "Jiashan Zhang"
+    },
+    {
+     "name": "Sudha Chudamani"
+    },
+    {
+     "name": "Jia Liu"
+    },
+    {
+     "name": "Laxmi Lolla"
+    },
+    {
+     "name": "Rashi Naresh"
+    },
+    {
+     "name": "Todd D. Pihl"
+    },
+    {
+     "name": "Qiang Sun"
+    },
+    {
+     "name": "Yunhu Wan"
+    },
+    {
+     "name": "Ye Wu"
+    },
+    {
+     "name": "Juok Cho"
+    },
+    {
+     "name": "Timothy Defreitas"
+    },
+    {
+     "name": "Scott Frazer"
+    },
+    {
+     "name": "Nils Gehlenborg"
+    },
+    {
+     "name": "Gad A. Getz"
+    },
+    {
+     "name": "David I. Heiman"
+    },
+    {
+     "name": "Jaegil Kim"
+    },
+    {
+     "name": "Michael S. Lawrence"
+    },
+    {
+     "name": "Pei Lin"
+    },
+    {
+     "name": "Samuel R. Meier"
+    },
+    {
+     "name": "Michael S. Noble"
+    },
+    {
+     "name": "Gordon Saksena"
+    },
+    {
+     "name": "Doug Voet"
+    },
+    {
+     "name": "Hailei Zhang"
+    },
+    {
+     "name": "Brady M. Bernard"
+    },
+    {
+     "name": "Nyasha Chambwe"
+    },
+    {
+     "name": "Varsha Dhankani"
+    },
+    {
+     "name": "Theo A. Knijnenburg"
+    },
+    {
+     "name": "Roger Kramer"
+    },
+    {
+     "name": "Kalle Leinonen"
+    },
+    {
+     "name": "Yuexin Liu"
+    },
+    {
+     "name": "Michael B. Miller"
+    },
+    {
+     "name": "Sheila M. Reynolds"
+    },
+    {
+     "name": "Ilya Shmulevich"
+    },
+    {
+     "name": "Vésteinn Thórsson"
+    },
+    {
+     "name": "Wei Zhang"
+    },
+    {
+     "name": "Rehan Akbani"
+    },
+    {
+     "name": "Bradley McIntosh Broom"
+    },
+    {
+     "name": "Apurva M. Hegde"
+    },
+    {
+     "name": "Zhenlin Ju"
+    },
+    {
+     "name": "Rupa S. Kanchi"
+    },
+    {
+     "name": "Anil Korkut"
+    },
+    {
+     "name": "Jun Li"
+    },
+    {
+     "name": "Han Liang"
+    },
+    {
+     "name": "Shiyun Ling"
+    },
+    {
+     "name": "Wenbin Liu"
+    },
+    {
+     "name": "Yiling Lu"
+    },
+    {
+     "name": "Gordon Brent Mills"
+    },
+    {
+     "name": "Kwok-Shing Ng"
+    },
+    {
+     "name": "Arvind U.K. Rao"
+    },
+    {
+     "name": "Michaël Ryan"
+    },
+    {
+     "name": "Jing Wang"
+    },
+    {
+     "name": "John N. Weinstein"
+    },
+    {
+     "name": "Jiexin Zhang"
+    },
+    {
+     "name": "Adam Abeshouse"
+    },
+    {
+     "name": "Joshua Armenia"
+    }
+   ],
+   "authorsTruncated": true,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 422
+  },
+  {
+   "id": "W2791443930",
+   "doi": "10.1038/s41422-018-0019-5",
+   "title": "Pan-cancer analysis of somatic mutations across 21 neuroendocrine tumor types",
+   "year": 2018,
+   "date": "2018-03-05",
+   "type": "article",
+   "venue": "Cell Research",
+   "url": "https://doi.org/10.1038/s41422-018-0019-5",
+   "authors": [
+    {
+     "name": "Yanan Cao"
+    },
+    {
+     "name": "Weiwei Zhou"
+    },
+    {
+     "name": "Lin Li"
+    },
+    {
+     "name": "Jiaqian Wang"
+    },
+    {
+     "name": "Zhibo Gao"
+    },
+    {
+     "name": "Yiran Jiang"
+    },
+    {
+     "name": "Xiuli Jiang"
+    },
+    {
+     "name": "Aijing Shan"
+    },
+    {
+     "name": "Matthew Hawkins Bailey"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Sam Qiancheng Sun"
+    },
+    {
+     "name": "Michael D. McLellan"
+    },
+    {
+     "name": "Beifang Niu"
+    },
+    {
+     "name": "Weiqing Wang"
+    },
+    {
+     "name": "Li Ding"
+    },
+    {
+     "name": "Guang Ning"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 10,
+   "freeCopy": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5951840/pdf/41422_2018_Article_19.pdf"
+  },
+  {
+   "id": "W2787958859",
+   "doi": "10.1038/d41586-018-01076-4",
+   "title": "Most popular public searches on gene names",
+   "year": 2018,
+   "date": "2018-01-24",
+   "type": "article",
+   "venue": "Nature",
+   "url": "https://doi.org/10.1038/d41586-018-01076-4",
+   "authors": [
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "first",
+   "corresponding": true,
+   "citations": 3
+  },
+  {
+   "id": "W2744986880",
+   "doi": "10.1126/scisignal.aam8065",
+   "title": "Breast tumors educate the proteome of stromal tissue in an individualized but coordinated manner",
+   "year": 2017,
+   "date": "2017-08-08",
+   "type": "article",
+   "venue": "Science Signaling",
+   "url": "https://doi.org/10.1126/scisignal.aam8065",
+   "authors": [
+    {
+     "name": "Xuya Wang"
+    },
+    {
+     "name": "Arshag D. Mooradian"
+    },
+    {
+     "name": "Petra Erdmann-Gilmore"
+    },
+    {
+     "name": "Qiang Zhang"
+    },
+    {
+     "name": "Rosa I. Viner"
+    },
+    {
+     "name": "Sherri R. Davies"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Ryan D. Bomgarden"
+    },
+    {
+     "name": "Brian Andrew Van Tine"
+    },
+    {
+     "name": "Jieya Shao"
+    },
+    {
+     "name": "Li Ding"
+    },
+    {
+     "name": "Shunqiang Li"
+    },
+    {
+     "name": "Matthew J.C. Ellis"
+    },
+    {
+     "name": "John C. Rogers"
+    },
+    {
+     "name": "R. Reid Townsend"
+    },
+    {
+     "name": "David Fenyö"
+    },
+    {
+     "name": "Jason M. Held"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 25,
+   "freeCopy": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5712229/pdf/nihms921222.pdf"
+  },
+  {
+   "id": "W2634812549",
+   "doi": "10.1038/nn.4587",
+   "title": "A common haplotype lowers PU.1 expression in myeloid cells and delays onset of Alzheimer's disease",
+   "year": 2017,
+   "date": "2017-06-19",
+   "type": "article",
+   "venue": "Nature Neuroscience",
+   "url": "https://doi.org/10.1038/nn.4587",
+   "authors": [
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Edoardo M. Marcora"
+    },
+    {
+     "name": "Anna A. Pimenova"
+    },
+    {
+     "name": "Antonio Fabio Di Narzo"
+    },
+    {
+     "name": "Manav Kapoor"
+    },
+    {
+     "name": "Sheng Chih Jin"
+    },
+    {
+     "name": "Oscar Harari"
+    },
+    {
+     "name": "Sarah E. Bertelsen"
+    },
+    {
+     "name": "Benjamin Peter Fairfax"
+    },
+    {
+     "name": "Jacek Czajkowski"
+    },
+    {
+     "name": "Vincent Antoine Chouraki"
+    },
+    {
+     "name": "Benjamin Grenier-Boley"
+    },
+    {
+     "name": "Céline Bellenguez"
+    },
+    {
+     "name": "Yuetiva K. Deming"
+    },
+    {
+     "name": "Andrew Thomas McKenzie"
+    },
+    {
+     "name": "Towfique Raj"
+    },
+    {
+     "name": "Alan Edward Renton"
+    },
+    {
+     "name": "John P. Budde"
+    },
+    {
+     "name": "Albert V. Smith"
+    },
+    {
+     "name": "Annette L. Fitzpatrick"
+    },
+    {
+     "name": "Joshua C. Bis"
+    },
+    {
+     "name": "Anita L. DeStefano"
+    },
+    {
+     "name": "Hieab H.H. Adams"
+    },
+    {
+     "name": "M. Arfan Ikram"
+    },
+    {
+     "name": "Sven J. van der Lee"
+    },
+    {
+     "name": "Jorge L. Del-Aguila"
+    },
+    {
+     "name": "María Victoria Fernández"
+    },
+    {
+     "name": "Laura Ibáñez"
+    },
+    {
+     "name": "Rebecca Sims"
+    },
+    {
+     "name": "Valentina Escott-Price"
+    },
+    {
+     "name": "Richard P Mayeux"
+    },
+    {
+     "name": "Jonathan L. Haines"
+    },
+    {
+     "name": "Lindsay A. Farrer"
+    },
+    {
+     "name": "Margaret Ann Pericak-Vance"
+    },
+    {
+     "name": "Jean-Charles Lambert"
+    },
+    {
+     "name": "Cornelia M. van Duijn"
+    },
+    {
+     "name": "Lenore J. Launer"
+    },
+    {
+     "name": "Sudha S. Seshadri"
+    },
+    {
+     "name": "Julie H. Williams"
+    },
+    {
+     "name": "Philippe Amouyel"
+    },
+    {
+     "name": "Gerard D. Schellenberg"
+    },
+    {
+     "name": "Bin Zhang"
+    },
+    {
+     "name": "Ingrid B. Borecki"
+    },
+    {
+     "name": "John Kauwe"
+    },
+    {
+     "name": "Carlos Cruchaga"
+    },
+    {
+     "name": "Ke Hao"
+    },
+    {
+     "name": "Alison Goate"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "first",
+   "corresponding": false,
+   "citations": 409,
+   "groups": [
+    "The International Genomics of Alzheimer's Project",
+    "The Alzheimer's Disease Neuroimaging Initiative"
+   ],
+   "freeCopy": "https://ora.ox.ac.uk/objects/uuid:cceff8d1-e439-483d-8dbb-15b9cfa5f934/files/m7028569a757aae98b5b48a227f31acb9",
+   "code": "https://github.com/kuanlinhuang/AD_SPI1_project",
+   "links": [
+    {
+     "label": "Talk",
+     "url": "https://www.youtube.com/watch?v=3XiOkwo0X_4"
+    }
+   ],
+   "coFirst": true
+  },
+  {
+   "id": "W2643017257",
+   "doi": "10.1038/ncomms14864",
+   "title": "Proteogenomic integration reveals therapeutic targets in breast cancer xenografts",
+   "year": 2017,
+   "date": "2017-03-28",
+   "type": "article",
+   "venue": "Nature Communications",
+   "url": "https://doi.org/10.1038/ncomms14864",
+   "authors": [
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Shunqiang Li"
+    },
+    {
+     "name": "Philipp Mertins"
+    },
+    {
+     "name": "Song Cao"
+    },
+    {
+     "name": "Harsha P. Gunawardena"
+    },
+    {
+     "name": "Kelly V. Ruggles"
+    },
+    {
+     "name": "D.R. Mani"
+    },
+    {
+     "name": "Karl R. Clauser"
+    },
+    {
+     "name": "Maki Tanioka"
+    },
+    {
+     "name": "Jerry E. Usary"
+    },
+    {
+     "name": "Shyam M. Kavuri"
+    },
+    {
+     "name": "Ling Xie"
+    },
+    {
+     "name": "Christopher J. Yoon"
+    },
+    {
+     "name": "Jana W. Qiao"
+    },
+    {
+     "name": "John A. Wrobel"
+    },
+    {
+     "name": "Matthew A. Wyczalkowski"
+    },
+    {
+     "name": "Petra Erdmann-Gilmore"
+    },
+    {
+     "name": "Jacqueline E. Snider"
+    },
+    {
+     "name": "Jeremy Hoog"
+    },
+    {
+     "name": "Purba Singh"
+    },
+    {
+     "name": "Beifang Niu"
+    },
+    {
+     "name": "Zhanfang Guo"
+    },
+    {
+     "name": "Sam Qiancheng Sun"
+    },
+    {
+     "name": "Souzan Sanati"
+    },
+    {
+     "name": "Emily A. Kawaler"
+    },
+    {
+     "name": "Xuya Wang"
+    },
+    {
+     "name": "Adam David Scott"
+    },
+    {
+     "name": "Kai Ye"
+    },
+    {
+     "name": "Michael D. McLellan"
+    },
+    {
+     "name": "Michael C. Wendl"
+    },
+    {
+     "name": "Anna Malovannaya"
+    },
+    {
+     "name": "Jason M. Held"
+    },
+    {
+     "name": "Michael A. Gillette"
+    },
+    {
+     "name": "David Fenyö"
+    },
+    {
+     "name": "Christopher R. Kinsinger"
+    },
+    {
+     "name": "Mehdi Mesri"
+    },
+    {
+     "name": "Henry Rodriguez"
+    },
+    {
+     "name": "Sherri R. Davies"
+    },
+    {
+     "name": "Charles M. Perou"
+    },
+    {
+     "name": "Cynthia X. Ma"
+    },
+    {
+     "name": "R. Reid Townsend"
+    },
+    {
+     "name": "Xian Chen"
+    },
+    {
+     "name": "Steven A. Carr"
+    },
+    {
+     "name": "Matthew J.C. Ellis"
+    },
+    {
+     "name": "Li Ding"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "first",
+   "corresponding": false,
+   "citations": 164,
+   "code": "https://github.com/kuanlinhuang/PDXNatComm2017",
+   "links": [
+    {
+     "label": "Talk",
+     "url": "https://www.youtube.com/watch?v=c3QaJ19sjS4"
+    }
+   ],
+   "coFirst": true
+  },
+  {
+   "id": "W2593636852",
+   "doi": "10.1007/s00401-017-1685-y",
+   "title": "Genome-wide association study identifies four novel loci associated with Alzheimer’s endophenotypes and disease modifiers",
+   "year": 2017,
+   "date": "2017-02-28",
+   "type": "article",
+   "venue": "Acta Neuropathologica",
+   "url": "https://doi.org/10.1007/s00401-017-1685-y",
+   "authors": [
+    {
+     "name": "Yuetiva K. Deming"
+    },
+    {
+     "name": "Zeran Li"
+    },
+    {
+     "name": "Manav Kapoor"
+    },
+    {
+     "name": "Oscar Harari"
+    },
+    {
+     "name": "Jorge L. Del-Aguila"
+    },
+    {
+     "name": "Kathleen D. Meeks"
+    },
+    {
+     "name": "David S. Carrell"
+    },
+    {
+     "name": "Yefei Cai"
+    },
+    {
+     "name": "María Victoria Fernández"
+    },
+    {
+     "name": "John P. Budde"
+    },
+    {
+     "name": "Shengmei Ma"
+    },
+    {
+     "name": "Benjamin A. Saef"
+    },
+    {
+     "name": "Bill Howells"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Sarah E. Bertelsen"
+    },
+    {
+     "name": "Anne M. Fagan"
+    },
+    {
+     "name": "David M. Holtzman"
+    },
+    {
+     "name": "John C. Morris"
+    },
+    {
+     "name": "Sungeun Kim"
+    },
+    {
+     "name": "Andrew J. Saykin"
+    },
+    {
+     "name": "Philip L. De Jager"
+    },
+    {
+     "name": "Marilyn S. Albert"
+    },
+    {
+     "name": "Abhay Moghekar"
+    },
+    {
+     "name": "Richard J. O'Brien"
+    },
+    {
+     "name": "Markus J. Riemenschneider"
+    },
+    {
+     "name": "Ronald Carl Petersen"
+    },
+    {
+     "name": "Kaj Blennow"
+    },
+    {
+     "name": "Henrik Zetterberg"
+    },
+    {
+     "name": "Lennart Minthon"
+    },
+    {
+     "name": "Vivianna M. Van Deerlin"
+    },
+    {
+     "name": "Virginia M.-Y. Lee"
+    },
+    {
+     "name": "Leslie M. J. Shaw"
+    },
+    {
+     "name": "John Q. Trojanowski"
+    },
+    {
+     "name": "Gerard D. Schellenberg"
+    },
+    {
+     "name": "Jonathan L. Haines"
+    },
+    {
+     "name": "Richard P Mayeux"
+    },
+    {
+     "name": "Margaret Ann Pericak-Vance"
+    },
+    {
+     "name": "Lindsay A. Farrer"
+    },
+    {
+     "name": "Elaine R. Peskind"
+    },
+    {
+     "name": "Ge Li"
+    },
+    {
+     "name": "Antonio Di Narzo"
+    },
+    {
+     "name": "John S. K. Kauwe"
+    },
+    {
+     "name": "Alison Goate"
+    },
+    {
+     "name": "Carlos Cruchaga"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 237,
+   "groups": [
+    "Alzheimer’s Disease Neuroimaging Initiative"
+   ],
+   "freeCopy": "https://europepmc.org/articles/PMC5613285"
+  },
+  {
+   "id": "W2557053914",
+   "doi": "10.1186/s12883-016-0742-9",
+   "title": "Chitinase-3-like 1 protein (CHI3L1) locus influences cerebrospinal fluid levels of YKL-40",
+   "year": 2016,
+   "date": "2016-11-10",
+   "type": "article",
+   "venue": "BMC Neurology",
+   "url": "https://doi.org/10.1186/s12883-016-0742-9",
+   "authors": [
+    {
+     "name": "Yuetiva K. Deming"
+    },
+    {
+     "name": "Kathleen D. Meeks"
+    },
+    {
+     "name": "David S. Carrell"
+    },
+    {
+     "name": "Yefei Cai"
+    },
+    {
+     "name": "Jorge L. Del-Aguila"
+    },
+    {
+     "name": "María Victoria Fernández"
+    },
+    {
+     "name": "John P. Budde"
+    },
+    {
+     "name": "ShengMei Ma"
+    },
+    {
+     "name": "Benjamin A. Saef"
+    },
+    {
+     "name": "Bill Howells"
+    },
+    {
+     "name": "Sarah E. Bertelsen"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Courtney L. Sutphen"
+    },
+    {
+     "name": "Rawan M. Tarawneh"
+    },
+    {
+     "name": "Anne M. Fagan"
+    },
+    {
+     "name": "David M. Holtzman"
+    },
+    {
+     "name": "John C. Morris"
+    },
+    {
+     "name": "Alison Goate"
+    },
+    {
+     "name": "Joseph D. Dougherty"
+    },
+    {
+     "name": "Carlos Cruchaga"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 21
+  },
+  {
+   "id": "W2395887422",
+   "doi": "10.1038/nature18003",
+   "title": "Proteogenomics connects somatic mutations to signalling in breast cancer",
+   "year": 2016,
+   "date": "2016-05-25",
+   "type": "article",
+   "venue": "Nature",
+   "url": "https://doi.org/10.1038/nature18003",
+   "authors": [
+    {
+     "name": "NCI CPTAC"
+    },
+    {
+     "name": "Philipp Mertins"
+    },
+    {
+     "name": "D.R. Mani"
+    },
+    {
+     "name": "Kelly V. Ruggles"
+    },
+    {
+     "name": "Michael A. Gillette"
+    },
+    {
+     "name": "Karl R. Clauser"
+    },
+    {
+     "name": "Pei Wang"
+    },
+    {
+     "name": "Xianlong Wang"
+    },
+    {
+     "name": "Jana W. Qiao"
+    },
+    {
+     "name": "Song Cao"
+    },
+    {
+     "name": "Francesca Petralia"
+    },
+    {
+     "name": "Emily A. Kawaler"
+    },
+    {
+     "name": "Filip Mundt"
+    },
+    {
+     "name": "Karsten Krug"
+    },
+    {
+     "name": "Zhidong Tu"
+    },
+    {
+     "name": "Jonathan Thomas Lei"
+    },
+    {
+     "name": "Michael L. Gatza"
+    },
+    {
+     "name": "Matthew D. Wilkerson"
+    },
+    {
+     "name": "Charles M. Perou"
+    },
+    {
+     "name": "Venkata D. Yellapantula"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Chenwei Lin"
+    },
+    {
+     "name": "Michael D. McLellan"
+    },
+    {
+     "name": "Ping Yan"
+    },
+    {
+     "name": "Sherri R. Davies"
+    },
+    {
+     "name": "R. Reid Townsend"
+    },
+    {
+     "name": "Steven J. Skates"
+    },
+    {
+     "name": "Jing Wang"
+    },
+    {
+     "name": "Bing Zhang"
+    },
+    {
+     "name": "Christopher R. Kinsinger"
+    },
+    {
+     "name": "Mehdi Mesri"
+    },
+    {
+     "name": "Henry Rodriguez"
+    },
+    {
+     "name": "Li Ding"
+    },
+    {
+     "name": "Amanda G. Paulovich"
+    },
+    {
+     "name": "David Fenyö"
+    },
+    {
+     "name": "Matthew J.C. Ellis"
+    },
+    {
+     "name": "Steven A. Carr"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 1757,
+   "freeCopy": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5102256/pdf/nihms778057.pdf"
+  },
+  {
+   "id": "W2233494104",
+   "doi": "10.1038/ncomms10086",
+   "title": "Patterns and functional implications of rare germline variants across 12 cancer types",
+   "year": 2015,
+   "date": "2015-12-22",
+   "type": "article",
+   "venue": "Nature Communications",
+   "url": "https://doi.org/10.1038/ncomms10086",
+   "authors": [
+    {
+     "name": "Charles Lu"
+    },
+    {
+     "name": "Mingchao Xie"
+    },
+    {
+     "name": "Michael C. Wendl"
+    },
+    {
+     "name": "Jiayin Wang"
+    },
+    {
+     "name": "Michael D. McLellan"
+    },
+    {
+     "name": "Mark D.M. Leiserson"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Matthew A. Wyczalkowski"
+    },
+    {
+     "name": "Reyka G. Jayasinghe"
+    },
+    {
+     "name": "Tapahsama Banerjee"
+    },
+    {
+     "name": "Jie Ning"
+    },
+    {
+     "name": "Piyush Tripathi"
+    },
+    {
+     "name": "Qunyuan Zhang"
+    },
+    {
+     "name": "Beifang Niu"
+    },
+    {
+     "name": "Kai Ye"
+    },
+    {
+     "name": "Heather K. Schmidt"
+    },
+    {
+     "name": "Robert S. Fulton"
+    },
+    {
+     "name": "Joshua F. McMichael"
+    },
+    {
+     "name": "Prag Batra"
+    },
+    {
+     "name": "Cyriac Kandoth"
+    },
+    {
+     "name": "Maheetha C. Bharadwaj"
+    },
+    {
+     "name": "Daniel C. Koboldt"
+    },
+    {
+     "name": "Christopher A. Miller"
+    },
+    {
+     "name": "Krishna Kanchi"
+    },
+    {
+     "name": "James M. Eldred"
+    },
+    {
+     "name": "David E. Larson"
+    },
+    {
+     "name": "John Sutton Welch"
+    },
+    {
+     "name": "Ming You"
+    },
+    {
+     "name": "Bradley A. Ozenberger"
+    },
+    {
+     "name": "Ramaswamy Govindan"
+    },
+    {
+     "name": "Matthew J. Walter"
+    },
+    {
+     "name": "Matthew J.C. Ellis"
+    },
+    {
+     "name": "Elaine R. Mardis"
+    },
+    {
+     "name": "Timothy Aaron Graubert"
+    },
+    {
+     "name": "John F. DiPersio"
+    },
+    {
+     "name": "Timothy James Ley"
+    },
+    {
+     "name": "Richard K. Wilson"
+    },
+    {
+     "name": "Paul J. Goodfellow"
+    },
+    {
+     "name": "Benjamin J. Raphael"
+    },
+    {
+     "name": "Feng Chen"
+    },
+    {
+     "name": "Kimberly J. Johnson"
+    },
+    {
+     "name": "Jeffrey D. Parvin"
+    },
+    {
+     "name": "Li Ding"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 302
+  },
+  {
+   "id": "W2194510225",
+   "doi": "10.1038/nm.4002",
+   "title": "Systematic discovery of complex insertions and deletions in human cancers",
+   "year": 2015,
+   "date": "2015-12-14",
+   "type": "article",
+   "venue": "Nature Medicine",
+   "url": "https://doi.org/10.1038/nm.4002",
+   "authors": [
+    {
+     "name": "Kai Ye"
+    },
+    {
+     "name": "Jiayin Wang"
+    },
+    {
+     "name": "Reyka G. Jayasinghe"
+    },
+    {
+     "name": "Eric-Wubbo Lameijer"
+    },
+    {
+     "name": "Joshua F. McMichael"
+    },
+    {
+     "name": "Jie Ning"
+    },
+    {
+     "name": "Michael D. McLellan"
+    },
+    {
+     "name": "Mingchao Xie"
+    },
+    {
+     "name": "Song Cao"
+    },
+    {
+     "name": "Venkata D. Yellapantula"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Adam David Scott"
+    },
+    {
+     "name": "Steven M. Foltz"
+    },
+    {
+     "name": "Beifang Niu"
+    },
+    {
+     "name": "Kimberly J. Johnson"
+    },
+    {
+     "name": "Matthijs Moed"
+    },
+    {
+     "name": "P. Eline Slagboom"
+    },
+    {
+     "name": "Feng Chen"
+    },
+    {
+     "name": "Michael C. Wendl"
+    },
+    {
+     "name": "Li Ding"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 116,
+   "freeCopy": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5003782/pdf/nihms735489.pdf"
+  },
+  {
+   "id": "W2062195139",
+   "doi": "10.1371/journal.pgen.1003871",
+   "title": "Yeast Tdh3 (Glyceraldehyde 3-Phosphate Dehydrogenase) Is a Sir2-Interacting Factor That Regulates Transcriptional Silencing and rDNA Recombination",
+   "year": 2013,
+   "date": "2013-10-17",
+   "type": "article",
+   "venue": "PLoS Genetics",
+   "url": "https://doi.org/10.1371/journal.pgen.1003871",
+   "authors": [
+    {
+     "name": "Alison Epstein Ringel"
+    },
+    {
+     "name": "Rebecca Jean Ryznar"
+    },
+    {
+     "name": "Hannah S. Picariello"
+    },
+    {
+     "name": "Kuan-lin Huang",
+     "self": true
+    },
+    {
+     "name": "Asmitha Lazarus"
+    },
+    {
+     "name": "Scott G. Holmes"
+    }
+   ],
+   "authorsTruncated": false,
+   "position": "middle",
+   "corresponding": false,
+   "citations": 72
+  }
+ ],
+ "held": [
+  {
+   "id": "W4402601370",
+   "doi": "10.1007/s12185-024-03852-7",
+   "title": "Pneumatic tube transport-induced pseudohyperkalemia in patients with extreme leukocytosis: a retrospective study from a single medical center",
+   "year": 2024,
+   "reason": "affiliation not recognised"
+  },
+  {
+   "id": "W4387364325",
+   "doi": "10.3390/biomedicines11102708",
+   "title": "Calsarcin-2 May Play a Compensatory Role in the Development of Obese Sarcopenia",
+   "year": 2023,
+   "reason": "affiliation not recognised"
+  },
+  {
+   "id": "W3161551658",
+   "doi": "10.1109/tbcas.2021.3082545",
+   "title": "High-Pass Sigma–Delta Modulator With Techniques of Operational Amplifier Sharing and Programmable Feedforward Coefficients for ECG Signal Acquisition",
+   "year": 2021,
+   "reason": "affiliation not recognised"
+  },
+  {
+   "id": "W3005188734",
+   "doi": "10.1038/s41467-019-13825-8",
+   "title": "A deep learning system accurately classifies primary and metastatic cancers using passenger mutation patterns",
+   "year": 2020,
+   "reason": "affiliation not recognised"
+  },
+  {
+   "id": "W3004890574",
+   "doi": "10.1038/s41587-019-0360-3",
+   "title": "Butler enables rapid cloud-based analysis of thousands of human genomes",
+   "year": 2020,
+   "reason": "affiliation not recognised"
+  },
+  {
+   "id": "W3004897498",
+   "doi": "10.1038/s42003-019-0741-7",
+   "title": "Cancer LncRNA Census reveals evidence for deep functional conservation of long noncoding RNAs in tumorigenesis",
+   "year": 2020,
+   "reason": "affiliation not recognised"
+  },
+  {
+   "id": "W3005469082",
+   "doi": "10.1038/s41588-019-0576-7",
+   "title": "Comprehensive analysis of chromothripsis in 2,658 human cancers using whole-genome sequencing",
+   "year": 2020,
+   "reason": "affiliation not recognised"
+  },
+  {
+   "id": "W3004462687",
+   "doi": "10.1038/s41588-019-0557-x",
+   "title": "Comprehensive molecular characterization of mitochondrial genomes in human cancers",
+   "year": 2020,
+   "reason": "affiliation not recognised"
+  },
+  {
+   "id": "W3004613412",
+   "doi": "10.1038/s41588-019-0564-y",
+   "title": "Disruption of chromatin folding domains by somatic genomic rearrangements in human cancer",
+   "year": 2020,
+   "reason": "affiliation not recognised"
+  },
+  {
+   "id": "W3004442100",
+   "doi": "10.1038/s41467-019-14052-x",
+   "title": "Divergent mutational processes distinguish hypoxic and normoxic tumours",
+   "year": 2020,
+   "reason": "affiliation not recognised"
+  },
+  {
+   "id": "W3004498009",
+   "doi": "10.1038/s41586-020-1970-0",
+   "title": "Genomic basis for RNA alterations in cancer",
+   "year": 2020,
+   "reason": "affiliation not recognised"
+  },
+  {
+   "id": "W3005477834",
+   "doi": "10.1038/s41467-019-13824-9",
+   "title": "Genomic footprints of activated telomere maintenance mechanisms in cancer",
+   "year": 2020,
+   "reason": "affiliation not recognised"
+  },
+  {
+   "id": "W2994748066",
+   "doi": "10.1038/s41467-020-14351-8",
+   "title": "Inferring structural variant cancer cell fraction",
+   "year": 2020,
+   "reason": "affiliation not recognised"
+  },
+  {
+   "id": "W3039230934",
+   "doi": "10.1111/acel.13179",
+   "title": "Lifespan regulation in α/β posterior neurons of the fly mushroom bodies by Rab27",
+   "year": 2020,
+   "reason": "affiliation not recognised"
+  },
+  {
+   "id": "W3090205005",
+   "doi": "10.1109/iscas45731.2020.9180428",
+   "title": "Operational Amplifier Sharing Based High-Pass Sigma-Delta Modulator with Programmable Feedforward Coefficients for ECG Signal Acquisition",
+   "year": 2020,
+   "reason": "affiliation not recognised"
+  },
+  {
+   "id": "W3005218670",
+   "doi": "10.1038/s41588-019-0562-0",
+   "title": "Pan-cancer analysis of whole genomes identifies driver rearrangements promoted by LINE-1 retrotransposition",
+   "year": 2020,
+   "reason": "affiliation not recognised"
+  },
+  {
+   "id": "W3004584205",
+   "doi": "10.1038/s41586-019-1913-9",
+   "title": "Patterns of somatic structural variation in human cancer genomes",
+   "year": 2020,
+   "reason": "affiliation not recognised"
+  },
+  {
+   "id": "W3087075382",
+   "doi": "10.1038/s41467-020-18151-y",
+   "title": "Retrospective evaluation of whole exome and genome mutation calls in 746 cancer samples",
+   "year": 2020,
+   "reason": "affiliation not recognised"
+  },
+  {
+   "id": "W3082377769",
+   "doi": "10.1038/s41467-020-17359-2",
+   "title": "Sex differences in oncogenic mutational processes",
+   "year": 2020,
+   "reason": "affiliation not recognised"
+  },
+  {
+   "id": "W3004480399",
+   "doi": "10.1038/s41586-020-1943-3",
+   "title": "The repertoire of mutational signatures in human cancer",
+   "year": 2020,
+   "reason": "affiliation not recognised"
+  },
+  {
+   "id": "W591916902",
+   "doi": "10.1007/s11227-015-1451-7",
+   "title": "Accelerating the least-square Monte Carlo method with parallel computing",
+   "year": 2015,
+   "reason": "affiliation not recognised"
+  },
+  {
+   "id": "W2413983791",
+   "doi": "10.6221/an.2014015",
+   "title": "Ratio of Transmitral E Wave Velocity to Early Diastole Mitral Velocity and Albumin with Renal Outcomes in Chronic Kidney Disease",
+   "year": 2014,
+   "reason": "affiliation not recognised"
+  },
+  {
+   "id": "W2105801209",
+   "doi": "10.4081/ejh.2013.e30",
+   "title": "KiSS1 inhibits growth and invasion of osteosarcoma cells through inhibition of the MAPK pathway",
+   "year": 2013,
+   "reason": "affiliation not recognised"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+# Research themes shown on the home page and the Research page, in this order.
+#
+#   title    the question, as a heading
+#   short    a few words; shown under the title on the home page
+#   summary  two or three sentences; shown on the Research page
+#   papers   DOIs of up to three papers the lab led. Each must be in the publication list,
+#            or the build stops and says which one is not.
+
+- id: risk
+  title: Read disease risk from the whole genome
+  short: Genome-based risk prediction
+  summary: >-
+    Precision medicine still leans on single mutations and throws away most of what a genome
+    says. We build models that use the full profile, across ancestries, to predict who will get
+    sick and who will respond to treatment.
+  papers:
+    - 10.1016/j.cell.2018.03.039
+    - 10.1038/nn.4587
+    - 10.1186/s13073-020-00744-3
+
+- id: mechanism
+  title: Trace each variant to its consequences
+  short: Multi-omics and proteogenomics
+  summary: >-
+    Most variants in a genome do nothing. We find the ones that matter by following their effects
+    through RNA, protein, and structure.
+  papers:
+    - 10.1038/ncomms14864
+    - 10.1038/s41467-021-22481-w
+    - 10.1093/gigascience/giae113
+
+- id: targets
+  title: Choose drug targets that will hold up
+  short: Target discovery
+  summary: >-
+    Most drug targets fail in development or in trials. We combine multi-omics with genetic screens
+    to pinpoint druggable genes and link mutations to therapy response, before the expensive part.
+  papers:
+    - 10.1093/gigascience/giag011
+    - 10.1016/j.ebiom.2026.106181
+    - 10.1016/j.xcrm.2021.100276
+
+- id: agents
+  title: Put AI agents to work on rigorous science
+  short: AI agents for discovery
+  summary: >-
+    AI agents can run in an afternoon the analyses that take a person weeks. We find the tasks
+    where they are reliable and hold them to our own standard: executable code behind every claim,
+    positive controls, and expert review.
+  papers:
+    - 10.64898/2026.04.29.721634
+    - 10.64898/2026.04.14.718452
+    - 10.64898/2026.03.31.715630

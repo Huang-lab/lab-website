@@ -1,0 +1,24 @@
+# Former lab members and collaborating trainees, newest departure first.
+# `name` is also used to highlight the person in the publication list;
+# `pubName` lists other spellings that appear on papers.
+# `years` may leave out the start (–2026); `next` may be left out until it is known.
+
+# The three entries below still need their start years, and the last two their next steps.
+- { id: zeynep-akcay-ozkan, name: Zeynep Akcay-Ozkan, position: Visiting Instructor, where: ISMMS, years: –2026, next: 'Associate Professor, Queensborough Community College, CUNY' }
+- { id: zishan-wang, name: Zishan Wang, position: Senior Scientist, where: ISMMS, years: –2026 }
+- { id: cheng-wang, name: Cheng Wang, position: Senior Scientist, where: ISMMS, years: –2026, pubName: [C Wang, C. Wang] }
+- { id: abdulkadir-elmas, name: Abdulkadir Elmas, position: Postdoc, where: ISMMS, years: 2019–2024, next: 'Faculty, Giresun University' }
+- { id: megan-wojciechowicz, name: Megan Wojciechowicz, position: PhD student, where: ISMMS, years: 2022–2024, next: 'Postdoc, ISMMS', pubName: [Megan L. Wojciechowicz] }
+- { id: jordan-rosen, name: Jordan Rosen, position: Postdoc, where: ISMMS, years: 2023–2024, next: 'MD/PhD student, University of Florida' }
+- { id: nathalie-ramos, name: Nathalie Ramos, position: MS student, where: ISMMS, years: 2022–2023, next: 'Analyst, Excellent Care Solutions' }
+- { id: rikhiya-ghosh, name: Rikhiya Ghosh, position: Postdoc, where: ISMMS, years: 2021–2023, next: Microsoft-Siemens }
+- { id: tzipora-weinberger, name: Tzipora Weinberger, position: MS student, where: ISMMS, years: 2020–2021, next: 'Data Scientist, Hackensack Meridian Health', pubName: [Tziopora Weinberger] }
+- { id: chang-moon, name: Chang Moon, position: MD/PhD student, where: ISMMS, years: '2021', next: Continuing MD/PhD at ISMMS, pubName: [Chang Yoon Moon] }
+- { id: tomi-jun, name: Tomi Jun, position: Hem/Onc Fellow, where: ISMMS, years: 2019–2021, next: 'Medical Director, SEMA4', url: 'https://www.tomijun.com/', pubName: [Tomi W Jun, Tomi W. Jun, Tomi Wei Jun] }
+- { id: jimmy-zhang, name: Jimmy Zhang, position: High school student, where: Queens High School for the Sciences, years: 2019–2021, next: 'Undergraduate, Columbia University' }
+- { id: suraj-jaladanki, name: Suraj Jaladanki, position: MD student, where: ISMMS, years: 2019–2020, next: Continuing MD at ISMMS, pubName: [Suraj K Jaladanki, Suraj K. Jaladanki] }
+- { id: jing-wang, name: Jing Wang, position: Postdoc, where: ISMMS, years: '2019', next: 'Data Scientist, Amazon', url: 'https://sites.google.com/site/jingjuliawang' }
+- { id: william-lee, name: William Lee, position: MS student, where: ISMMS, years: 2019–2020, next: 'Bioinformatician, ISMMS' }
+- { id: guanlan-dong, name: Guanlan Dong, position: Undergraduate student, where: WashU, years: 2019–2020, next: 'PhD student, Harvard B.I.G. program' }
+- { id: prag-batra, name: Prag Batra, position: MD student, where: NYU, years: 2018–2020, next: 'Founding Engineer, Bunkerhill Health' }
+- { id: ninad-oak, name: Ninad Oak, position: PhD student, where: Baylor (Sharon Plon Lab), years: 2018–2020, next: 'Scientist, St. Jude Children’s Research Hospital' }

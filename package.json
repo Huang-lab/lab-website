@@ -1,0 +1,30 @@
+{
+  "name": "lab-website",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Huang Lab | Precision Omics — precisionomics.org",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "test": "node --test tests/",
+    "pubs": "node scripts/update-publications.mjs",
+    "links": "node scripts/check-links.mjs",
+    "gate": "npm run test && npm run check && npm run build && npm run links"
+  },
+  "dependencies": {
+    "@astrojs/check": "0.9.12",
+    "@astrojs/sitemap": "3.7.8",
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource-variable/newsreader": "5.3.1",
+    "astro": "7.5.3",
+    "sharp": "0.35.6",
+    "typescript": "6.0.3",
+    "yaml": "2.9.1"
+  }
+}

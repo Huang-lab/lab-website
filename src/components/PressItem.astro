@@ -1,0 +1,19 @@
+---
+// One press story as a row: headline, then who published it, when, and the paper or topic it covers.
+import type { PressStory } from '../lib/press';
+
+interface Props {
+  story: PressStory;
+}
+const { story } = Astro.props;
+---
+
+<li class="pub">
+  <h3 class="pub-title"><a href={story.url}>{story.title}</a></h3>
+  <p class="pub-meta">
+    <span class="venue">{story.outlet}</span>
+    <time datetime={story.date}>{story.day}</time>
+    {story.paper && <a href={story.paper.url}>The paper ({story.paper.venue}, {story.paper.year})</a>}
+    {!story.paper && story.topic && <span>{story.topic}</span>}
+  </p>
+</li>

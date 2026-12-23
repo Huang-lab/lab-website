@@ -1,0 +1,191 @@
+---
+import { inFileOrder } from '../../lib/content';
+import Base from '../../layouts/Base.astro';
+import PubItem from '../../components/PubItem.astro';
+import { byDoi, labMemberNames } from '../../lib/publications';
+
+const labNames = await labMemberNames();
+const themes = (await inFileOrder('research')).map((theme) => ({
+  ...theme,
+  papers: theme.data.papers.map((doi) => byDoi(doi, `research.yaml (${theme.id})`)),
+}));
+
+const grants = [
+  {
+    title: 'Genomics-Empowered AI for Personalized Cancer Risk Assessment, Monitoring, and Prevention',
+    funder: 'NIH / National Institute on Aging',
+    number: 'UG3AG105083',
+    url: 'https://reporter.nih.gov/project-details/11145520',
+  },
+  {
+    title: 'Decoding Spatial and Cellular Heterogeneity in Recurrence of WTC-Related Prostate Cancer',
+    funder: 'NIH / National Institute for Occupational Safety and Health',
+    number: 'R21OH012959',
+    url: 'https://reporter.nih.gov/project-details/11387166',
+  },
+  {
+    title: 'Pan-ancestry Identification of Pathogenic Variants Affecting DNA Repair in Cancer',
+    funder: 'American Cancer Society',
+    number: 'RSG-22-115-01-DMC',
+  },
+  {
+    title: 'Integrative Approaches for Identifying Causal Gene-Cell Type Pairs of Complex Disease',
+    funder: 'NIH / National Institute of General Medical Sciences',
+    number: 'R35GM138113',
+    url: 'https://reporter.nih.gov/project-details/10901949',
+  },
+];
+---
+
+<Base
+  title="Research"
+  description="How the Huang Lab reads disease risk from the genome, traces variants to their consequences, chooses drug targets, and puts AI agents to work on rigorous science."
+>
+  <header class="page-head wrap">
+    <span class="eyebrow">Research</span>
+    <h1>Give us your genome, and we will accurately predict your disease risks and drug targets.</h1>
+    <p class="lede">We focus on age-related diseases, cancer and neurodegeneration above all.</p>
+    <nav class="jump" aria-label="Research themes">
+      {themes.map((theme) => <a href={`#${theme.id}`}>{theme.data.short}</a>)}
+    </nav>
+  </header>
+
+  {
+    themes.map((theme, index) => (
+      <section class="section theme" id={theme.id}>
+        <div class="wrap columns">
+          <div class="statement">
+            <span class="eyebrow">
+              <b>{String(index + 1).padStart(2, '0')}</b> · {theme.data.short}
+            </span>
+            <h2>{theme.data.title}</h2>
+            <p class="lede">{theme.data.summary}</p>
+          </div>
+          <div>
+            <h3 class="list-label">Representative work</h3>
+            <ul class="pubs">
+              {theme.papers.map((paper) => <PubItem publication={paper} labNames={labNames} />)}
+            </ul>
+          </div>
+        </div>
+      </section>
+    ))
+  }
+
+  <section class="section">
+    <div class="wrap columns">
+      <div class="statement">
+        <span class="eyebrow">Support</span>
+        <h2>Who makes this possible</h2>
+        <p>
+          We dedicate our work to study participants, patients, and their families. It is funded by
+          the National Institutes of Health and the American Cancer Society.
+        </p>
+      </div>
+      <div>
+        <h3 class="list-label">Grants</h3>
+        <ul class="grants">
+          {
+            grants.map((grant) => (
+              <li>
+                <p class="grant-title">{grant.url ? <a href={grant.url}>{grant.title}</a> : grant.title}</p>
+                <p class="muted">
+                  {grant.funder} · {grant.number}
+                </p>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .page-head h1 {
+    max-width: 24ch;
+  }
+
+  .jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 2.25rem;
+  }
+
+  .jump a {
+    padding: 0.4em 0.95em;
+    border: 1px solid var(--line-strong);
+    border-radius: 999px;
+    font-size: 0.9rem;
+    text-decoration: none;
+    color: var(--ink-2);
+  }
+
+  .jump a:hover {
+    border-color: var(--accent);
+    color: var(--accent-text);
+  }
+
+  .theme {
+    scroll-margin-top: 4.5rem;
+  }
+
+  .columns {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: clamp(2rem, 6vw, 5rem);
+    align-items: start;
+  }
+
+  .statement .lede {
+    margin: 1.3rem 0 0;
+    font-size: clamp(1.15rem, 1.7vw, 1.3rem);
+  }
+
+  .statement p:not(.lede) {
+    color: var(--ink-2);
+  }
+
+  .list-label {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    margin-bottom: 0.9rem;
+  }
+
+  .grants {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .grants li {
+    padding: 1.05rem 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .grants p {
+    margin: 0;
+  }
+
+  .grant-title {
+    font-family: var(--font-serif);
+    font-size: 1.18rem;
+    line-height: 1.3;
+  }
+
+  .grants .muted {
+    margin-top: 0.3rem;
+    font-size: 0.9rem;
+  }
+
+  @media (max-width: 56rem) {
+    .columns {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>

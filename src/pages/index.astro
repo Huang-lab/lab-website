@@ -1,0 +1,277 @@
+---
+import { Image } from 'astro:assets';
+import { inFileOrder } from '../lib/content';
+import Base from '../layouts/Base.astro';
+import PubItem from '../components/PubItem.astro';
+import PressItem from '../components/PressItem.astro';
+import GenomeStory from '../components/GenomeStory.astro';
+import labPhoto from '../assets/lab/lab-2025.jpg';
+import { headlines, pressStories } from '../lib/press';
+import { labMemberNames, mostCited, selected } from '../lib/publications';
+import { href, site } from '../site.config';
+
+const themes = await inFileOrder('research');
+// The two tools with the most use, the three papers cited most, and the newest story on each of three papers or topics.
+const tools = (await inFileOrder('software')).slice(0, 2);
+const landmarks = mostCited.slice(0, 3);
+const stories = headlines(await pressStories(), 3);
+const labNames = await labMemberNames();
+
+const organization = {
+  '@context': 'https://schema.org',
+  '@type': 'ResearchOrganization',
+  name: site.title,
+  url: Astro.site,
+  parentOrganization: { '@type': 'CollegeOrUniversity', name: site.institution },
+  sameAs: [site.links.github, site.links.scholar, site.links.jrnlclub],
+};
+---
+
+<Base>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(organization)} />
+
+  <section class="hero wrap">
+    <div class="pitch">
+      <div>
+        <span class="eyebrow">{site.institution} · {site.city}</span>
+        <h1>We find the genes that drive disease.</h1>
+      </div>
+      <div>
+        <p class="lede">
+          Then we build ways to detect, treat, and prevent it, so that everyone can enjoy a healthy
+          life to the age of 100.
+        </p>
+        <p class="actions">
+          <a class="button" href={href('/research/')}>See our research</a>
+          <a class="button ghost" href={href('/join/')}>Join the lab</a>
+        </p>
+      </div>
+    </div>
+    <div class="figure">
+      <GenomeStory />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow"><b>01</b> · Research</span>
+          <h2>Four questions we work on</h2>
+        </div>
+        <a class="more" href={href('/research/')}>All research</a>
+      </div>
+      <ol class="themes">
+        {
+          themes.map((theme, index) => (
+            <li>
+              <a href={href(`/research/#${theme.id}`)}>
+                <span class="number">{String(index + 1).padStart(2, '0')}</span>
+                <h3>{theme.data.title}</h3>
+                <p>{theme.data.short}</p>
+              </a>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow"><b>02</b> · Software</span>
+          <h2>Open tools anyone can run</h2>
+        </div>
+        <a class="more" href={href('/software/')}>All software</a>
+      </div>
+      <div class="grid two">
+        {
+          tools.map(({ data: tool }) => (
+            <article class="card">
+              <p class="kind">
+                <span class="tag">{tool.group}</span>
+                {tool.language && <span class="tag">{tool.language}</span>}
+              </p>
+              <h3>{tool.name}</h3>
+              <p>{/[.?!]$/.test(tool.tagline) ? tool.tagline : `${tool.tagline}.`}</p>
+              <p class="foot">
+                {tool.web && <a href={tool.web}>Open the app</a>}
+                {tool.code && <a href={tool.code}>Code</a>}
+                {tool.data && <a href={tool.data}>Data</a>}
+              </p>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow"><b>03</b> · Publications</span>
+          <h2>Papers others build on</h2>
+          <p>The most cited papers led by the lab. Counts from OpenAlex.</p>
+        </div>
+        <a class="more" href={href('/publications/')}>All {selected.length} selected publications</a>
+      </div>
+      <ul class="pubs">
+        {landmarks.map((publication) => <PubItem publication={publication} labNames={labNames} citations />)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow"><b>04</b> · Press</span>
+          <h2>In the news</h2>
+        </div>
+        <a class="more" href={href('/press/')}>All press</a>
+      </div>
+      <ul class="pubs">
+        {stories.map((story) => <PressItem story={story} />)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap join">
+      <Image
+        src={labPhoto}
+        alt="Four snapshots of lab outings: two autumn hikes above the Hudson River, a day at a stadium, and a picnic in the park."
+        widths={[640, 960, 1280]}
+        sizes="(max-width: 56rem) 100vw, 36rem"
+        loading="lazy"
+      />
+      <div>
+        <span class="eyebrow"><b>05</b> · Join</span>
+        <h2>Come work with us</h2>
+        <p class="lede">We welcome scientists at every level, from any background.</p>
+        <p class="actions">
+          <a class="button" href={href('/join/')}>Open positions</a>
+          <a class="button ghost" href={href('/team/')}>Meet the team</a>
+        </p>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .hero {
+    padding-block: clamp(2.5rem, 5vw, 4rem) clamp(2rem, 4vw, 3rem);
+  }
+
+  .pitch {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    align-items: end;
+    gap: 1.5rem clamp(2rem, 6vw, 5rem);
+  }
+
+  .pitch h1 {
+    max-width: 13ch;
+  }
+
+  .pitch .lede {
+    margin: 0;
+  }
+
+  .hero .figure {
+    margin-top: clamp(2rem, 4vw, 3rem);
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin: 1.6rem 0 0;
+  }
+
+  .themes {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15.5rem), 1fr));
+    border-top: 1px solid var(--line-strong);
+  }
+
+  .themes a {
+    display: block;
+    height: 100%;
+    padding: 1.6rem 1.5rem 1.8rem 0;
+    text-decoration: none;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .themes li + li a {
+    padding-left: 1.5rem;
+    border-left: 1px solid var(--line);
+  }
+
+  .themes .number {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--accent-text);
+    margin-bottom: 1.6rem;
+  }
+
+  .themes h3 {
+    margin-bottom: 0.7rem;
+    transition: color 0.15s;
+  }
+
+  .themes p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: var(--ink-2);
+  }
+
+  .themes a:hover {
+    color: inherit;
+  }
+
+  .themes a:hover h3 {
+    color: var(--accent-text);
+  }
+
+  .kind {
+    display: flex;
+    gap: 0.4rem;
+    margin-bottom: 1rem;
+  }
+
+  .join {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(2rem, 6vw, 5rem);
+  }
+
+  .join img {
+    border-radius: var(--radius);
+    border: 1px solid var(--line);
+  }
+
+  .join .lede {
+    margin-top: 1.2rem;
+  }
+
+  @media (max-width: 56rem) {
+    .pitch,
+    .join {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .themes li + li a {
+      padding-left: 0;
+      border-left: 0;
+    }
+  }
+</style>

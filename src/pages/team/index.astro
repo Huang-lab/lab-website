@@ -1,0 +1,327 @@
+---
+import { Image } from 'astro:assets';
+import { inFileOrder } from '../../lib/content';
+import Base from '../../layouts/Base.astro';
+import labPhoto from '../../assets/lab/lab-2025.jpg';
+import { href } from '../../site.config';
+
+const team = await inFileOrder('team');
+const pi = team.find((person) => person.data.pi);
+const members = team.filter((person) => !person.data.pi);
+
+/** "Yi-Wen Hsiao, Ph.D." -> "YH" */
+const initials = (name: string) => {
+  const words = name.split(',')[0].trim().split(/\s+/);
+  return (words[0][0] + words[words.length - 1][0]).toUpperCase();
+};
+const alumni = await inFileOrder('alumni');
+---
+
+<Base
+  title="Team"
+  description="The people of the Huang Lab at the Icahn School of Medicine at Mount Sinai: scientists, students, and alumni."
+>
+  <header class="page-head wrap">
+    <span class="eyebrow">Team</span>
+    <h1>The people doing the work</h1>
+    <p class="lede">We believe in integrity, curiosity, persistence, teamwork, and optimism for progress.</p>
+  </header>
+
+  {
+    pi && (
+      <section class="section">
+        <div class="wrap pi">
+          {pi.data.photo && (
+            <Image src={pi.data.photo} alt={`Portrait of ${pi.data.name}`} width={520} height={520} loading="eager" />
+          )}
+          <div>
+            <span class="eyebrow">
+              {pi.data.aka && <b>{pi.data.aka}</b>}
+              {pi.data.aka && ' · aka '}
+              {pi.data.role}
+            </span>
+            <h2>{pi.data.name}</h2>
+            <p class="bio">{pi.data.bio}</p>
+            {pi.data.more && (
+              <details class="rest">
+                <summary>More</summary>
+                <p class="bio">{pi.data.more}</p>
+              </details>
+            )}
+            <p class="links">
+              {pi.data.links.map((link) => <a href={link.url}>{link.label}</a>)}
+            </p>
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Lab members</h2>
+      </div>
+      <div class="members">
+        {
+          members.map(({ data: person }) => (
+            <article class="member">
+              {person.photo ? (
+                <Image src={person.photo} alt={`Portrait of ${person.name}`} width={200} height={200} loading="lazy" />
+              ) : (
+                <span class="initials" aria-hidden="true">{initials(person.name)}</span>
+              )}
+              <div>
+                <h3>{person.name}</h3>
+                <p class="role">
+                  {person.aka && <b>{person.aka}</b>}
+                  {person.aka && ' · aka '}
+                  {person.role}
+                </p>
+                <p class="bio">{person.bio}</p>
+                {person.more && (
+                  <details class="rest">
+                    <summary>More</summary>
+                    <p class="bio">{person.more}</p>
+                  </details>
+                )}
+                {person.links.length > 0 && (
+                  <p class="links">
+                    {person.links.map((link) => <a href={link.url}>{link.label}</a>)}
+                  </p>
+                )}
+              </div>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap outings">
+      <Image
+        src={labPhoto}
+        alt="Four snapshots of lab outings: two autumn hikes above the Hudson River, a day at a stadium, and a picnic in the park."
+        widths={[640, 960, 1280, 1920]}
+        sizes="(max-width: 72rem) 100vw, 68rem"
+        loading="lazy"
+      />
+      <p class="muted">Outside the lab: hikes, ball games, and picnics.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>Alumni</h2>
+          <p>Lab members and collaborating trainees, and where they went next.</p>
+        </div>
+        <a class="more" href={href('/join/')}>Join the lab</a>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Name</th>
+              <th scope="col">Position in the lab</th>
+              <th scope="col">Years</th>
+              <th scope="col">Next step</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              alumni.map(({ data: person }) => (
+                <tr>
+                  <th scope="row">{person.url ? <a href={person.url}>{person.name}</a> : person.name}</th>
+                  <td>
+                    {person.position}, {person.where}
+                  </td>
+                  <td class="years">{person.years}</td>
+                  <td>{person.next}</td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  img {
+    border-radius: var(--radius);
+    background: var(--bg-sunken);
+  }
+
+  .pi {
+    display: grid;
+    grid-template-columns: minmax(0, 20rem) minmax(0, 1fr);
+    gap: clamp(1.75rem, 5vw, 4rem);
+    align-items: start;
+  }
+
+  .pi h2 {
+    margin-bottom: 1.2rem;
+  }
+
+  .bio {
+    color: var(--ink-2);
+  }
+
+  .rest summary {
+    display: inline-block;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--accent-text);
+    list-style: none;
+  }
+
+  .rest summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .rest summary::after {
+    content: ' +';
+  }
+
+  .rest[open] summary::after {
+    content: ' −';
+  }
+
+  .rest {
+    margin-top: 0.5rem;
+  }
+
+  .rest .bio {
+    margin-top: 0.6rem;
+  }
+
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.2rem;
+    margin: 1.2rem 0 0;
+    font-size: 0.95rem;
+  }
+
+  .members {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 30rem), 1fr));
+    gap: 2.5rem clamp(2rem, 5vw, 4rem);
+  }
+
+  .member {
+    display: grid;
+    grid-template-columns: 6.5rem minmax(0, 1fr);
+    gap: 1.4rem;
+    align-items: start;
+  }
+
+  .member img {
+    border-radius: 50%;
+    aspect-ratio: 1;
+    object-fit: cover;
+  }
+
+  .initials {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: var(--bg-sunken);
+    border: 1px solid var(--line);
+    font-family: var(--font-serif);
+    font-size: 1.7rem;
+    color: var(--ink-3);
+  }
+
+  .member h3 {
+    margin-bottom: 0.3rem;
+  }
+
+  .role {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    margin-bottom: 0.8rem;
+  }
+
+  .role b {
+    color: var(--accent-text);
+    font-weight: 500;
+  }
+
+  .member .bio {
+    font-size: 0.96rem;
+    margin: 0;
+  }
+
+  .outings p {
+    margin: 0.9rem 0 0;
+    font-size: 0.9rem;
+  }
+
+  .table-scroll {
+    overflow-x: auto;
+  }
+
+  table {
+    width: 100%;
+    min-width: 38rem;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+  }
+
+  th,
+  td {
+    text-align: left;
+    vertical-align: top;
+    padding: 0.8rem 1rem 0.8rem 0;
+    border-top: 1px solid var(--line);
+  }
+
+  thead th {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    border-top: 0;
+  }
+
+  tbody th {
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  td {
+    color: var(--ink-2);
+  }
+
+  .years {
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+
+  @media (max-width: 46rem) {
+    .pi {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .pi img {
+      max-width: 14rem;
+    }
+
+    .member {
+      grid-template-columns: 4.5rem minmax(0, 1fr);
+      gap: 1rem;
+    }
+  }
+</style>

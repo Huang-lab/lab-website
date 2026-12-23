@@ -1,0 +1,70 @@
+---
+import { inFileOrder } from '../../lib/content';
+import Base from '../../layouts/Base.astro';
+import { byDoi } from '../../lib/publications';
+import { site } from '../../site.config';
+
+const tools = (await inFileOrder('software')).map(({ id, data }) => ({
+  ...data,
+  papers: data.papers.map((doi) => byDoi(doi, `software.yaml (${id})`)),
+}));
+---
+
+<Base
+  title="Software"
+  description="Open-source genomics tools and data resources from the Huang Lab, including fastVEP and RastQC."
+>
+  <header class="page-head wrap">
+    <span class="eyebrow">Software</span>
+    <h1>Open tools anyone can run</h1>
+    <p class="lede">
+      The tools other people use most. The rest is on <a href={site.links.github}>our GitHub</a>.
+    </p>
+  </header>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="grid two">
+        {
+          tools.map((tool) => (
+            <article class="card" id={tool.id}>
+              <p class="kind">
+                <span class="tag">{tool.group}</span>
+                {tool.language && <span class="tag">{tool.language}</span>}
+              </p>
+              <h2>{tool.name}</h2>
+              <p>
+                <strong>{/[.?!]$/.test(tool.tagline) ? tool.tagline : `${tool.tagline}.`}</strong> {tool.description}
+              </p>
+              <p class="foot">
+                {tool.web && <a href={tool.web}>Open the app</a>}
+                {tool.code && <a href={tool.code}>Code</a>}
+                {tool.data && <a href={tool.data}>Data</a>}
+                {tool.papers.map((paper) => (
+                  <a href={paper.url}>Paper ({paper.venue} {paper.year})</a>
+                ))}
+              </p>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .kind {
+    display: flex;
+    gap: 0.4rem;
+    margin-bottom: 1rem;
+  }
+
+  .card {
+    scroll-margin-top: 5rem;
+  }
+
+  .card strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+</style>

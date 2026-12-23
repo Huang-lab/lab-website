@@ -1,0 +1,316 @@
+---
+// The middle of the hero figure: the genome as a ring, with a scan sweeping round it. See
+// src/lib/iris.mjs for what the shapes mean. It is drawn at build time and animated with CSS alone.
+//
+// The figure is split into layers so the animation stays cheap: the scan is a rotating
+// gradient the browser moves on the graphics card, the dense dot field never repaints, and
+// only the few moving marks sit in the layer that does.
+import { IRIS, TIMING, hitAt, iris } from '../lib/iris.mjs';
+
+interface Props {
+  /** Set when a parent already describes the figure to screen readers. */
+  decorative?: boolean;
+}
+const { decorative = false } = Astro.props;
+
+const { size, centre, chromosomes, findings, links, thresholdRadius, hubRadius } = iris();
+
+const PERIOD = TIMING.period;
+const START = TIMING.start;
+const hit = (angle: number) => `${hitAt(angle).toFixed(2)}s`;
+/** The figure draws itself clockwise; this is when a given angle appears. */
+const enter = (angle: number) => `${(0.5 + (angle / 360) * 1.2).toFixed(2)}s`;
+
+const dots = {
+  'stroke-dasharray': `0 ${IRIS.step}`,
+  'stroke-width': IRIS.dot,
+  'stroke-linecap': 'round' as const,
+  fill: 'none',
+};
+const box = `0 0 ${size} ${size}`;
+const hub = `${((hubRadius / centre) * 100).toFixed(2)}%`;
+const rim = `${(((IRIS.ring - IRIS.ringStroke / 2) / centre) * 100).toFixed(2)}%`;
+---
+
+<div
+  class="iris"
+  role={decorative ? undefined : 'img'}
+  aria-hidden={decorative ? 'true' : undefined}
+  aria-label={decorative
+    ? undefined
+    : 'A ring of the 24 human chromosomes. Inside it, columns of dots show a scan of the whole genome; a few tall columns, in orange, mark the genes that stand out, and lines join genes that work together.'}
+  style={`--period:${PERIOD}s; --start:${START}s; --hub:${hub}; --rim:${rim}`}
+>
+  <div class="scan"></div>
+
+  <svg class="still" viewBox={box} aria-hidden="true">
+    {
+      chromosomes.map((chromosome, index) => (
+        <g class:list={['chromosome', index % 2 ? 'odd' : 'even']} style={`--i:${index}`}>
+          <path class="band" d={chromosome.arc} pathLength="1" />
+          <path class="dots" d={chromosome.dots} {...dots} />
+        </g>
+      ))
+    }
+    <circle class="threshold" cx={centre} cy={centre} r={thresholdRadius} />
+    <circle class="hub" cx={centre} cy={centre} r={hubRadius} />
+    {links.map((link, index) => <path class="link" d={link.path} pathLength="1" style={`--i:${index}`} />)}
+    {findings.map((finding) => finding.linked && <path class="leader" d={finding.leader} />)}
+  </svg>
+
+  <svg class="live" viewBox={box} aria-hidden="true">
+    {links.map((link) => <path class="pulse" d={link.path} pathLength="1" style={`--hit:${hit(link.angle)}`} />)}
+    {
+      findings.map((finding) => (
+        <g class="finding" style={`--hit:${hit(finding.angle)}; --enter:${enter(finding.angle)}`}>
+          <path class="dots" d={finding.dots} {...dots} />
+          {finding.linked && <circle class="node" cx={finding.node[0]} cy={finding.node[1]} r="2.2" />}
+          <circle class="halo" cx={finding.tip[0]} cy={finding.tip[1]} r="4.2" />
+          <circle class="tip" cx={finding.tip[0]} cy={finding.tip[1]} r="4.2" />
+        </g>
+      ))
+    }
+  </svg>
+</div>
+
+<style>
+  .iris {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1;
+    overflow: hidden; /* the turning scan is a square; keep its corners from widening the page */
+  }
+
+  svg,
+  .scan {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .live {
+    will-change: transform; /* its own layer, so its motion never repaints the dot field */
+  }
+
+  /* --- the scan: a soft wedge of light with a bright leading edge --- */
+
+  .scan {
+    --glow: color-mix(in srgb, var(--accent) 24%, transparent);
+    --edge: color-mix(in srgb, var(--accent) 70%, transparent);
+    border-radius: 50%;
+    background: conic-gradient(from 0deg, transparent 0deg 285deg, var(--glow) 359.6deg, var(--edge) 359.6deg 360deg);
+    -webkit-mask-image: radial-gradient(circle closest-side, transparent var(--hub), #000 calc(var(--hub) + 0.4%) var(--rim), transparent calc(var(--rim) + 0.4%));
+    mask-image: radial-gradient(circle closest-side, transparent var(--hub), #000 calc(var(--hub) + 0.4%) var(--rim), transparent calc(var(--rim) + 0.4%));
+    opacity: 0;
+    will-change: transform;
+    animation:
+      scan-in 1.2s var(--start) forwards,
+      turn var(--period) linear var(--start) infinite;
+  }
+
+  /* --- the still layer --- */
+
+  .band {
+    fill: none;
+    stroke-width: 5;
+    stroke-dasharray: 1;
+    animation: draw 0.6s cubic-bezier(0.3, 0.7, 0.2, 1) calc(var(--i) * 45ms) backwards;
+  }
+
+  .even .band {
+    stroke: var(--ink);
+  }
+
+  .odd .band {
+    stroke: var(--ink-3);
+  }
+
+  .chromosome .dots {
+    stroke: var(--ink-3);
+    transform-origin: 50% 50%;
+    animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) calc(0.25s + var(--i) * 45ms) backwards;
+  }
+
+  .odd .dots {
+    opacity: 0.55;
+  }
+
+  .threshold,
+  .hub,
+  .leader {
+    fill: none;
+    animation: fade 1s 1s backwards;
+  }
+
+  .threshold {
+    stroke: var(--ink-3);
+    stroke-dasharray: 2 5;
+    opacity: 0.55;
+  }
+
+  .hub {
+    stroke: var(--line-strong);
+  }
+
+  .leader {
+    stroke: var(--accent);
+    opacity: 0.4;
+    animation-delay: 1.5s;
+  }
+
+  .link {
+    fill: none;
+    stroke: var(--ink-3);
+    opacity: 0.45;
+    stroke-dasharray: 1;
+    animation: draw 1.1s ease-in-out calc(1.2s + var(--i) * 80ms) backwards;
+  }
+
+  /* --- the live layer: what the scan sets off --- */
+
+  .finding .dots {
+    stroke: var(--accent);
+    opacity: 0.85;
+    animation:
+      fade 0.5s var(--enter) backwards,
+      glow var(--period) var(--hit) infinite;
+  }
+
+  .tip,
+  .halo,
+  .node {
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+
+  .tip {
+    fill: var(--accent);
+    animation:
+      pop 0.5s cubic-bezier(0.3, 1.6, 0.5, 1) var(--enter) backwards,
+      flash var(--period) var(--hit) infinite;
+  }
+
+  .node {
+    fill: var(--bg);
+    stroke: var(--accent);
+    stroke-width: 1.2;
+    animation: pop 0.5s cubic-bezier(0.3, 1.6, 0.5, 1) calc(var(--enter) + 0.9s) backwards;
+  }
+
+  .halo {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 1.5;
+    vector-effect: non-scaling-stroke;
+    opacity: 0;
+    animation: ping var(--period) var(--hit) infinite;
+  }
+
+  .pulse {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 2.4;
+    stroke-linecap: round;
+    stroke-dasharray: 0.08 2;
+    opacity: 0;
+    animation: travel var(--period) var(--hit) infinite;
+  }
+
+  @keyframes turn {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  @keyframes scan-in {
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes draw {
+    from {
+      stroke-dashoffset: 1;
+    }
+  }
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: scale(0.93);
+    }
+  }
+
+  @keyframes fade {
+    from {
+      opacity: 0;
+    }
+  }
+
+  @keyframes pop {
+    from {
+      transform: scale(0);
+    }
+  }
+
+  /* The moments after the scan passes a finding. */
+  @keyframes glow {
+    0% {
+      opacity: 1;
+    }
+    25%,
+    100% {
+      opacity: 0.85;
+    }
+  }
+
+  @keyframes flash {
+    0% {
+      transform: scale(1.8);
+    }
+    10%,
+    100% {
+      transform: scale(1);
+    }
+  }
+
+  @keyframes ping {
+    0% {
+      opacity: 0.8;
+      transform: scale(1);
+    }
+    14%,
+    100% {
+      opacity: 0;
+      transform: scale(6);
+    }
+  }
+
+  @keyframes travel {
+    0% {
+      opacity: 1;
+      stroke-dashoffset: 0.08;
+    }
+    11% {
+      opacity: 1;
+      stroke-dashoffset: -1;
+    }
+    11.5%,
+    100% {
+      opacity: 0;
+      stroke-dashoffset: -1;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .iris *,
+    .scan {
+      animation: none !important;
+    }
+
+    .finding .dots {
+      opacity: 1;
+    }
+  }
+</style>

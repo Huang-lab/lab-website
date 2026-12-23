@@ -1,0 +1,138 @@
+---
+import Mark from './Mark.astro';
+import { href, site } from '../site.config';
+
+const current = Astro.url.pathname;
+const isCurrent = (path: string) => current.startsWith(href(path));
+---
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href={href('/')}>
+      <Mark />
+      <span class="name">{site.name}</span>
+      <span class="subtitle">{site.subtitle}</span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        {
+          site.nav.map((item) => (
+            <li>
+              <a href={href(item.path)} aria-current={isCurrent(item.path) ? 'page' : undefined}>
+                {item.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter: saturate(1.4) blur(12px);
+    -webkit-backdrop-filter: saturate(1.4) blur(12px);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.25rem 2rem;
+    flex-wrap: wrap;
+    min-height: 4rem;
+  }
+
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding-block: 0.9rem;
+    text-decoration: none;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+
+  .name {
+    font-family: var(--font-serif);
+    font-size: 1.3rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  .subtitle {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    padding-left: 0.7rem;
+    border-left: 1px solid var(--line-strong);
+  }
+
+  ul {
+    display: flex;
+    gap: clamp(0.9rem, 2.2vw, 1.75rem);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  nav a {
+    display: block;
+    padding-block: 0.9rem;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--ink-2);
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -1px;
+  }
+
+  nav a:hover {
+    color: var(--ink);
+  }
+
+  nav a[aria-current='page'] {
+    color: var(--ink);
+    border-bottom-color: var(--accent);
+  }
+
+  /* On narrow screens the links move to their own row and scroll sideways. */
+  @media (max-width: 46rem) {
+    .bar {
+      min-height: 0;
+    }
+
+    .brand {
+      padding-block: 0.8rem 0.2rem;
+    }
+
+    nav {
+      width: calc(100% + 2 * var(--gutter));
+      margin-inline: calc(-1 * var(--gutter));
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    nav::-webkit-scrollbar {
+      display: none;
+    }
+
+    ul {
+      padding-inline: var(--gutter);
+      gap: 1.4rem;
+      width: max-content;
+    }
+
+    nav a {
+      padding-block: 0.6rem 0.7rem;
+    }
+  }
+</style>

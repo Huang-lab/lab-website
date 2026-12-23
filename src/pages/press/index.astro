@@ -1,0 +1,42 @@
+---
+import Base from '../../layouts/Base.astro';
+import PressItem from '../../components/PressItem.astro';
+import { pressStories } from '../../lib/press';
+import { site } from '../../site.config';
+
+const stories = await pressStories();
+const years = [...new Set(stories.map((story) => story.year))];
+---
+
+<Base title="Press" description="News coverage of research from the Huang Lab at the Icahn School of Medicine at Mount Sinai.">
+  <header class="page-head wrap">
+    <span class="eyebrow">Press</span>
+    <h1>In the news</h1>
+    <p class="lede">
+      For interviews, write to <a href={`mailto:${site.email}`}>{site.email}</a>.
+    </p>
+  </header>
+
+  <div class="wrap stories">
+    {
+      years.map((year) => (
+        <section>
+          <h2 class="year-heading">{year}</h2>
+          <ul class="pubs">
+            {stories.filter((story) => story.year === year).map((story) => <PressItem story={story} />)}
+          </ul>
+        </section>
+      ))
+    }
+  </div>
+</Base>
+
+<style>
+  .stories {
+    padding-bottom: clamp(3.5rem, 8vw, 6.5rem);
+  }
+
+  .stories section:first-child .year-heading {
+    margin-top: 0;
+  }
+</style>

@@ -1,0 +1,54 @@
+# Software and data resources shown on the site, strongest first.
+# Keep this list short: a tool belongs here when other people use it, or when it carries a
+# flagship paper. Everything else lives on GitHub. The first two also appear on the home page.
+#
+#   group        one of: Genomics tools, AI agents, Web apps, Data resources
+#   tagline      one line; shown in bold, and alone on the home page
+#   description  one more sentence
+#   code, web, data   links (each optional)
+#   papers       DOIs; each must be in the publication list
+
+- id: fastvep
+  name: fastVEP
+  group: Genomics tools
+  language: Rust
+  tagline: Variant effect prediction, more than 100× faster
+  description: >-
+    Annotates a whole genome in under 90 seconds on a laptop, with benchmarked ACMG/AMP variant
+    classification built in.
+  code: https://github.com/Huang-lab/fastVEP
+  web: https://fastvep.org/
+  papers: [10.64898/2026.04.14.718452, 10.64898/2026.11.16.26368228]
+
+- id: rastqc
+  name: RastQC
+  group: Genomics tools
+  language: Rust
+  tagline: Sequencing quality control in one fast binary
+  description: >-
+    FastQC, MultiQC, and long-read QC in one tool.
+  code: https://github.com/Huang-lab/RastQC
+  papers: [10.64898/2026.03.31.715630]
+
+- id: pancanatlas-germline-2026
+  name: PanCanAtlas Germline 2026
+  group: Data resources
+  language: Python
+  tagline: Pathogenic germline variants in 10,389 cancers, reclassified
+  description: >-
+    The 2018 TCGA germline calls re-run with current ACMG/AMP rules, ClinVar, and gnomAD v4.1:
+    2,598 alleles and all of the code.
+  code: https://github.com/Huang-lab/PanCanAtlasGermline2026
+  data: https://doi.org/10.5281/zenodo.24972888
+  papers: [10.5281/zenodo.24972887]
+
+- id: agent-replication
+  name: AgentReplication
+  group: AI agents
+  language: Jupyter
+  tagline: Re-testing published drug targets with an AI agent
+  description: >-
+    Prompts, 31 analysis notebooks, and expert scoring from our agent-driven validation of
+    published oncology targets.
+  code: https://github.com/Huang-lab/AgentReplication
+  papers: [10.64898/2026.04.29.721634]
