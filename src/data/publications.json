@@ -82,7 +82,7 @@
    "doi": "10.1002/alz.71558",
    "title": "Allele specific expression in Alzheimer's disease",
    "year": 2026,
-   "date": "2026-06-01",
+   "date": "2026-06-11",
    "type": "article",
    "venue": "Alzheimer's & Dementia",
    "url": "https://doi.org/10.1002/alz.71558",
@@ -597,7 +597,7 @@
    "year": 2025,
    "date": "2025-09-19",
    "type": "conference-paper",
-   "venue": "Lecture notes in computer science",
+   "venue": "Lecture Notes in Computer Science",
    "url": "https://doi.org/10.1007/978-3-032-05870-6_11",
    "authors": [
     {
@@ -749,7 +749,7 @@
    "authorsTruncated": false,
    "position": "middle",
    "corresponding": false,
-   "citations": 17,
+   "citations": 18,
    "freeCopy": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12321300/pdf/nihms-2098074.pdf"
   },
   {
@@ -818,7 +818,7 @@
    "authorsTruncated": false,
    "position": "middle",
    "corresponding": false,
-   "citations": 262
+   "citations": 265
   },
   {
    "id": "W4409412615",
@@ -1733,7 +1733,7 @@
      "name": "Anab Kemal"
     },
     {
-     "name": "Rory Johnson"
+     "name": "Samantha Caesar-Johnson"
     },
     {
      "name": "Jean Claude Zenklusen"
@@ -1977,7 +1977,7 @@
      "name": "Ina Felau"
     },
     {
-     "name": "Rory Johnson"
+     "name": "Samantha Caesar-Johnson"
     },
     {
      "name": "John A. Demchok"
@@ -2500,7 +2500,7 @@
    "doi": "10.1142/9789811232701_0017",
    "title": "AeQTL: eQTL analysis using region-based aggregation of rare genomic variants",
    "year": 2020,
-   "date": "2020-11-01",
+   "date": "2020-11-24",
    "type": "conference-paper",
    "venue": "Pacific Symposium on Biocomputing (PSB)",
    "url": "https://doi.org/10.1142/9789811232701_0017",
@@ -3155,7 +3155,7 @@
      "name": "Michael K. A. Mensah"
     },
     {
-     "name": "Rory Johnson"
+     "name": "Samantha Caesar-Johnson"
     },
     {
      "name": "Roy W Tarnuzzer"
@@ -3236,7 +3236,7 @@
    "authorsTruncated": true,
    "position": null,
    "corresponding": false,
-   "citations": 3339,
+   "citations": 3343,
    "authorsText": "ICGC/TCGA Pan-Cancer Analysis of Whole Genomes Consortium"
   },
   {
@@ -4040,7 +4040,7 @@
    "authorsTruncated": true,
    "position": "first",
    "corresponding": false,
-   "citations": 871,
+   "citations": 874,
    "code": "https://github.com/ding-lab/PanCanAtlasGermline",
    "links": [
     {
@@ -4666,7 +4666,7 @@
      "name": "Ingrid B. Borecki"
     },
     {
-     "name": "John Kauwe"
+     "name": "John S. K. Kauwe"
     },
     {
      "name": "Carlos Cruchaga"
@@ -5212,7 +5212,7 @@
    "authorsTruncated": false,
    "position": "middle",
    "corresponding": false,
-   "citations": 1757,
+   "citations": 1759,
    "freeCopy": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5102256/pdf/nihms778057.pdf"
   },
   {
