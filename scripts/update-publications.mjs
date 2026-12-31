@@ -10,7 +10,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { parse } from 'yaml';
-import { bareDoi, buildPublications } from './lib/pubs-core.mjs';
+import { bareDoi, buildPublications, refuseShrink } from './lib/pubs-core.mjs';
 
 const root = new URL('../', import.meta.url);
 const OUT = new URL('src/data/publications.json', root);
@@ -18,11 +18,15 @@ const OVERRIDES = new URL('src/data/publication-overrides.yaml', root);
 const API = 'https://api.openalex.org';
 const FIELDS = [
   'id', 'doi', 'title', 'publication_year', 'publication_date', 'type',
-  'primary_location', 'authorships', 'open_access', 'cited_by_count',
+  'primary_location', 'authorships', 'open_access', 'cited_by_count', 'is_retracted',
 ].join(',');
 
 const checkOnly = process.argv.includes('--check');
+const allowShrink = process.argv.includes('--allow-shrink');
 const apiKey = process.env.OPENALEX_API_KEY; // optional; raises the anonymous shared rate limit
+
+// `--allow-shrink` is for a deliberate cut, such as a new `exclude:` entry. The rule itself
+// is `refuseShrink` in lib/pubs-core.mjs, where the tests can reach it.
 
 async function getJson(path, params = {}) {
   const url = new URL(path, API);
@@ -70,16 +74,35 @@ for (const entry of overrides.include ?? []) {
   else console.warn(`  not in OpenAlex yet: ${doi}`);
 }
 
-const { publications, held, missing } = buildPublications(works, self, overrides);
+const { publications, held, missing, nearDuplicates } = buildPublications(works, self, overrides);
 const next = `${JSON.stringify({ publications, held }, null, 1)}\n`;
 const previous = await readFile(OUT, 'utf8').catch(() => '');
 
-const before = new Set((previous ? JSON.parse(previous).publications : []).map((p) => p.id));
+const previousPublications = previous ? JSON.parse(previous).publications : [];
+const before = new Set(previousPublications.map((p) => p.id));
 const added = publications.filter((p) => !before.has(p.id));
+const dropped = previousPublications.filter((p) => !publications.some((q) => q.id === p.id));
 console.log(`${publications.length} shown, ${held.length} held back, ${added.length} new`);
 for (const p of added.slice(0, 20)) console.log(`  + ${p.year} ${p.title}`);
-for (const h of held) console.log(`  held: ${h.year} ${h.title} (${h.doi ?? h.id})`);
+for (const p of dropped) console.log(`  - ${p.year} ${p.title}`);
+for (const h of held) console.log(`  held (${h.reason}): ${h.year} ${h.title} (${h.doi ?? h.id})`);
 for (const doi of missing) console.warn(`  include entry not found: ${doi}`);
+for (const pair of nearDuplicates ?? []) {
+  console.warn(`  possible preprint of a published paper: ${pair.preprint} vs ${pair.published} (${pair.title})`);
+}
+
+// Refuse a collapse before anything is written, so a bad refresh cannot be committed.
+const collapse = refuseShrink(previousPublications.length, publications.length, { allowShrink });
+if (collapse) {
+  console.error(
+    `publications.json would fall from ${collapse.previousCount} to ${collapse.nextCount} ` +
+      `(below the floor of ${collapse.floor}); nothing was written.\n` +
+      `${held.length} works are held back: ${[...new Set(held.map((h) => h.reason))].join(', ')}.\n` +
+      'Check the OpenAlex author id and the affiliations in src/data/publication-overrides.yaml, ' +
+      'then rerun with --allow-shrink if the shorter list is right.',
+  );
+  process.exit(1);
+}
 
 if (next === previous) {
   console.log('publications.json is already up to date');

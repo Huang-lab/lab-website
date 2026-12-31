@@ -48,18 +48,52 @@ export function findSelf(work, self) {
   return authorships.find((a) => names.has(normalize(a.author?.display_name))) ?? null;
 }
 
+/** Bare ROR id ("00by1q217") from a ROR URL, lowercased, or null. */
+export function bareRor(value) {
+  if (!value) return null;
+  return String(value).trim().toLowerCase().replace(/^https?:\/\/ror\.org\//, '') || null;
+}
+
+/** True when `phrase` appears in `affiliation` as a whole run of words.
+ *
+ *  Both arguments are already normalized, so each is a space separated list of words and a
+ *  word-run test is enough. A plain substring test is not: "washington university" is a
+ *  substring of "george washington university", and "mount sinai" of "mount sinai hospital
+ *  toronto", so short patterns let another institution through. Configure whole institution
+ *  names in `self.affiliations` and this test keeps them apart. */
+export function matchesAffiliationPhrase(affiliation, phrase) {
+  if (!phrase) return false;
+  const words = affiliation.split(' ');
+  const needle = phrase.split(' ');
+  for (let start = 0; start + needle.length <= words.length; start++) {
+    if (needle.every((word, offset) => words[start + offset] === word)) return true;
+  }
+  return false;
+}
+
 /** True when the PI's affiliation on this work matches one of the known institutions.
- *  This is what keeps papers by other people who share the PI's name off the site. */
+ *  This is what keeps papers by other people who share the PI's name off the site.
+ *
+ *  A ROR id is checked first, because it identifies an institution exactly. The configured
+ *  names are only consulted when OpenAlex attached no ROR to the PI's authorship. */
 export function passesAffiliationGate(work, self) {
   const mine = findSelf(work, self);
   if (!mine) return false;
+
+  const institutions = mine.institutions ?? [];
+  const knownRors = new Set((self.institutionRors ?? []).map(bareRor).filter(Boolean));
+  if (knownRors.size > 0) {
+    const rors = institutions.map((i) => bareRor(i.ror)).filter(Boolean);
+    if (rors.length > 0) return rors.some((ror) => knownRors.has(ror));
+  }
+
   const affiliations = [
-    ...(mine.institutions ?? []).map((i) => i.display_name),
+    ...institutions.map((i) => i.display_name),
     ...(mine.raw_affiliation_strings ?? []),
   ].map(normalize);
   return self.affiliations.some((pattern) => {
     const needle = normalize(pattern);
-    return affiliations.some((affiliation) => affiliation.includes(needle));
+    return affiliations.some((affiliation) => matchesAffiliationPhrase(affiliation, needle));
   });
 }
 
@@ -81,6 +115,19 @@ const GROUP_NAME = /\b(consortium|consortia|network|project|initiative|investiga
 /** True for a consortium or other group name rather than a person. */
 export function isGroupAuthor(name) {
   return GROUP_NAME.test(name ?? '');
+}
+
+/** A link the site may publish. OpenAlex carries publisher supplied URLs, so only the two
+ *  schemes a reader can follow are accepted; anything else (javascript:, data:) is dropped. */
+export function safeUrl(value) {
+  if (!value) return null;
+  let parsed;
+  try {
+    parsed = new URL(String(value));
+  } catch {
+    return null;
+  }
+  return parsed.protocol === 'https:' || parsed.protocol === 'http:' ? String(value) : null;
 }
 
 /** Convert one OpenAlex work into the compact record stored in publications.json. */
@@ -120,7 +167,7 @@ export function toPublication(work, self, extra = {}) {
     date: work.publication_date,
     type,
     venue: extra.venue ?? cleanVenue(source),
-    url: doi ? `https://doi.org/${doi}` : (work.primary_location?.landing_page_url ?? null),
+    url: doi ? `https://doi.org/${doi}` : safeUrl(work.primary_location?.landing_page_url),
     authors,
     authorsTruncated,
     position,
@@ -132,8 +179,9 @@ export function toPublication(work, self, extra = {}) {
   // the open version lives in a repository such as PubMed Central). For open journals and
   // preprints the main link is already free, and publisher PDF links go stale.
   const openAccess = work.open_access ?? {};
-  if (openAccess.oa_status === 'green' && type !== 'preprint' && openAccess.oa_url && openAccess.oa_url !== publication.url) {
-    publication.freeCopy = openAccess.oa_url;
+  const oaUrl = safeUrl(openAccess.oa_url);
+  if (openAccess.oa_status === 'green' && type !== 'preprint' && oaUrl && oaUrl !== publication.url) {
+    publication.freeCopy = oaUrl;
   }
   for (const key of ['code', 'links', 'coFirst', 'coCorresponding', 'authorsText']) {
     if (extra[key] !== undefined) publication[key] = extra[key];
@@ -219,6 +267,12 @@ export function buildPublications(works, self, overrides = {}) {
     const forced = include.get(doi);
 
     if (exclude.has(doi) || exclude.has(id)) continue;
+    // A retraction is never shown, and never silently: an `include:` entry does not override
+    // it, so a paper that is withdrawn after it was pinned by hand still leaves the site.
+    if (work.is_retracted === true) {
+      held.push({ ...summary, reason: 'retracted' });
+      continue;
+    }
     if (!forced) {
       if (!KEEP_TYPES.has(work.type)) continue;
       if (!passesAffiliationGate(work, self)) {
@@ -233,13 +287,66 @@ export function buildPublications(works, self, overrides = {}) {
   const publishedTitles = new Set(
     publications.filter((p) => p.type !== 'preprint').map((p) => normalize(p.title)),
   );
-  const deduped = publications.filter(
-    (p) => p.type !== 'preprint' || !publishedTitles.has(normalize(p.title)),
-  );
+  // The same manuscript is often posted twice, for example to a preprint server and to a
+  // repository that mints its own DOI. Both are typed "preprint", so the rule above never
+  // reaches them and the site would list the work twice. Keep the newest posting.
+  const newestPreprintByTitle = new Map();
+  for (const p of publications) {
+    if (p.type !== 'preprint') continue;
+    const key = normalize(p.title);
+    const kept = newestPreprintByTitle.get(key);
+    if (!kept || (p.date ?? '') > (kept.date ?? '')) newestPreprintByTitle.set(key, p);
+  }
+  const deduped = publications.filter((p) => {
+    if (p.type !== 'preprint') return true;
+    const key = normalize(p.title);
+    return !publishedTitles.has(key) && newestPreprintByTitle.get(key) === p;
+  });
+
+  // A preprint that was retitled on publication keeps a title the rules above cannot match,
+  // so it is reported rather than merged: silently merging on a near match would hide a
+  // genuinely separate paper. Resolve one by adding an `exclude:` entry with a reason.
+  const nearDuplicates = [];
+  for (const preprint of deduped.filter((p) => p.type === 'preprint')) {
+    for (const published of deduped.filter((p) => p.type !== 'preprint')) {
+      if (titlesAreNearDuplicates(preprint.title, published.title)) {
+        nearDuplicates.push({ preprint: preprint.doi ?? preprint.id, published: published.doi ?? published.id, title: preprint.title });
+      }
+    }
+  }
 
   deduped.sort((a, b) => (b.date ?? '').localeCompare(a.date ?? '') || a.title.localeCompare(b.title));
   held.sort((a, b) => (b.year ?? 0) - (a.year ?? 0) || a.title.localeCompare(b.title));
 
   const missing = [...include.keys()].filter((doi) => !deduped.some((p) => p.doi === doi));
-  return { publications: deduped, held, missing };
+  return { publications: deduped, held, missing, nearDuplicates };
+}
+
+/** Smallest list the refresh may write, given how long the committed one is. */
+export const MIN_KEPT_FRACTION = 0.9;
+
+/**
+ * Why a refresh must not be written, or null when it may be.
+ *
+ * OpenAlex answers 200 with a short list as readily as with a complete one: an author entity
+ * that was merged away returns zero works, and a lost affiliation moves papers behind the
+ * gate. Either writes a much shorter file that still type-checks and still builds, so the
+ * only thing standing between a bad refresh and the public page is this floor.
+ */
+export function refuseShrink(previousCount, nextCount, { allowShrink = false } = {}) {
+  if (allowShrink || previousCount === 0) return null;
+  const floor = Math.floor(previousCount * MIN_KEPT_FRACTION);
+  if (nextCount >= floor) return null;
+  return { previousCount, nextCount, floor };
+}
+
+/** True when two titles share almost all of their words, which usually means a preprint and
+ *  its published version that were retitled in between. Reported, never merged. */
+export function titlesAreNearDuplicates(a, b) {
+  const left = new Set(normalize(a).split(' ').filter(Boolean));
+  const right = new Set(normalize(b).split(' ').filter(Boolean));
+  if (left.size < 4 || right.size < 4) return false;
+  let shared = 0;
+  for (const word of left) if (right.has(word)) shared += 1;
+  return shared / Math.max(left.size, right.size) >= 0.85;
 }
