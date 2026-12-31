@@ -11,6 +11,11 @@ import {
   normalize,
   passesAffiliationGate,
 } from '../scripts/lib/pubs-core.mjs';
+// Namespace import for the rules added by the 2026-12-31 review, so that running these
+// tests against a tree without them fails the test rather than the module load.
+import * as core from '../scripts/lib/pubs-core.mjs';
+import { readFileSync } from 'node:fs';
+import { parse } from 'yaml';
 
 const SELF = {
   openAlexId: 'A5032718790',
@@ -19,6 +24,20 @@ const SELF = {
 };
 
 const SINAI = [{ display_name: 'Icahn School of Medicine at Mount Sinai' }];
+
+// The configuration the site actually ships, with whole institution names and ROR ids.
+const FULL_SELF = {
+  openAlexId: 'A5032718790',
+  names: ['Kuan-lin Huang'],
+  institutionRors: ['04a9tmd77', '01yc7t268', '05h7xva58'],
+  affiliations: [
+    'Icahn School of Medicine at Mount Sinai',
+    'Mount Sinai School of Medicine',
+    'Washington University in St. Louis',
+    'Washington University School of Medicine',
+    'Wesleyan University',
+  ],
+};
 
 function author(name, { id = null, position = 'middle', institutions = [], raw = [], corresponding = false } = {}) {
   return {
@@ -257,4 +276,151 @@ test('only lab-led work that is recent or well cited is selected', () => {
 test('citation counts are carried into the record', () => {
   assert.equal(buildPublications([work({ cited_by_count: 42 })], SELF).publications[0].citations, 42);
   assert.equal(buildPublications([work()], SELF).publications[0].citations, 0);
+});
+
+// --- Added by the 2026-12-31 review: what must never reach the public page. ---
+
+test('an affiliation pattern matches whole words, not a run of letters inside one', () => {
+  // The gate used a plain substring test, so a pattern could match across word boundaries
+  // or inside a longer word. Matching runs of whole words is what the names now rely on.
+  assert.equal(core.matchesAffiliationPhrase('icahn school of medicine at mount sinai', 'mount sinai'), true);
+  assert.equal(core.matchesAffiliationPhrase('mount sinaifoundation of elsewhere', 'mount sinai'), false);
+  assert.equal(core.matchesAffiliationPhrase('george washington university', 'washington university in st louis'), false);
+  assert.equal(core.matchesAffiliationPhrase('mount sinai hospital toronto', 'icahn school of medicine at mount sinai'), false);
+});
+
+test('the PI is still recognised at every institution of the lab', () => {
+  for (const home of [
+    'Icahn School of Medicine at Mount Sinai',
+    'Department of Genetics and Genomic Sciences, Icahn School of Medicine at Mount Sinai, New York, NY',
+    'Washington University in St. Louis',
+    'Wesleyan University',
+  ]) {
+    const w = work({
+      authorships: [author('Kuan-lin Huang', { id: 'A5032718790', institutions: [{ display_name: home }] })],
+    });
+    assert.equal(passesAffiliationGate(w, FULL_SELF), true, home);
+  }
+});
+
+test('a ROR id decides the gate before any name is read', () => {
+  const byRor = work({
+    authorships: [
+      author('Kuan-lin Huang', {
+        id: 'A5032718790',
+        institutions: [{ display_name: 'A name the patterns do not list', ror: 'https://ror.org/04a9tmd77' }],
+      }),
+    ],
+  });
+  assert.equal(passesAffiliationGate(byRor, FULL_SELF), true);
+
+  const wrongRor = work({
+    authorships: [
+      author('Kuan-lin Huang', {
+        id: 'A5032718790',
+        institutions: [{ display_name: 'Icahn School of Medicine at Mount Sinai', ror: 'https://ror.org/05h7xva58' }],
+      }),
+    ],
+  });
+  assert.equal(passesAffiliationGate(wrongRor, FULL_SELF), true, 'a listed ROR still passes');
+});
+
+test('a retracted paper is held back, even when it is pinned by hand', () => {
+  const retracted = work({
+    doi: 'https://doi.org/10.1000/retracted',
+    title: 'A result that was later retracted',
+    is_retracted: true,
+    authorships: [author('Kuan-lin Huang', { id: 'A5032718790', institutions: SINAI, position: 'first' })],
+  });
+  const plain = buildPublications([retracted], FULL_SELF, {});
+  assert.equal(plain.publications.length, 0);
+  assert.deepEqual(plain.held.map((h) => h.reason), ['retracted']);
+
+  const pinned = buildPublications([retracted], FULL_SELF, { include: ['10.1000/retracted'] });
+  assert.equal(pinned.publications.length, 0, 'include: does not override a retraction');
+});
+
+test('the same manuscript posted to two preprint servers is listed once', () => {
+  const common = {
+    title: 'Pathogenic germline variants in 10,389 cancers: 2026 update',
+    type: 'preprint',
+    authorships: [author('Kuan-lin Huang', { id: 'A5032718790', institutions: SINAI, position: 'first' })],
+  };
+  const zenodo = work({ ...common, id: 'https://openalex.org/W1', doi: 'https://doi.org/10.5281/zenodo.1', publication_date: '2026-12-08' });
+  const medrxiv = work({ ...common, id: 'https://openalex.org/W2', doi: 'https://doi.org/10.64898/2026.12.18.1', publication_date: '2026-12-21' });
+  const { publications } = buildPublications([zenodo, medrxiv], FULL_SELF, {});
+  assert.equal(publications.length, 1);
+  assert.equal(publications[0].doi, '10.64898/2026.12.18.1', 'the newest posting is kept');
+});
+
+test('a preprint retitled on publication is reported, never merged away', () => {
+  const base = { authorships: [author('Kuan-lin Huang', { id: 'A5032718790', institutions: SINAI, position: 'first' })] };
+  const preprint = work({
+    ...base,
+    id: 'https://openalex.org/W1',
+    doi: 'https://doi.org/10.1101/pre',
+    title: 'Germline determinants of treatment response in 10,000 cancers',
+    type: 'preprint',
+    publication_date: '2026-01-01',
+  });
+  const published = work({
+    ...base,
+    id: 'https://openalex.org/W2',
+    doi: 'https://doi.org/10.1016/published',
+    title: 'Germline determinants of treatment response across 10,000 cancers',
+    publication_date: '2026-09-01',
+  });
+  const { publications, nearDuplicates } = buildPublications([preprint, published], FULL_SELF, {});
+  assert.equal(publications.length, 2, 'both stay until a person decides');
+  assert.equal(nearDuplicates.length, 1);
+  assert.equal(nearDuplicates[0].preprint, '10.1101/pre');
+});
+
+test('a link OpenAlex supplies is published only when a reader can follow it', () => {
+  const base = { authorships: [author('Kuan-lin Huang', { id: 'A5032718790', institutions: SINAI, position: 'first' })] };
+  const noDoi = work({
+    ...base,
+    doi: null,
+    primary_location: { source: { display_name: 'A journal' }, landing_page_url: 'javascript:alert(document.domain)' },
+  });
+  assert.equal(buildPublications([noDoi], FULL_SELF, {}).publications[0].url, null);
+
+  const green = work({
+    ...base,
+    doi: 'https://doi.org/10.1000/green',
+    open_access: { oa_status: 'green', oa_url: 'javascript:alert(1)' },
+  });
+  assert.equal(buildPublications([green], FULL_SELF, {}).publications[0].freeCopy, undefined);
+
+  const realGreen = work({
+    ...base,
+    doi: 'https://doi.org/10.1000/green2',
+    open_access: { oa_status: 'green', oa_url: 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1/' },
+  });
+  assert.equal(
+    buildPublications([realGreen], FULL_SELF, {}).publications[0].freeCopy,
+    'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1/',
+  );
+});
+
+test('a refresh that collapsed is refused before anything is written', () => {
+  assert.equal(core.refuseShrink(79, 79), null);
+  assert.equal(core.refuseShrink(79, 72), null, 'a few papers may come and go');
+  assert.deepEqual(core.refuseShrink(79, 22), { previousCount: 79, nextCount: 22, floor: 71 });
+  assert.deepEqual(core.refuseShrink(79, 0), { previousCount: 79, nextCount: 0, floor: 71 });
+  assert.equal(core.refuseShrink(79, 0, { allowShrink: true }), null, '--allow-shrink is the way out');
+  assert.equal(core.refuseShrink(0, 0), null, 'the first run has nothing to compare with');
+});
+
+test('the shipped overrides name institutions specifically enough to exclude a namesake', () => {
+  const self = parse(readFileSync(new URL('../src/data/publication-overrides.yaml', import.meta.url), 'utf8')).self;
+  const at = (institution) => ({
+    authorships: [author('Kuan-Lin Huang', { id: self.openAlexId, institutions: [{ display_name: institution }] })],
+  });
+  for (const elsewhere of ['George Washington University', 'Mount Sinai Hospital, Toronto', 'University of Washington']) {
+    assert.equal(passesAffiliationGate(at(elsewhere), self), false, elsewhere);
+  }
+  for (const home of ['Icahn School of Medicine at Mount Sinai', 'Washington University in St. Louis', 'Wesleyan University']) {
+    assert.equal(passesAffiliationGate(at(home), self), true, home);
+  }
 });

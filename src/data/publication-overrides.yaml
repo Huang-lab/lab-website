@@ -11,10 +11,21 @@ self:
   names:
     - Kuan-lin Huang
     - Kuan-Lin Huang
-  # A work passes when the PI's affiliation contains any of these.
+  # ROR ids of the PI's institutions. Checked first, because a ROR id names an institution
+  # exactly. The names below are only read when OpenAlex attached no ROR to the authorship.
+  institutionRors:
+    - 04a9tmd77 # Icahn School of Medicine at Mount Sinai
+    - 01yc7t268 # Washington University in St. Louis
+    - 05h7xva58 # Wesleyan University
+  # A work passes when the PI's affiliation contains one of these as a whole run of words.
+  # Give the full institution name: "Mount Sinai" alone also matches Mount Sinai Hospital in
+  # Toronto, and "Washington University" also matches George Washington University, so a
+  # short pattern lets a namesake at another institution onto the site.
   affiliations:
-    - Mount Sinai
-    - Washington University
+    - Icahn School of Medicine at Mount Sinai
+    - Mount Sinai School of Medicine
+    - Washington University in St. Louis
+    - Washington University School of Medicine
     - Wesleyan University
 
 # Show these even though a rule above would drop them.
