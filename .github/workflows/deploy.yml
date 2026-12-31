@@ -25,19 +25,26 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     permissions:
       contents: write # lets the Monday run commit the refreshed publication list
+    outputs:
+      # So that a refresh which failed can still fail the workflow, after the deploy.
+      refresh: ${{ steps.pubs.outcome }}
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
 
       - name: Refresh publications from OpenAlex
+        id: pubs
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         # A failed fetch must not block the deploy: the site builds from the committed list.
+        # The `refresh-health` job below turns the run red afterwards, so a refresh that has
+        # been broken for weeks cannot keep reporting a green workflow.
         continue-on-error: true
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
@@ -46,7 +53,7 @@ jobs:
       # Asks GitHub Pages where the site is served from (github.io sub-path or the custom domain).
       - id: pages
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-        uses: actions/configure-pages@v6
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
 
       - name: Test
         run: npm test
@@ -74,7 +81,7 @@ jobs:
             git push
           fi
 
-      - uses: actions/upload-pages-artifact@v5
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         with:
           path: dist
@@ -83,6 +90,7 @@ jobs:
     needs: build
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       pages: write
       id-token: write
@@ -91,4 +99,16 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
+
+  # Runs beside `deploy`, not before it, so the site still goes out while the run turns red.
+  refresh-health:
+    needs: build
+    if: always() && needs.build.result == 'success' && needs.build.outputs.refresh == 'failure'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Report the failed refresh
+        run: |
+          echo "::error title=OpenAlex refresh failed::The publication list was not refreshed. The site was built and deployed from the list committed in src/data/publications.json, which is now out of date. Check the 'Refresh publications from OpenAlex' step in the build job."
+          exit 1
